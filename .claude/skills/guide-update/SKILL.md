@@ -34,7 +34,7 @@ Prefer Pass B findings (insider angles) from the research file over Pass A findi
 
 Add **up to 3 new items** per run. Quality over quantity.
 
-## Step 3 — Add new content items
+## Step 3 — Add new content items and vendor links
 
 **MDX tilde rule:** Never write `~` bare inside MDX HTML blocks. The MDX parser treats `~` as a strikethrough delimiter — two tildes in the same block become a strikethrough span that can swallow `</div>` tags and break the build. Use `&#126;` instead (e.g., `&#126;$49` not `~$49`). This applies to price approximations, ranges, and any other use of tilde.
 
@@ -53,6 +53,8 @@ For each item being added, insert it as a new numbered content block in the appr
 ```
 
 Update the numbering of subsequent items if inserting mid-section.
+
+**Vendor event link:** For each new item added, check whether the venue has an events page at `/chattanooga/events/[vendor-slug]/`. Run `ls src/pages/chattanooga/events/` to see available vendor directories. If a match exists, include `{text: "Upcoming Events", link: "/chattanooga/events/[slug]/"}` in the item's `links` array in frontmatter. Do not use `target: "_blank"` on this link — it is internal.
 
 Update the `lastUpdated` frontmatter field to today's date in MM/DD/YYYY format. This must happen even if only existing items were optimized — any run that touches the guide should update this field.
 

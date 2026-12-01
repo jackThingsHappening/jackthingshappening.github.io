@@ -78,7 +78,7 @@ jack@thingshappening.com
 
 **Contact:** sales@brookandholler.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://brookandholler.com/blogs/trail-guides/soaking-in-the-views-from-the-overlook-trail-of-coudland-canyon-state-park-georgia — post already mentions Chattanooga by name at the close
@@ -132,7 +132,7 @@ jack@thingshappening.com
 
 **Contact:** janessa.jandt@gmail.com
 
-**Status:** Drafted
+**Status:** Won't send
 
 **Result:** No fit. Site covers Midwest, Oregon, California, and Florida. No Southeast or Tennessee content found. No natural placement available.
 
@@ -177,7 +177,7 @@ jack@thingshappening.com
 
 **Contact:** hello@whereistara.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://whereistara.com/weekend-in-chattanooga/ — Chattanooga Market section, near "It's held every Sunday from April to December in the First Horizon Pavilion and is a producer-only market" — "things happening in Chattanooga"
@@ -247,7 +247,7 @@ jack@thingshappening.com
 
 **Contact:** alanna@periodicadventures.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://periodicadventures.com/best-spring-vacations-in-the-us/ — "Underrated Cities" section, Chattanooga #13, near "Chattanooga is the perfect destination for a long weekend getaway" — "things happening in Chattanooga"
@@ -281,7 +281,7 @@ jack@thingshappening.com
 
 **Contact:** lesli@365AtlantaTraveler.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://365atlantatraveler.com/day-trips-from-atlanta-out-of-state/ — Chattanooga section, near "The city sits on the Tennessee River, with a revitalized riverfront that's perfect for walking" — "things to do in Chattanooga"
@@ -380,7 +380,7 @@ jack@thingshappening.com
 
 **Contact:** victoriayore@gmail.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://southerntrippers.com/best-things-to-do-in-lookout-mountain-ga-tn/ — Reflection Riding section, near "located in Chattanooga, Tennessee, and very close to Lookout Mountain" — outdoors guide (preferred) or Cloudland Canyon guide
@@ -408,6 +408,289 @@ Two other options if you prefer:
 $200 for one link on any of the three pages, paid via PayPal or Venmo once it's live.
 
 If you're not the right person, would you mind passing this along?
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## findingtheuniverse.com — 2026-11-28
+
+**Contact:** Contact form only — no public email. Paste into https://www.findingtheuniverse.com/contact/
+
+**Status:** Won't send
+
+**Placement pages:**
+1. https://www.findingtheuniverse.com/things-to-do-in-chattanooga-tennessee/ — Hikes section — alongside AllTrails mention — "outdoors guide"
+
+**Drafted message:**
+
+Subject: Paid link placement — $200
+
+Hi Laurence and Jessica,
+
+Your FindingTheUniverse Chattanooga guide covers the Bluff Trail, Glen Falls, and Sunset Rock in the hikes section. It points readers to AllTrails for trail details. ThingsHappening.com is a Chattanooga events and activities site — a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) there gives readers a next step for planning the rest of their trip.
+
+$200 for one permanent, do-follow link in that section. Payment via PayPal or Venmo once it's live.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## chrisandsara.com — 2026-11-29
+
+**Contact:** hello@chrisandsara.com
+
+**Status:** Sent
+
+**Note:** Work-with-us page shows production rates starting at $2,500. Those rates cover film campaigns, not link placements. Our $200 offer is for a simple existing-post link only.
+
+**Placement pages:**
+1. https://www.chrisandsara.com/post/best-things-to-do-in-chattanooga-tennessee — Chattanooga Market section — after "all while enjoying live music performances" — events calendar
+2. https://www.chrisandsara.com/post/best-things-to-do-in-chattanooga-tennessee — Lookouts Baseball section — after "you'll be treated to views of Lookout Mountain, the team's namesake" — events calendar
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi Chris and Sara,
+
+Your Chattanooga guide covers the Market and Lookouts in the Events section. Readers see those listings and want to know what else is on while they're in town. ThingsHappening.com is a free Chattanooga events and guides site.
+
+A link to our events calendar (thingshappening.com/chattanooga/events/) would fit in either spot:
+
+1. Chattanooga Market section — after "all while enjoying live music performances." Gives readers a way to check what else is on that weekend.
+2. Lookouts Baseball section — after "you'll be treated to views of Lookout Mountain, the team's namesake." Points readers toward other things to do during their visit.
+
+$200 for one permanent, do-follow link on either section.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## travelmakesmehappy.com — 2026-11-29
+
+**Contact:** kj@travelmakesmehappy.com
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://travelmakesmehappy.com/best-things-to-do-in-chattanooga-tn-waterfalls-breweries-hikes/ — Cloudland Canyon day trip section — after "the ultimate day trip" — outdoors guide (preferred) or Cloudland Canyon guide
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi KJ,
+
+Your Travel Makes Me Happy Chattanooga guide calls Cloudland Canyon "the ultimate day trip." Readers in that section are already planning an outdoor trip from the city.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd prefer a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) in the Cloudland Canyon section. It gives readers a planning resource for the full Chattanooga outdoor calendar. Our Cloudland Canyon guide (thingshappening.com/chattanooga/guides/cloudland-canyon/) fits too if you'd rather keep it specific to the park.
+
+$200 for one permanent, do-follow link.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## jessicalhair.com — 2026-11-28
+
+**Contact:** Contact form only — no public email. Paste into https://www.jessicalhair.com/contact
+
+**Status:** Not sending her page is too expensive
+
+**Placement pages:**
+1. https://www.jessicalhair.com/destination-guides/chattanooga-3-day-itinerary — Day 2 "Alternate Ways to Explore Lookout Mountain" section — after Ruby Falls/Rock City/Incline Railway — outdoors guide
+
+**Drafted message:**
+
+Subject: Paid link placement - thingshappening.com
+
+Hi Jessica,
+
+Your JessicaLHair.com 3-day Chattanooga itinerary covers Lookout Mountain on Day 2. Ruby Falls, Rock City, and the Incline Railway lead into an "Alternate Ways" section. That section moves readers toward quieter options: Point Park, Sunset Rock, and Raccoon Mountain Caverns.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to place a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) in that section. It gives readers a planning resource for the full Chattanooga outdoor calendar.
+
+$200 for one permanent, do-follow link.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## tennesseetrekkn.com — 2026-11-29
+
+**Contact:** angela@tennesseetrekkn.com
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://tennesseetrekkn.com/discover-chattanoogas-ultimate-adventures-a-guide-for-thrill-seekers/ — hiking section — "Chattanooga outdoor activities"
+2. https://tennesseetrekkn.com/the-best-girls-trip-in-chattanooga-the-ultimate-getaway/ — Bonus Add-On Experiences section — "Chattanooga events calendar"
+3. https://tennesseetrekkn.com/exploring-the-best-of-chattanooga-tn-insider-tips/ — Outdoor Adventures section — "outdoor adventures in Chattanooga"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi Angela,
+
+Your Tennessee Trekkn adventure guide structures Chattanooga as 10 specific thrills rather than a vague "things to do" list. That format makes it easy for readers to decide what fits their trip.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to place a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) in your hiking section. Your guide already tells readers Chattanooga has trail options just minutes from downtown. The link gives them a resource for planning the rest of the trip.
+
+Two other options if you'd prefer:
+1. Girls trip guide, "Bonus Add-On Experiences" section, linking our events calendar.
+2. Insider Tips guide, near your outdoor adventures and local cuisine line.
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## paigemindsthegap.com — 2026-11-29
+
+**Contact:** paigemindsthegap@gmail.com
+
+**Status:** sent
+
+**Placement pages:**
+1. https://paigemindsthegap.com/2-days-in-cleveland-tn/ — opening section — near "Cleveland isn't just a small Tennessee city near Chattanooga" — anchor: "Chattanooga"
+2. https://paigemindsthegap.com/tennessee-travel-guide/ — Chattanooga section, East Tennessee — alongside existing Chattanooga post links
+3. https://paigemindsthegap.com/where-to-eat-in-cleveland-tennessee/ — "More Southeast Tennessee Adventures" section — alongside existing Chattanooga post links
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi Paige,
+
+Your Paige Minds the Gap Cleveland guide starts here: "Cleveland isn't just a small Tennessee city near Chattanooga." The post treats the Trail of Tears corridor as travel worth taking seriously. Readers finishing that itinerary are primed for more time in the region.
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+A link to our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/) would fit in three spots:
+
+1. 2 Days in Cleveland, TN, near the opening Chattanooga mention. Linking "Chattanooga" gives readers a planning resource for the city.
+
+2. Tennessee Travel Guide, Chattanooga section. Your hub already links to five Chattanooga posts. ThingsHappening adds a live events resource.
+
+3. Where to Eat in Cleveland, TN, in the "More Southeast Tennessee Adventures" section. Your post links to multiple Chattanooga guides there. ThingsHappening fits the same pattern.
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## waybacktours.com — 2026-11-29
+
+**Contact:** Facebook message only — no email, no contact form. Send via https://www.facebook.com/people/Wayback-Tours/61575528340614/
+
+**Status:** Not sending only facebook
+
+**Placement pages:**
+1. https://www.waybacktours.com/post/things-to-do-in-chattanooga — Chattanooga Riverwalk section — "things to do in Chattanooga"
+2. https://www.waybacktours.com/post/the-ultimate-i-75-road-trip-best-stops-from-michigan-to-florida — Tennessee/Chattanooga section — "Chattanooga events and activities"
+3. https://www.waybacktours.com/post/i-75-road-trip-chattanooga-to-valdosta — Chickamauga/Chattanooga intro — "things to do in Chattanooga"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Your Way Back Tours Chattanooga guide covers the Riverwalk, Ruby Falls, and Lookout Mountain. Readers planning that trip need a live resource for what's on while they're in town. ThingsHappening.com is a free Chattanooga events and guides site.
+
+A link to our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/) fits in the Riverwalk section. Two other options if you prefer:
+
+1. Ultimate I-75 Road Trip — in the Tennessee section, alongside your Chattanooga riverfront mention. A link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) gives road trippers a planning resource.
+
+2. I-75 Chattanooga to Valdosta — in the Chickamauga intro, before the battlefield history. A brief mention of ThingsHappening.com gives readers a city stop before heading south.
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## acaponeconnection.com — 2026-11-29
+
+**Contact:** andrea@acaponeconnection.com (also collaboration@acaponeconnection.com)
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://www.acaponeconnection.com/things-to-do-in-chattanooga-tennessee/ — Downtown Chattanooga section — "events calendar"
+2. https://www.acaponeconnection.com/ultimate-guide-to-lookout-mountain/ — Chattanooga accommodation section — "outdoors guide"
+3. https://www.acaponeconnection.com/top-10-things-to-see-and-do-in-nashville-tennessee/ — Day Trip section — "outdoors guide"
+
+**Drafted message:**
+
+Subject: Paid link placement - thingshappening.com
+
+Hi Andrea,
+
+Your A Capone Connection Chattanooga guide includes this line: "Make sure you check out their calendar to see what festivals, concerts, and sporting events are happening during your visit." That sentence needs a link. ThingsHappening.com is a free Chattanooga events and guides site.
+
+I'd prefer a link to our events calendar (thingshappening.com/chattanooga/events/) in that Downtown Chattanooga section. Two other natural spots if you'd prefer:
+
+1. Lookout Mountain guide - after "Many people like to stay in Chattanooga Tennessee because it is SUCH a cute town!" A link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) gives readers a next step for the city.
+
+2. Nashville guide - in the Day Trip section, where you recommend Lookout Mountain. A link to our outdoors guide fits for readers extending the trip into Chattanooga.
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## mymacroscopiclife.com — 2026-11-30
+
+**Contact:** sarahnicole@mymacroscopiclife.com
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://mymacroscopiclife.com/things-to-do-chattanooga/ — Lookout Mountain section — "outdoor activities in Chattanooga"
+2. https://mymacroscopiclife.com/things-to-do-chattanooga/ — Chattanooga Market section — "things happening in Chattanooga"
+3. https://mymacroscopiclife.com/hotels-in-chattanooga/ — "things to do in Chattanooga" reference
+
+**Drafted message:**
+
+Subject: Link exchange — ThingsHappening.com
+
+Hi Sarah,
+
+Your My Macroscopic Life Chattanooga guide structures Lookout Mountain as three distinct experiences rather than one lumped attraction. That format makes it easy for readers to decide which one actually fits their trip.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to partner on a link exchange. A link to your Chattanooga guide from our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/) gives our readers a next stop for planning the city. In return, a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) in your Lookout Mountain section gives your readers the full Chattanooga outdoor calendar.
+
+The Chattanooga Market section works too if you'd prefer — linking "things happening in Chattanooga" after the vendor list fits just as naturally.
 
 Thanks,
 Jack Byrum

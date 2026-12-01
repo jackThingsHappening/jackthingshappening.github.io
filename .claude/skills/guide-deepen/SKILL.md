@@ -74,17 +74,22 @@ Find the existing intro block in the guide. Replace it in place using Edit.
 2. **Place-description boxes** (`data-place="..."` divs) — each one has a `<div class="flex flex-wrap gap-4 mt-4">` for links. Add links where missing or where a related guide fits.
 3. **Closing prose** — can a nearby guide be referenced naturally?
 4. **pageItems descriptions** — some already have `_self` links. Add 1-2 more if a description mentions something covered in another guide.
+5. **pageItems vendor links** — for each `pageItem`, check whether the venue has an events page at `/chattanooga/events/[vendor-slug]/`. Run `ls src/pages/chattanooga/events/` to see available vendor directories. If a match exists and the item does not already have a `/chattanooga/events/` link, append `{text: "Upcoming Events", link: "/chattanooga/events/[slug]/"}` to its `links` array in frontmatter.
 
 **Rules:**
 - Only link to guides that are genuinely relevant to the item or section
 - Use the guide's title as the link text — keep it plain, no marketing framing
-- Internal links use `target: "_self"` in pageItems, or plain `href="/chattanooga/guides/{slug}"` in body prose
+- Internal links use `target: "_self"` in pageItems for guide-to-guide links, or plain `href="/chattanooga/guides/{slug}"` in body prose
+- Vendor event links do NOT use `target: "_blank"` — they are internal
 - Do not add more than 2 links per place-description box
 - Do not link the same guide twice in the same section
+- Do not add a vendor event link if the item already has one (check for `/chattanooga/events/` in the links array)
 
 Available guides (from `guide-sources.json`): use the slug-to-title map you built in Step 0.
 
-Make each edit in place using Edit. Do not batch all interlink changes into one Edit call if they touch different sections of the file — use separate Edit calls per location to stay precise.
+**Updating vendor links in frontmatter:** Use a python3 Bash script to append to the `links` array of matching pageItems — do not use repeated Edit calls. The script should read the file, find matching pageItem lines by title, and append the new link before the closing `}]` of the links array (insert after the last `}`, before `]`).
+
+Make each edit in place using Edit for prose sections. Do not batch all interlink changes into one Edit call if they touch different sections of the file — use separate Edit calls per location to stay precise.
 
 ---
 

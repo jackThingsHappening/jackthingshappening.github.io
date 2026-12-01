@@ -1,28 +1,38 @@
 ---
 name: backlink-outreach
-description: Research a target website, find natural link placement pages, draft a $200 paid backlink pitch, and log everything to the outreach files
+description: Research a target website, find natural link placement pages, decide between link exchange or paid placement, draft the pitch, and log everything
 argument-hint: <target website URL>
 ---
 
-You are researching a website for a paid backlink opportunity on behalf of ThingsHappening.com — a Chattanooga, TN events and guides site.
+You are researching a website for a backlink opportunity on behalf of ThingsHappening.com — a Chattanooga, TN events and guides site.
 
 ## Step 0 — Pick a target
 
 If the user provided a domain as an argument, use that domain.
 
 If no domain was provided:
-1. Read `.claude/backlink-sources.md`.
-2. Find the first row where `Email Drafted` is `No`.
-3. Use that domain as the target.
-4. Tell the user which domain you selected before proceeding.
+1. Read `.claude/backlink-sources.md` and `.claude/backlink-email-log.md` in parallel.
+2. Find the first row in sources where `Email Drafted` is `No`.
+3. Cross-check that domain against the email log. If the log has an entry for it with a status of `Sent`, `Negotiating`, or `Replied`, skip it and try the next `No` row.
+4. Use the first domain that passes both checks.
+5. Tell the user which domain you selected before proceeding.
 
-If no pending domains remain, report that to the user and stop.
+If no pending domains remain, report that and suggest running `/find-backlink-sources` to add more.
 
-## Step 1 — Check the sources log
+## Step 1 — Check the sources log and email log
 
-Read `.claude/backlink-sources.md` (if not already loaded). Check the row for the target domain:
-- If `Email Drafted` is `Yes`, stop and report that outreach is already done for this domain.
-- If `Email Drafted` is `No` (Pending), proceed.
+Read `.claude/backlink-sources.md` and `.claude/backlink-email-log.md` (if not already loaded).
+
+Check the sources file row for the target domain:
+- If `Email Drafted` is `No fit`, stop and report no placement was found for this domain.
+
+Then check the email log for an entry matching the target domain. Use the `**Status:**` field as the authoritative state:
+- `Sent` or `Sent YYYY-MM-DD` — stop. Report the send date and that it is awaiting a reply.
+- `Negotiating` — stop. Report the current negotiation status from the log entry.
+- `Replied` — stop. Report the reply status.
+- `Drafted` — stop. Report that a draft already exists and show it. Ask the user whether to send, revise, or replace it.
+- `Pre-researched` — the placement pages are already identified. Skip Steps 2 and 3. Use the placement pages from the log entry as your starting point, then proceed directly to Step 3b and Step 4.
+- No entry in the log, or `Email Drafted` is `No` — proceed to research.
 
 ## Step 2 — Find contact info
 
@@ -63,34 +73,83 @@ Pick the top 3 placements. For each, note:
 
 Based on the target site's content, pick the most relevant ThingsHappening.com guide to link to. Guides are almost always a better fit than the homepage.
 
-Available guides (check thingshappening.com/chattanooga/guides/ for the full list):
-- Outdoors: thingshappening.com/chattanooga/guides/outdoors/ — preferred for hiking, nature, and outdoor travel content
-- Cloudland Canyon: thingshappening.com/chattanooga/guides/cloudland-canyon/ — natural fit when the target page mentions Cloudland Canyon specifically
+Available guides:
 
-If the target content is about Cloudland Canyon or similar outdoor sites, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the natural-fit alternative. Use this language: "I'd prefer a link to our outdoors guide (URL) — it covers all Chattanooga outdoor activities. Our Cloudland Canyon guide (URL) is a natural fit too if you'd rather keep it specific."
+**Outdoor / nature**
+- Outdoors: thingshappening.com/chattanooga/guides/outdoors/ — hiking, nature, outdoor activities
+- Cloudland Canyon: thingshappening.com/chattanooga/guides/cloudland-canyon/ — use when the target page mentions Cloudland Canyon directly
 
-For non-outdoor content (events, food, festivals), link to the most relevant guide or the homepage if no guide matches.
+**Food & drink**
+- Breweries & Wineries: thingshappening.com/chattanooga/guides/breweries-and-wineries/
+- Restaurants with a View: thingshappening.com/chattanooga/guides/restaurants-with-a-view/
+- Desserts & Sweet Treats: thingshappening.com/chattanooga/guides/confections/
+- Coffee Shops: thingshappening.com/chattanooga/guides/coffeeshops/
+
+**Entertainment & culture**
+- Live Music: thingshappening.com/chattanooga/guides/live-music/
+- Live Sports: thingshappening.com/chattanooga/guides/live-sports/
+- Performing Arts: thingshappening.com/chattanooga/guides/performance-arts/
+- Museums & Exhibits: thingshappening.com/chattanooga/guides/exhibits/
+- Guided Tours: thingshappening.com/chattanooga/guides/tours/
+
+**General Chattanooga**
+- Only in Chattanooga: thingshappening.com/chattanooga/guides/only-in-chattanooga/ — unique local shops and experiences; use for general Chattanooga travel or "things to do" content
+
+If the target page mentions Cloudland Canyon specifically, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the specific alternative. Use this language: "I'd prefer a link to our outdoors guide (URL) — it covers all Chattanooga outdoor activities. Our Cloudland Canyon guide (URL) is a natural fit too if you'd rather keep it specific."
+
+If no single guide is an obvious match, default to Only in Chattanooga or Outdoors. Use the homepage only if no guide fits at all.
+
+## Step 3c — Choose the approach: exchange or paid
+
+Check the sources file row for this domain first. If the Contact Method field contains `Exchange candidate` or `Paid candidate` (set by `/find-backlink-sources`), use that as your starting signal.
+
+Confirm or override using data from Steps 2 and 3b:
+
+**Confirm or choose paid if:**
+- The target site has a media kit, advertising page, "work with me," or "partner with us" page (visible in Step 2 results).
+
+**Confirm or choose exchange if:**
+- No monetization page exists (solo blogger or small independent site).
+- AND the target site's content aligns with any ThingsHappening guide (outdoor, food, drink, music, arts, museums, tours, or general Chattanooga travel).
+
+**Fall back to paid if:**
+- No monetization page exists but the target covers only international or unrelated content — no ThingsHappening guide fits.
+
+Record the final decision — it drives how Step 4 is written.
 
 ## Step 4 — Draft the pitch email
 
-Write a short, direct pitch. Follow these rules strictly:
-
-**Structure (in this order):**
-1. Open by naming their specific page and why it fits — do NOT open with "I run ThingsHappening.com"
-2. One sentence introducing ThingsHappening.com as a Chattanooga events and guides site
-3. The specific link you're proposing (from Step 3b), with the placement location named
-4. Additional placement options if relevant
-5. Redirect ask: "If you're not the right person, would you mind passing this along?"
-
-**Style:**
+**Rules for all emails:**
+- Open by naming their specific page and why it fits — do NOT open with "I run ThingsHappening.com"
+- Name the recipient's site or brand in the opening sentence — write "Your [Site Name] guide..." not just "Your guide..."
+- One sentence introducing ThingsHappening.com as a Chattanooga events and guides site
+- Name specific pages and placements — the recipient should do no work
 - STE: sentences under 20 words, active voice, no filler phrases
-- No em dashes
-- Cut hedges — no "I think," "might be useful," "could be a good fit"
-- Name the specific pages and placements — they should not have to do any work
+- No em dashes, no hedges
+- Redirect ask ("If you're not the right person, would you mind passing this along?") — only for organizations, never for solo creators
 
-**Offer:**
-- $200 for one link on one of the three pages
-- Payment via PayPal or Venmo once the link is live
+**If exchange (decided in Step 3c):**
+
+Structure:
+1. Open with their specific page and what their readers get from clicking through
+2. One sentence introducing ThingsHappening
+3. Propose the exchange: a link to [their page or guide] from our [ThingsHappening guide URL] — in return, a link to [our guide] from [their placement page]
+4. Keep it to two or three short paragraphs — no price, no payment info
+
+Subject line: `Link exchange — ThingsHappening.com`
+
+**If paid (decided in Step 3c):**
+
+Structure:
+1. Open with their specific page and why it fits
+2. One sentence introducing ThingsHappening
+3. The specific link proposed (from Step 3b), with the placement location named
+4. Additional placement options if relevant
+5. Redirect ask if the target is an organization
+
+Offer: $200 for one permanent, do-follow link on one of the three pages.
+
+Subject line: `Paid link placement — thingshappening.com`
 
 **Sign as:** Jack Byrum, jack@thingshappening.com
 
@@ -121,6 +180,8 @@ Add a new entry at the bottom:
 ## domain.com — 2026-MM-DD
 
 **Contact:** contact form at https://domain.com/contact/
+
+**Status:** Drafted
 
 **Placement pages:**
 1. URL — section — anchor text
