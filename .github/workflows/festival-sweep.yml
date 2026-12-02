@@ -1,8 +1,8 @@
 name: Festival Sweep
 
 on:
-  schedule:
-    - cron: '0 14 1 * *'  # 10am ET on the 1st of each month
+  # schedule:
+    # - cron: '0 14 1 * *'  # 10am ET on the 1st of each month
   workflow_dispatch:
 
 jobs:

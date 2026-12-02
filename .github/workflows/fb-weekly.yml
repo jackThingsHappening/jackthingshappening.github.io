@@ -1,8 +1,8 @@
 name: FB Weekly Posts
 
 on:
-  schedule:
-    - cron: '0 0 * * 1'  # midnight UTC Monday = 7pm ET Sunday
+  # schedule:
+    # - cron: '0 0 * * 1'  # midnight UTC Monday = 7pm ET Sunday
   workflow_dispatch:
 
 jobs:

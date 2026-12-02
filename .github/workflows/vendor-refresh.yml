@@ -1,8 +1,8 @@
 name: Vendor Refresh
 
 on:
-  schedule:
-    - cron: '0 16 * * 1,4'  # noon ET Monday and Thursday
+  # schedule:
+    # - cron: '0 16 * * 1,4'  # noon ET Monday and Thursday
   workflow_dispatch:
 
 jobs:
