@@ -62,7 +62,7 @@ import PageItemsFromFrontmatter from '../../../components/PageItemsFromFrontmatt
 <div class="max-w-6xl mx-auto px-3">
   <div class="pb-5 pt-2">This guide covers 20 live sports options in Chattanooga. The listings span teams, spectator events, and sports bars across the city and nearby neighborhoods.</div>
   <div class="pb-5">Erlanger Park opened in April 2026, bringing the Chattanooga Lookouts to the South Broad District. The new 8,000-seat ballpark uses the historic Power House building as its main entrance. It sits on the old U.S. Pipe foundry site on the South Broad waterfront.</div>
-  <div class="pb-5">Four professional teams play home games here: Chattanooga FC and the UTC Mocs share Finley Stadium for soccer and football, the Lookouts play at Erlanger Park, and the Chattanooga Strike play ABA basketball at Midtown Arena. The Red Wolves soccer club plays at CHI Memorial Stadium in East Ridge.</div>
+  <div class="pb-5">Four professional teams play home games in Chattanooga: Chattanooga FC at Finley Stadium, the Red Wolves at CHI Memorial Stadium in East Ridge, the Lookouts at Erlanger Park, and the Strike at Midtown Arena. UTC Mocs football and basketball are collegiate programs, playing at Finley Stadium and McKenzie Arena.</div>
   <div class="pb-5">The Free filter narrows to three options where watching costs nothing: Covenant College regular season basketball on top of Lookout Mountain, the IRONMAN triathlon at Ross's Landing each September, and the Head of the Hooch rowing regatta each November. The East Ridge filter clusters four options in one area, including CHI Memorial Stadium and Camp Jordan Arena.</div>
   <div class="pb-5">If there is a sports team or venue worth adding, <a href="mailto:jack@thingshappening.com">send an email</a>. Schedules and details change. Confirm before you go.</div>
 </div>
@@ -76,6 +76,8 @@ import PageItemsFromFrontmatter from '../../../components/PageItemsFromFrontmatt
       <div class="flex flex-wrap gap-3">
         <a href="/chattanooga/guides/live-sports?tags=professional" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="professional">Professional</a>
         <a href="/chattanooga/guides/live-sports?tags=collegiate" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="collegiate">Collegiate</a>
+        <a href="/chattanooga/guides/live-sports?tags=high-school" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="high-school">High School</a>
+        <a href="/chattanooga/guides/live-sports?tags=spectator-event" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="spectator-event">Spectator Events</a>
         <a href="/chattanooga/guides/live-sports?tags=sports-bar" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="sports-bar">Sports Bar</a>
         <div class="relative">
           <span class="hidden md:block absolute -top-7 left-1/2 -translate-x-1/2 bg-logoLightGreen text-white text-xs px-2 py-1 rounded-full shadow-md whitespace-nowrap border border-gray-200" style="font-size: 11px;">Try Me ↓</span>
@@ -100,8 +102,13 @@ import PageItemsFromFrontmatter from '../../../components/PageItemsFromFrontmatt
       <h2 class="text-[2.5rem] mb-0" style="font-family: 'Libre Baskerville', serif;">Location<span class="color-pink ml-1"><b>:</b></span></h2>
       <div class="flex flex-wrap gap-3">
         <a href="/chattanooga/guides/live-sports?tags=downtown" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="downtown">Downtown</a>
-        <a href="/chattanooga/guides/live-sports?tags=east-ridge" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="east-ridge">East Ridge</a>
+        <a href="/chattanooga/guides/live-sports?tags=south-broad" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="south-broad">South Broad</a>
         <a href="/chattanooga/guides/live-sports?tags=southside" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="southside">Southside</a>
+        <a href="/chattanooga/guides/live-sports?tags=midtown" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="midtown">Midtown</a>
+        <a href="/chattanooga/guides/live-sports?tags=north-chattanooga" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="north-chattanooga">North Chattanooga</a>
+        <a href="/chattanooga/guides/live-sports?tags=lookout-mountain" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="lookout-mountain">Lookout Mountain</a>
+        <a href="/chattanooga/guides/live-sports?tags=east-ridge" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="east-ridge">East Ridge</a>
+        <a href="/chattanooga/guides/live-sports?tags=east-brainerd" class="clickable-filter-tag px-5 py-2 text-white rounded-full text-base cursor-pointer transition-colors font-normal no-underline" style="background-color: #1a4d2e;" data-tag="east-brainerd">East Brainerd</a>
       </div>
     </div>
   </div>
@@ -112,8 +119,22 @@ import PageItemsFromFrontmatter from '../../../components/PageItemsFromFrontmatt
     <h2 class="text-3xl mb-2" style="font-family: 'Libre Baskerville', serif;">Professional Sports in Chattanooga<span class="color-pink ml-1"><b>.</b></span></h2>
     <p class="text-xl">Chattanooga has four active professional teams. Chattanooga FC plays MLS Next Pro soccer at Finley Stadium, backed by a vocal local fan base called the Chattahooligans. The Red Wolves bring a second pro soccer option in East Ridge. The Lookouts have been the city's baseball anchor since 1885, now at Erlanger Park on the South Broad waterfront. The Strike play ABA basketball at Midtown Arena with a scoring format that inflates points in the final minutes.</p>
     <div class="flex flex-wrap gap-4 mt-4">
-      <a href="/chattanooga/guides/live-music" class="page-item-link text-logoDarkGreen underline">Live music at Finley Stadium</a>
+      <a href="/chattanooga/guides/live-music" class="page-item-link text-logoDarkGreen underline">Live music guide</a>
       <a href="/chattanooga/guides/restaurants-with-a-view" class="page-item-link text-logoDarkGreen underline">Restaurants near Erlanger Park</a>
+    </div>
+  </div>
+  <div class="place-description hidden mb-10 mt-10 p-4 border border-black rounded-lg" data-place="collegiate">
+    <h2 class="text-3xl mb-2" style="font-family: 'Libre Baskerville', serif;">Collegiate Sports in Chattanooga<span class="color-pink ml-1"><b>.</b></span></h2>
+    <p class="text-xl">UTC competes at the FCS Division 1 level in the Southern Conference. The Mocs football team plays at Finley Stadium downtown; both basketball programs play at McKenzie Arena on McCallie Ave. Alumni include Terrell Owens, who played here from 1992 to 1995. Covenant College on Lookout Mountain fields men's and women's basketball teams with free admission to regular season games.</p>
+    <div class="flex flex-wrap gap-4 mt-4">
+      <a href="/chattanooga/guides/restaurants-with-a-view" class="page-item-link text-logoDarkGreen underline">Restaurants near Finley Stadium</a>
+    </div>
+  </div>
+  <div class="place-description hidden mb-10 mt-10 p-4 border border-black rounded-lg" data-place="spectator-event">
+    <h2 class="text-3xl mb-2" style="font-family: 'Libre Baskerville', serif;">Spectator Events in Chattanooga<span class="color-pink ml-1"><b>.</b></span></h2>
+    <p class="text-xl">Three recurring events bring athletes to Chattanooga that are free to watch. IRONMAN Chattanooga fills the downtown riverfront each September — athletes swim the Tennessee River, bike into North Georgia, then run a marathon back through downtown. The Head of the Hooch draws more than 6,000 rowers to Ross's Landing each November. Chattanooga Roller Derby runs home bouts in East Ridge through spring and summer.</p>
+    <div class="flex flex-wrap gap-4 mt-4">
+      <a href="/chattanooga/guides/outdoors" class="page-item-link text-logoDarkGreen underline">Outdoor adventures near the riverfront</a>
     </div>
   </div>
   <div class="place-description hidden mb-10 mt-10 p-4 border border-black rounded-lg" data-place="sports-bar">

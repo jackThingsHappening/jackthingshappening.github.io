@@ -9,7 +9,6 @@ import ExploreHeader from '../../../../components/ExploreHeader.astro';
 import { expandEvents, sortEvents } from '../../../../utils/expandEvents';
 
 const title = 'This Week in Chattanooga';
-const seoDescription = 'Events happening this week in Chattanooga, TN.';
 
 let allPosts = (Object.values(import.meta.glob('../**/*.mdx', { eager: true }))).filter(
   (post) => post.frontmatter.published !== false && !post.frontmatter.tags?.some((t: any) => t.type === 'city')
@@ -29,6 +28,46 @@ allPostsIncludingMultipleDates = allPostsIncludingMultipleDates
     return d >= firstDayOfWeek && d <= lastDayOfWeek;
   });
 allPostsIncludingMultipleDates = sortEvents(allPostsIncludingMultipleDates);
+
+const weekCount = allPostsIncludingMultipleDates.length;
+const seoDescription = weekCount > 0
+  ? `${weekCount} events this week in Chattanooga. Concerts, farmers markets, outdoor adventures, and local shows. Find something to do any night.`
+  : 'Events this week in Chattanooga, TN. Concerts, farmers markets, outdoor adventures, and local shows. Find something to do any night.';
+
+const baseUrl = 'https://thingshappening.com';
+
+function parseTimeStr(timeStr: string | undefined): string | null {
+  if (!timeStr || timeStr.toLowerCase() === 'varies') return null;
+  const match = timeStr.trim().split(/\s*(?:to|-)\s*/i)[0].match(/^(\d+)(?::(\d+))?\s*(am|pm)$/i);
+  if (!match) return null;
+  let h = parseInt(match[1]);
+  const m = match[2] ? parseInt(match[2]) : 0;
+  if (match[3].toLowerCase() === 'pm' && h !== 12) h += 12;
+  if (match[3].toLowerCase() === 'am' && h === 12) h = 0;
+  return `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '00')}:00`;
+}
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Events This Week in Chattanooga",
+  "url": `${baseUrl}/chattanooga/events/this-week/`,
+  "numberOfItems": allPostsIncludingMultipleDates.length,
+  "itemListElement": allPostsIncludingMultipleDates.map((e: any, i: number) => {
+    const t = parseTimeStr(e.time);
+    const item: any = {
+      "@type": "Event",
+      "name": e.title,
+      "startDate": t ? `${e.pubDate}T${t}` : e.pubDate,
+      "url": `${baseUrl}${e.url}`,
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    };
+    if (e.venue) item.location = { "@type": "Place", "name": e.venue, ...(e.address ? { "address": e.address } : {}) };
+    if (e.seoDescription) item.description = e.seoDescription;
+    return { "@type": "ListItem", "position": i + 1, "item": item };
+  }),
+};
 ---
 
 <html lang="en" class="dot-grid-bg">
@@ -43,6 +82,7 @@ allPostsIncludingMultipleDates = sortEvents(allPostsIncludingMultipleDates);
       {"@type":"ListItem","position": 3,"name":"Events This Week","item":"https://thingshappening.com/chattanooga/events/this-week" }
     ]
   })} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
 </head>
 <body class="text-black font-body leading-normal personality-casual">
   <Nav />

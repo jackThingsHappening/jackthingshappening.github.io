@@ -732,11 +732,48 @@ jack@thingshappening.com
 
 ---
 
+## takemetotn.com — 2026-12-02
+
+**Contact:** hello@takemetotn.com
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://takemetotn.com/date-night-chattanooga/ — Gate Eleven Distillery / live music section — "events calendar"
+2. https://takemetotn.com/cabin-rentals-chattanooga-tn/ — Buzzard's Roost section, Cloudland Canyon mention — "outdoors guide"
+3. https://takemetotn.com/rain-or-shine-these-12-tennessee-indoor-adventures-deliver-big-fun/ — Tennessee Aquarium section — "events calendar"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi,
+
+Your Take Me To TN date night guide names Gate Eleven Distillery's live music schedule down to the specific nights. That level of detail is rare in city guides.
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+A link to our events calendar (https://thingshappening.com/chattanooga/events/) in that section gives readers a full picture of what's on that same weekend — not just one venue.
+
+Two other options on your site:
+
+1. Cabin rentals guide — in the Buzzard's Roost section, after the Cloudland Canyon mention. Our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) gives cabin guests a planning resource for the whole trip.
+
+2. Tennessee indoor adventures — in the Tennessee Aquarium section. Our events calendar helps Chattanooga visitors find what else is on while they're in town.
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
 ## scratchmadesouthern.com — 2026-12-02
 
 **Contact:** scratchmadesouthern@gmail.com
 
-**Status:** Drafted
+**Status:** Sent
 
 **Placement pages:**
 1. https://scratchmadesouthern.com/2018/07/03/36-reasons-visit-chattanooga/ — events cluster (Wine Over Water, Riverbend, Head of the Hooch) — "Chattanooga events calendar"
@@ -756,6 +793,101 @@ ThingsHappening.com is a free Chattanooga events and guides site.
 I'd like to partner on a link exchange. Our events calendar (https://thingshappening.com/chattanooga/events/) fits your events cluster section. It gives your readers a way to check what's on before they visit. In return, we link to your 36 reasons post from our Only in Chattanooga guide (https://thingshappening.com/chattanooga/guides/only-in-chattanooga/).
 
 Your fall Chattanooga guide works too. A link in the 3 Sisters Bluegrass or Wine Over Water section points readers to the same calendar.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## thesoutherntravelista.com — 2026-12-02
+
+**Contact:** contact@thesoutherntravelista.com
+
+**Status:** Drafted
+
+**Placement pages:**
+1. https://thesoutherntravelista.com/tennessee-spring-break-ideas/ — Chattanooga section — "events calendar"
+2. https://thesoutherntravelista.com/best-places-to-visit-in-tennessee/ — Chattanooga / Outdoor Adventures section — "outdoors guide"
+3. https://thesoutherntravelista.com/best-places-to-live-in-east-tennessee/ — Chattanooga section — "things happening in Chattanooga"
+
+**Drafted message:**
+
+Subject: Link exchange — ThingsHappening.com
+
+Hi Tina,
+
+Your Southern Travelista spring break guide pairs the Tennessee Aquarium with Lookout Mountain and the Incline Railway in the same Chattanooga section. That balance helps readers planning a trip with both kids and outdoor adventurers in the group.
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+I'd like to partner on a link exchange. We link to your spring break guide (https://thesoutherntravelista.com/tennessee-spring-break-ideas/) from our Only in Chattanooga guide (https://thingshappening.com/chattanooga/guides/only-in-chattanooga/). In return, a link to our events calendar (https://thingshappening.com/chattanooga/events/) in your Chattanooga section helps your readers find what's on that weekend.
+
+Your best-places-to-visit post works too. After "Chattanooga is hands-down my favorite town in Tennessee," linking to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) gives readers the full activity calendar.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## asipoftee.com — 2026-12-02
+
+**Contact:** Email obfuscated (Cloudflare-protected). Work-with-me page at https://asipoftee.com/work-with-me/ — email is tee@asipoftee.com per site copy.
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://asipoftee.com/things-to-do-in-chattanooga/ — "Hike the Beautiful Trails" section — "outdoor activities in Chattanooga"
+2. https://asipoftee.com/12-best-hikes-in-chattanooga-tn/ — Rainbow Lake Trail section — "outdoor guide for Chattanooga"
+3. https://asipoftee.com/weekend-winter-getaways-from-atlanta/ — Chattanooga section — "outdoor activities in Chattanooga"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Your A Sip of Tee Chattanooga guide covers cliff jumping, paragliding, and underground waterfalls in one post. No other guide I've seen treats Chattanooga as a pure adventure destination from the first line.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+A link to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) fits in the "Hike the Beautiful Trails" section. It gives readers a planning resource for the full outdoor calendar, not just trails.
+
+Two other options on your site:
+
+1. 12 Best Hikes in Chattanooga — Rainbow Lake Trail section, alongside your AllTrails recommendation.
+2. Weekend Winter Getaways from Atlanta — Chattanooga section, after "Chattanooga is really well known for its outdoor scenery."
+
+$200 for one permanent, do-follow link on any of the three pages.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## guidedbydestiny.com — 2026-12-02
+
+**Contact:** destiny@guidedbydestiny.com
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://www.guidedbydestiny.com/a-weekend-in-chattanooga-tennessee/ — Foster Falls section — "outdoor activities in Chattanooga"
+2. https://www.guidedbydestiny.com/2-week-southeast-usa-road-trip/ — Chattanooga section (Day 12-14) — "things to do in Chattanooga"
+
+**Drafted message:**
+
+Subject: Link exchange — ThingsHappening.com
+
+Hi Destiny,
+
+Your Guided by Destiny Chattanooga guide names Foster Falls and North Chickamauga Creek alongside the brewery scene. That mix is rare in a weekend guide.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to partner on a link exchange. We link to your Chattanooga weekend guide (https://www.guidedbydestiny.com/a-weekend-in-chattanooga-tennessee/) from our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/). You'd add a link to our outdoors guide in your Foster Falls section. It gives readers the full Chattanooga outdoor calendar.
+
+Your 2-week Southeast road trip works as an alternative placement. The Chattanooga section calls the city "a mix of outdoor adventure and walkable downtown." A link to our outdoors guide fits that section naturally.
 
 Thanks,
 Jack Byrum

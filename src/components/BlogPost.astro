@@ -112,6 +112,19 @@ const relatedGuide = tags
 const venueSlug = tags?.find((t: any) => t.type === 'place')?.tag ?? null;
 const venuePage = venueSlug && venueBySlug[venueSlug] ? `/chattanooga/venues/${venueSlug}` : null;
 
+const GUIDE_TO_EVENT_TAG: Record<string, { tag: string; label: string }> = {
+  'live-music':             { tag: 'music',           label: 'live music' },
+  'performance-arts':       { tag: 'live-performance', label: 'performing arts' },
+  'live-sports':            { tag: 'sports',           label: 'live sports' },
+  'breweries-and-wineries': { tag: 'brewery',          label: 'brewery' },
+  'exhibits':               { tag: 'museum',           label: 'museum' },
+  'outdoors':               { tag: 'outdoors',         label: 'outdoor' },
+};
+const guideSlug = pathname?.includes('/guides/')
+  ? pathname.replace(/\/$/, '').split('/').pop() ?? null
+  : null;
+const guideEventLink = guideSlug ? (GUIDE_TO_EVENT_TAG[guideSlug] ?? null) : null;
+
 const isEventPage = pathname?.includes('/events/');
 const allEvents = isEventPage ? await Astro.glob('../pages/chattanooga/events/**/*.mdx') : [];
 
@@ -480,6 +493,15 @@ const similarEvents = currentGenreTags.length > 0
       </div>
     )}
   </div>
+
+  {guideEventLink && (
+    <div class="mt-10 pt-6 border-t border-gray-200">
+      <p class="text-logoDarkGreen text-base uppercase tracking-widest mb-2">Upcoming events</p>
+      <a href={`/chattanooga/events/tag/${guideEventLink.tag}/`} class="text-customGreen1 font-semibold text-xl underline decoration-logoDarkGreen underline-offset-8 hover:opacity-70 transition-opacity">
+        See upcoming {guideEventLink.label} events in Chattanooga →
+      </a>
+    </div>
+  )}
 
   {venueEvents.length > 0 && (
     <div class="mt-10 pt-6 border-t border-gray-200">

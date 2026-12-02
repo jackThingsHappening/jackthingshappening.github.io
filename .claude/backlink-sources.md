@@ -36,8 +36,22 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-11-22 | chattanooga.gov | Unknown — no contact found yet | Yes | https://chattanooga.gov/stay-informed/new-residents |
 | 2026-11-28 | chrisandsara.com | Email: hello@chrisandsara.com | Yes | https://www.chrisandsara.com/work-with-us |
 | 2026-11-28 | jessicalhair.com | Contact form only (no public email) | Yes | https://www.jessicalhair.com/contact |
-| 2026-12-02 | takemetotn.com | Email: hello@takemetotn.com | No | https://takemetotn.com/work-with-us/ |
-| 2026-12-02 | thesoutherntravelista.com | Email: contact@thesoutherntravelista.com | No | https://thesoutherntravelista.com/contact-me/ |
-| 2026-12-02 | asipoftee.com | Work-with-me form + Instagram @_asipoftee_ (email obfuscated) | No | https://asipoftee.com/work-with-me/ |
-| 2026-12-02 | annafeasts.com | Email: annafeasts@gmail.com | No | https://www.annafeasts.com/contact |
-| 2026-12-02 | guidedbydestiny.com | Email: destiny@guidedbydestiny.com | No | https://www.guidedbydestiny.com/contact/ |
+| 2026-12-02 | takemetotn.com | Email: hello@takemetotn.com | Yes | https://takemetotn.com/work-with-us/ |
+| 2026-12-02 | thesoutherntravelista.com | Exchange candidate — Email: contact@thesoutherntravelista.com | Yes | https://thesoutherntravelista.com/contact-me/ |
+| 2026-12-02 | asipoftee.com | Email: tee@asipoftee.com (obfuscated on site) | Yes | https://asipoftee.com/work-with-me/ |
+| 2026-12-02 | annafeasts.com | Email: annafeasts@gmail.com | No fit | https://www.annafeasts.com/contact |
+| 2026-12-02 | guidedbydestiny.com | Exchange candidate — Email: destiny@guidedbydestiny.com | Yes | https://www.guidedbydestiny.com/contact/ |
+| 2026-12-02 | thehomebodytourist.com | Pending — Paid candidate | No | https://thehomebodytourist.com/work-with-me/ |
+| 2026-12-02 | daytripqueen.com | Pending — Exchange candidate | No | https://daytripqueen.com/about/ |
+| 2026-12-02 | thenatureseeker.com | Pending — Exchange candidate | No | https://thenatureseeker.com/contact/ |
+| 2026-12-02 | lovepeaceandtinyfeet.com | Pending — Paid candidate | No | https://lovepeaceandtinyfeet.com/ |
+| 2026-12-02 | thenightlifehiker.com | Pending — Exchange candidate | No | https://thenightlifehiker.com/contact/ |
+| 2026-12-02 | totennessee.com | Pending — Paid candidate | No | https://totennessee.com/ |
+| 2026-12-02 | thetruthtraveller.com | Pending — Paid candidate | No | https://www.thetruthtraveller.com/work-with-me |
+| 2026-12-02 | unearththevoyage.com | Pending — Exchange candidate | No | https://unearththevoyage.com/ |
+| 2026-12-02 | forthrightfoodfoto.substack.com | Pending — Exchange candidate | No | https://forthrightfoodfoto.substack.com/ |
+| 2026-12-02 | livingandlocal.net | Pending — Exchange candidate | No | https://www.livingandlocal.net/ |
+| 2026-12-02 | thelocalpalate.com | Pending — Paid candidate | No | https://thelocalpalate.com/advertise/ |
+| 2026-12-02 | retiresouthern.com | Pending — Paid candidate | No | https://www.retiresouthern.com/ |
+| 2026-12-02 | drivesanddetours.com | Pending — Exchange candidate | No | https://www.drivesanddetours.com/ |
+| 2026-12-02 | roadtriproaming.com | Pending — Exchange candidate | No | https://roadtriproaming.com/ |

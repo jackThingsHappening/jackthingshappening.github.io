@@ -75,6 +75,15 @@ const eventImage = ogImage
   : 'https://thingshappening.com/images/social.png';
 
 const baseUrl = 'https://thingshappening.com';
+
+const eventPageTitle = (() => {
+  if (!venue || !pubDate || seoTitle) return null;
+  const d = new Date(pubDate + 'T00:00:00');
+  const dateStr = d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  const baseName = matchedDetails?.eventTitle || title;
+  return `${baseName} at ${venue} - ${dateStr}`;
+})();
+
 const isGuide = !venue && !pubDate && !!readTime;
 const isAboutPage = Astro.url.pathname.replace(/\/$/, '') === '/about';
 const pathParts = Astro.url.pathname.replace(/\/$/, '').split('/').filter(Boolean);
@@ -90,7 +99,7 @@ const breadcrumbItems = pathParts.length >= 2
 ---
 <html lang={ content.lang || 'en' }>
   <head>
-    <BaseHead title={seoTitle || title} description={seoDescription || description} ogImage={ogImage ? `https://thingshappening.com${ogImage}` : undefined} />
+    <BaseHead title={seoTitle || eventPageTitle || title} description={seoDescription || description} ogImage={ogImage ? `https://thingshappening.com${ogImage}` : undefined} />
     <script is:inline>
       if (window.location.search.includes('tags=') || window.location.search.includes('date=')) {
         var meta = document.createElement('meta');
