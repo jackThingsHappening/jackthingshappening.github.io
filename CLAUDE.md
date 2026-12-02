@@ -43,10 +43,24 @@ No grey fonts or borders. Use black, white, or site colors (customGreen1, logoDa
 Always verify URLs against the actual file structure before writing them into emails, logs, or content. Do not guess.
 
 Key pages:
-- Events calendar: `thingshappening.com/chattanooga/events/page/1/`
-- Outdoors guide: `thingshappening.com/chattanooga/guides/outdoors/`
+- Events calendar: `thingshappening.com/chattanooga/events/`
+- Guides index: `thingshappening.com/chattanooga/guides/`
+
+Guides:
+- Outdoors: `thingshappening.com/chattanooga/guides/outdoors/`
 - Only in Chattanooga: `thingshappening.com/chattanooga/guides/only-in-chattanooga/`
 - Cloudland Canyon: `thingshappening.com/chattanooga/guides/cloudland-canyon/`
+- North Shore: `thingshappening.com/chattanooga/guides/north-shore/`
+- Breweries & Wineries: `thingshappening.com/chattanooga/guides/breweries-and-wineries/`
+- Restaurants with a View: `thingshappening.com/chattanooga/guides/restaurants-with-a-view/`
+- Desserts & Sweet Treats: `thingshappening.com/chattanooga/guides/confections/`
+- Coffee Shops: `thingshappening.com/chattanooga/guides/coffeeshops/`
+- Live Music: `thingshappening.com/chattanooga/guides/live-music/`
+- Live Sports: `thingshappening.com/chattanooga/guides/live-sports/`
+- Performing Arts: `thingshappening.com/chattanooga/guides/performance-arts/`
+- Museums & Exhibits: `thingshappening.com/chattanooga/guides/exhibits/`
+- Guided Tours: `thingshappening.com/chattanooga/guides/tours/`
+- Weekend Hosting (Choo Choo Edition): `thingshappening.com/chattanooga/guides/weekend-hosting-chattanooga-choo-choo-edition/`
 
 ## Token Efficiency
 

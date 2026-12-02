@@ -86,26 +86,28 @@ Based on the target site's content, pick the most relevant ThingsHappening.com g
 Available guides:
 
 **Outdoor / nature**
-- Outdoors: thingshappening.com/chattanooga/guides/outdoors/ — hiking, nature, outdoor activities
-- Cloudland Canyon: thingshappening.com/chattanooga/guides/cloudland-canyon/ — use when the target page mentions Cloudland Canyon directly
+- Outdoors: https://thingshappening.com/chattanooga/guides/outdoors/ — hiking, nature, outdoor activities
+- Cloudland Canyon: https://thingshappening.com/chattanooga/guides/cloudland-canyon/ — use when the target page mentions Cloudland Canyon directly
 
 **Food & drink**
-- Breweries & Wineries: thingshappening.com/chattanooga/guides/breweries-and-wineries/
-- Restaurants with a View: thingshappening.com/chattanooga/guides/restaurants-with-a-view/
-- Desserts & Sweet Treats: thingshappening.com/chattanooga/guides/confections/
-- Coffee Shops: thingshappening.com/chattanooga/guides/coffeeshops/
+- Breweries & Wineries: https://thingshappening.com/chattanooga/guides/breweries-and-wineries/
+- Restaurants with a View: https://thingshappening.com/chattanooga/guides/restaurants-with-a-view/
+- Desserts & Sweet Treats: https://thingshappening.com/chattanooga/guides/confections/
+- Coffee Shops: https://thingshappening.com/chattanooga/guides/coffeeshops/
 
 **Entertainment & culture**
-- Live Music: thingshappening.com/chattanooga/guides/live-music/
-- Live Sports: thingshappening.com/chattanooga/guides/live-sports/
-- Performing Arts: thingshappening.com/chattanooga/guides/performance-arts/
-- Museums & Exhibits: thingshappening.com/chattanooga/guides/exhibits/
-- Guided Tours: thingshappening.com/chattanooga/guides/tours/
+- Live Music: https://thingshappening.com/chattanooga/guides/live-music/
+- Live Sports: https://thingshappening.com/chattanooga/guides/live-sports/
+- Performing Arts: https://thingshappening.com/chattanooga/guides/performance-arts/
+- Museums & Exhibits: https://thingshappening.com/chattanooga/guides/exhibits/
+- Guided Tours: https://thingshappening.com/chattanooga/guides/tours/
 
 **General Chattanooga**
-- Only in Chattanooga: thingshappening.com/chattanooga/guides/only-in-chattanooga/ — unique local shops and experiences; use for general Chattanooga travel or "things to do" content
+- Only in Chattanooga: https://thingshappening.com/chattanooga/guides/only-in-chattanooga/ — unique local shops and experiences; use for general Chattanooga travel or "things to do" content
+- North Shore: https://thingshappening.com/chattanooga/guides/north-shore/ — North Shore neighborhood guide; use when the target page mentions the North Shore or Frazier Avenue area
+- Events calendar: https://thingshappening.com/chattanooga/events/ — use when the target page covers events, festivals, or activities
 
-If the target page mentions Cloudland Canyon specifically, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the specific alternative. Use this language: "I'd prefer a link to our outdoors guide (URL) — it covers all Chattanooga outdoor activities. Our Cloudland Canyon guide (URL) is a natural fit too if you'd rather keep it specific."
+If the target page mentions Cloudland Canyon specifically, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the specific alternative. Use this language: "I'd prefer a link to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) — it covers all Chattanooga outdoor activities. Our Cloudland Canyon guide (https://thingshappening.com/chattanooga/guides/cloudland-canyon/) is a natural fit too if you'd rather keep it specific."
 
 If no single guide is an obvious match, default to Only in Chattanooga or Outdoors. Use the homepage only if no guide fits at all.
 
@@ -136,6 +138,7 @@ Record the final decision — it drives how Step 4 is written.
 - Name specific pages and placements — the recipient should do no work
 - STE: sentences under 20 words, active voice, no filler phrases
 - No em dashes, no hedges
+- All ThingsHappening.com URLs must include the full `https://` prefix
 - Redirect ask ("If you're not the right person, would you mind passing this along?") — only for organizations, never for solo creators
 
 **If exchange (decided in Step 3c):**

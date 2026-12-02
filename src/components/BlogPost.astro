@@ -160,8 +160,7 @@ const similarEvents = currentGenreTags.length > 0
  </header>
   {hasMetadata && <div class="max-w-5xl content max-w-5xl mx-auto px-3 text-lg">
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-1">
-      {pubDate ? <div><span class="font-semibold">When:</span> {pubDate} {`(${dayOfWeek})`}</div> : ""}
-      {time ? <div><span class="font-semibold">Time:</span> {time}</div> : ""}
+      {(pubDate || time) ? <div><span class="font-semibold">When:</span> {pubDate ? `${pubDate} (${dayOfWeek})` : ''}{pubDate && time ? ' · ' : ''}{time ?? ''}</div> : ""}
       {venue ? <div><span class="font-semibold">Venue:</span> {venuePage ? <a href={venuePage} class="underline hover:text-customGreen1">{venue}</a> : venue}</div> : ""}
       {venueDetails ? <div><span class="font-semibold">Venue Details:</span> {venueDetails}</div> : ""}
       {address ? <div><span class="font-semibold">Address:</span> {address}</div> : ""}
