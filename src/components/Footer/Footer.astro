@@ -6,10 +6,11 @@ const { dotGrid = false } = Astro.props;
 
 <footer class={`py-6 lg:py-12 flex flex-col px-4 md:px-8 lg:px-16${dotGrid ? ' dot-grid-bg' : ''}`}>
   <div data-test="footer-text">&copy;<script type="text/javascript"> document.write(new Date().getFullYear()); </script> thingshappening</div>
+  <a href="/">Home</a>
   <a href="/about">About</a>
-  <a href="/contact">Contact</a>
-  <a href="/privacy-policy">Privacy Policy</a>
-  <a href="/terms-and-conditions">Terms and Conditions</a>
+  <a href="/contact" rel="nofollow">Contact</a>
+  <a href="/privacy-policy" rel="nofollow">Privacy Policy</a>
+  <a href="/terms-and-conditions" rel="nofollow">Terms and Conditions</a>
   <!-- <Social /> -->
 </footer>
 

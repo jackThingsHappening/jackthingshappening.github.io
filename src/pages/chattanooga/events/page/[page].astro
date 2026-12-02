@@ -23,7 +23,8 @@ export async function getStaticPaths({ paginate }) {
     expanded.filter((e) => new Date(e.pubDate + 'T00:00:00') >= today)
   );
 
-  return paginate(futureEvents, { pageSize: 15 });
+  const paths = paginate(futureEvents, { pageSize: 15 });
+  return paths.filter((p: any) => p.params.page !== '1');
 }
 
 const { page } = Astro.props;

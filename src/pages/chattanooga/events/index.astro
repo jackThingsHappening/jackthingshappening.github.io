@@ -1,0 +1,72 @@
+---
+import BaseHead from '../../../components/Head/BaseHead.astro';
+import Nav from '../../../components/Nav.astro';
+import Card from '../../../components/Card.astro';
+import Footer from '../../../components/Footer/Footer.astro';
+import Paginator from '../../../components/Paginator.astro';
+import ExploreHeader from '../../../components/ExploreHeader.astro';
+import EventsNav from '../../../components/EventsNav.astro';
+import { expandEvents, sortEvents } from '../../../utils/expandEvents';
+import RecurringToggle from '../../../components/RecurringToggle.astro';
+
+const PAGE_SIZE = 15;
+
+const allPosts = (Object.values(import.meta.glob('./**/*.mdx', { eager: true }))).filter(
+  (post: any) => post.frontmatter.published !== false && !post.frontmatter.tags?.some((t: any) => t.type === 'city')
+);
+
+const expanded = expandEvents(allPosts);
+
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+
+const futureEvents = sortEvents(
+  expanded.filter((e: any) => new Date(e.pubDate + 'T00:00:00') >= today)
+);
+
+const pageData = futureEvents.slice(0, PAGE_SIZE);
+const hasNext = futureEvents.length > PAGE_SIZE;
+
+const page = {
+  data: pageData,
+  currentPage: 1,
+  url: {
+    prev: undefined,
+    next: hasNext ? '/chattanooga/events/page/2/' : undefined,
+  },
+};
+---
+
+<html lang="en" class="dot-grid-bg">
+<head>
+  <BaseHead title="Events in Chattanooga" description="Upcoming events in Chattanooga, TN." />
+</head>
+<body class="text-black font-body leading-normal personality-casual">
+  <Nav />
+  <main>
+    <article class="w-full px-4 md:px-8 lg:px-16 mt-8 pb-4">
+      <ExploreHeader
+        subheading="A simpler way to find things happening in Chattanooga"
+        headingClass="font-jakarta font-bold text-5xl md:text-6xl leading-[1.2]"
+        subheadingClass="text-black text-3xl mt-3 mb-6"
+      >
+        <span class="text-customGreen1">Events</span> in Chattanooga
+      </ExploreHeader>
+      <EventsNav active="all" />
+      <div class="mt-6">
+        <RecurringToggle containerId="page-events-grid" />
+      </div>
+      <section id="page-events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 pt-4 pb-8" data-test="articles-section">
+        {pageData.map((event: any) => (
+          <div class="col-span-1" data-recurring={event.recurring ? 'true' : 'false'}><Card post={event} /></div>
+        ))}
+        {pageData.length === 0 && (
+          <p class="col-span-3 text-xl text-black">No upcoming events — check back soon.</p>
+        )}
+      </section>
+      <Paginator page={page} />
+    </article>
+  </main>
+  <Footer />
+</body>
+</html>

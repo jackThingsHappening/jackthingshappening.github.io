@@ -38,6 +38,16 @@ This applies to guide copy, event descriptions, editorials, and any prose writte
 
 No grey fonts or borders. Use black, white, or site colors (customGreen1, logoDarkGreen) instead.
 
+## Canonical Site URLs
+
+Always verify URLs against the actual file structure before writing them into emails, logs, or content. Do not guess.
+
+Key pages:
+- Events calendar: `thingshappening.com/chattanooga/events/page/1/`
+- Outdoors guide: `thingshappening.com/chattanooga/guides/outdoors/`
+- Only in Chattanooga: `thingshappening.com/chattanooga/guides/only-in-chattanooga/`
+- Cloudland Canyon: `thingshappening.com/chattanooga/guides/cloudland-canyon/`
+
 ## Token Efficiency
 
 When processing multiple MDX files in a batch, do not use Read+Edit per file — that doubles tool calls and burns tokens fast. Use a single Bash script with python3 to read and write all files in one pass. Reserve Read+Edit for single-file runs where precision matters.

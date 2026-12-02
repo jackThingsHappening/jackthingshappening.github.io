@@ -117,7 +117,7 @@ jack@thingshappening.com
 **Agreed structure (pending her reply):** 2 links each
 
 **Exploring Chatt → Things Happening:**
-1. One Day Downtown Itinerary → thingshappening.com/chattanooga/events/this-weekend
+1. One Day Downtown Itinerary → thingshappening.com/chattanooga/events/page/1/this-weekend
 2. 127 Yardsale / Burger Week → thingshappening.com/chattanooga/guides/breweries-and-wineries
 
 **Things Happening → Exploring Chatt (already live in code):**
@@ -460,7 +460,7 @@ Hi Chris and Sara,
 
 Your Chattanooga guide covers the Market and Lookouts in the Events section. Readers see those listings and want to know what else is on while they're in town. ThingsHappening.com is a free Chattanooga events and guides site.
 
-A link to our events calendar (thingshappening.com/chattanooga/events/) would fit in either spot:
+A link to our events calendar (thingshappening.com/chattanooga/events/page/1/) would fit in either spot:
 
 1. Chattanooga Market section — after "all while enjoying live music performances." Gives readers a way to check what else is on that weekend.
 2. Lookouts Baseball section — after "you'll be treated to views of Lookout Mountain, the team's namesake." Points readers toward other things to do during their visit.
@@ -653,7 +653,7 @@ Hi Andrea,
 
 Your A Capone Connection Chattanooga guide includes this line: "Make sure you check out their calendar to see what festivals, concerts, and sporting events are happening during your visit." That sentence needs a link. ThingsHappening.com is a free Chattanooga events and guides site.
 
-I'd prefer a link to our events calendar (thingshappening.com/chattanooga/events/) in that Downtown Chattanooga section. Two other natural spots if you'd prefer:
+I'd prefer a link to our events calendar (thingshappening.com/chattanooga/events/page/1/) in that Downtown Chattanooga section. Two other natural spots if you'd prefer:
 
 1. Lookout Mountain guide - after "Many people like to stay in Chattanooga Tennessee because it is SUCH a cute town!" A link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) gives readers a next step for the city.
 
@@ -691,6 +691,40 @@ ThingsHappening.com is a free Chattanooga events and outdoor guides site.
 I'd like to partner on a link exchange. A link to your Chattanooga guide from our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/) gives our readers a next stop for planning the city. In return, a link to our outdoors guide (thingshappening.com/chattanooga/guides/outdoors/) in your Lookout Mountain section gives your readers the full Chattanooga outdoor calendar.
 
 The Chattanooga Market section works too if you'd prefer — linking "things happening in Chattanooga" after the vendor list fits just as naturally.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## verbalgoldblog.com — 2026-12-02
+
+**Contact:** [email protected]
+
+**Status:** Drafted
+
+**Placement pages:**
+1. https://www.verbalgoldblog.com/13-things-to-do-in-chattanooga/ — Bluegrass Festival section — "Chattanooga events calendar"
+2. https://www.verbalgoldblog.com/13-things-to-do-in-chattanooga/ — Northshore District section — "Only in Chattanooga guide"
+3. https://www.verbalgoldblog.com/13-things-to-do-in-chattanooga/ — Bluff View Art District section — "Only in Chattanooga guide"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi Ady,
+
+Your Verbal Gold Blog guide names Three Sisters Bluegrass Festival specifically. Most city guides just say "live music."
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+Our events calendar (thingshappening.com/chattanooga/events/page/1/) fits in the Bluegrass Festival section. It gives readers a way to check what else is on that weekend. Two other spots on the same post work too:
+
+1. Northshore District section, after the line about Renaissance and Coolidge parks. A link to our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/) gives readers more local shops and spots to explore.
+2. Bluff View Art District section, after your note on the roasted coffee and house-grown herbs. Same guide fits here.
+
+$200 for one permanent, do-follow link on any of the three spots.
 
 Thanks,
 Jack Byrum

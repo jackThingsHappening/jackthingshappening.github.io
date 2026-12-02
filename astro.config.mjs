@@ -46,6 +46,9 @@ function buildLastmodMap() {
 const lastmodMap = buildLastmodMap();
 
 export default defineConfig({
+  redirects: {
+    '/chattanooga/events/page/1': '/chattanooga/events',
+  },
   integrations: [
     mdx(),
     sitemap({

@@ -30,9 +30,14 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-10-01 | tennesseetrekkn.com | Email: angela@tennesseetrekkn.com | Yes | https://tennesseetrekkn.com/contact-tennessee-trekkn/ |
 | 2026-10-01 | waybacktours.com | Facebook message only (no email, no contact form) | Yes | https://www.facebook.com/people/Wayback-Tours/61575528340614/ |
 | 2026-10-01 | mymacroscopiclife.com | Email: sarahnicole@mymacroscopiclife.com | Yes | https://mymacroscopiclife.com/contact |
-| 2026-10-01 | onlybyland.com | Pending | No | https://onlybyland.com/ |
-| 2026-10-01 | verbalgoldblog.com | Pending | No | https://www.verbalgoldblog.com/ |
+| 2026-10-01 | onlybyland.com | Contact form only (no public email) | No fit | https://onlybyland.com/home/contact/ |
+| 2026-10-01 | verbalgoldblog.com | Email: [email protected] | Yes | https://www.verbalgoldblog.com/services/ |
 | 2026-10-01 | scratchmadesouthern.com | Pending | No | https://scratchmadesouthern.com/ |
 | 2026-11-22 | chattanooga.gov | Unknown — no contact found yet | Yes | https://chattanooga.gov/stay-informed/new-residents |
 | 2026-11-28 | chrisandsara.com | Email: hello@chrisandsara.com | Yes | https://www.chrisandsara.com/work-with-us |
 | 2026-11-28 | jessicalhair.com | Contact form only (no public email) | Yes | https://www.jessicalhair.com/contact |
+| 2026-12-02 | takemetotn.com | Email: hello@takemetotn.com | No | https://takemetotn.com/work-with-us/ |
+| 2026-12-02 | thesoutherntravelista.com | Email: contact@thesoutherntravelista.com | No | https://thesoutherntravelista.com/contact-me/ |
+| 2026-12-02 | asipoftee.com | Work-with-me form + Instagram @_asipoftee_ (email obfuscated) | No | https://asipoftee.com/work-with-me/ |
+| 2026-12-02 | annafeasts.com | Email: annafeasts@gmail.com | No | https://www.annafeasts.com/contact |
+| 2026-12-02 | guidedbydestiny.com | Email: destiny@guidedbydestiny.com | No | https://www.guidedbydestiny.com/contact/ |
