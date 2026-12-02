@@ -32,7 +32,7 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-10-01 | mymacroscopiclife.com | Email: sarahnicole@mymacroscopiclife.com | Yes | https://mymacroscopiclife.com/contact |
 | 2026-10-01 | onlybyland.com | Contact form only (no public email) | No fit | https://onlybyland.com/home/contact/ |
 | 2026-10-01 | verbalgoldblog.com | Email: [email protected] | Yes | https://www.verbalgoldblog.com/services/ |
-| 2026-10-01 | scratchmadesouthern.com | Pending | No | https://scratchmadesouthern.com/ |
+| 2026-10-01 | scratchmadesouthern.com | Email: scratchmadesouthern@gmail.com | Yes | https://scratchmadesouthern.com/about |
 | 2026-11-22 | chattanooga.gov | Unknown — no contact found yet | Yes | https://chattanooga.gov/stay-informed/new-residents |
 | 2026-11-28 | chrisandsara.com | Email: hello@chrisandsara.com | Yes | https://www.chrisandsara.com/work-with-us |
 | 2026-11-28 | jessicalhair.com | Contact form only (no public email) | Yes | https://www.jessicalhair.com/contact |

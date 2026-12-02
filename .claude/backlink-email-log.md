@@ -702,7 +702,7 @@ jack@thingshappening.com
 
 **Contact:** [email protected]
 
-**Status:** Drafted
+**Status:** sent
 
 **Placement pages:**
 1. https://www.verbalgoldblog.com/13-things-to-do-in-chattanooga/ — Bluegrass Festival section — "Chattanooga events calendar"
@@ -725,6 +725,37 @@ Our events calendar (thingshappening.com/chattanooga/events/page/1/) fits in the
 2. Bluff View Art District section, after your note on the roasted coffee and house-grown herbs. Same guide fits here.
 
 $200 for one permanent, do-follow link on any of the three spots.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## scratchmadesouthern.com — 2026-12-02
+
+**Contact:** scratchmadesouthern@gmail.com
+
+**Status:** Drafted
+
+**Placement pages:**
+1. https://scratchmadesouthern.com/2018/07/03/36-reasons-visit-chattanooga/ — events cluster (Wine Over Water, Riverbend, Head of the Hooch) — "Chattanooga events calendar"
+2. https://scratchmadesouthern.com/2017/09/21/best-things-fall-chattanooga/ — 3 Sisters Bluegrass or Wine Over Water section — "Chattanooga fall events"
+3. https://scratchmadesouthern.com/2017/04/03/chattanooga-travel-guide/ — For the Outdoorsy Types section — "outdoor activities in Chattanooga"
+
+**Drafted message:**
+
+Subject: Link exchange — ThingsHappening.com
+
+Hi Kate,
+
+Your Scratchmade Southern "36 Reasons" post names events that most guides skip: Wine Over Water, Riverbend, Head of the Hooch. Readers planning those trips need a live events resource alongside the article.
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+I'd like to partner on a link exchange. Our events calendar (thingshappening.com/chattanooga/events/page/1/) fits your events cluster section. It gives your readers a way to check what's on before they visit. In return, we link to your 36 reasons post from our Only in Chattanooga guide (thingshappening.com/chattanooga/guides/only-in-chattanooga/).
+
+Your fall Chattanooga guide works too. A link in the 3 Sisters Bluegrass or Wine Over Water section points readers to the same calendar.
 
 Thanks,
 Jack Byrum
