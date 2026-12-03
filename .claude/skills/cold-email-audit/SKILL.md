@@ -48,6 +48,8 @@ One sentence. What is the biggest thing holding this email back?
 
 Produce a clean rewrite that passes all principles. Keep it short — no more than four short paragraphs. Sign as Jack Byrum, ThingsHappening.com.
 
+Always open with a greeting: "Hi [Name]," on its own line. Use the recipient's first name. If the name is unknown, use "Hi," — never skip the greeting entirely.
+
 Include one specific compliment drawn from the recipient's actual content — one sentence, active voice, specific enough to prove you read it. For exchange proposals, frame the ask as a partnership rather than a transaction.
 
 Show the rewrite in a code block so it is easy to copy.

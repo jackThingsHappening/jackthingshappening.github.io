@@ -99,7 +99,28 @@ If the target page mentions Cloudland Canyon specifically, offer both: outdoors 
 
 If no single guide is an obvious match, default to Only in Chattanooga or Outdoors. Use the homepage only if no guide fits at all.
 
-## Step 3c — Choose the approach: exchange or paid
+## Step 3c — Check Domain Rating
+
+Look up the target domain's DR before deciding on a price.
+
+**If Ahrefs MCP tools are available in this session:**
+Call the domain metrics tool for the target domain and read the DR value.
+
+**If Ahrefs MCP is not available:**
+Try DataForSEO domain metrics tools if available. Otherwise, note DR as unknown and default to the lowest tier.
+
+**Pricing tiers (paid placements only):**
+
+| DR | Offer |
+|---|---|
+| 0-20 | Skip paid. Offer exchange instead. If no exchange fit exists, max $25-50. |
+| 21-40 | $75-100 |
+| 41-60 | $150-200 |
+| 60+ | Negotiate. Start at $200, go higher based on traffic and niche relevance. |
+
+Record the DR and the offer price. Use this price in Step 4. Do not default to $200.
+
+## Step 3d — Choose the approach: exchange or paid
 
 Check the sources file row for this domain first. If the Contact Method field contains `Exchange candidate` or `Paid candidate` (set by `/find-backlink-sources`), use that as your starting signal.
 
@@ -147,7 +168,7 @@ Structure:
 4. Additional placement options if relevant
 5. Redirect ask if the target is an organization
 
-Offer: $200 for one permanent, do-follow link on one of the three pages.
+Offer: use the price from Step 3c based on DR. State the price directly in the email body.
 
 Subject line: `Paid link placement — thingshappening.com`
 

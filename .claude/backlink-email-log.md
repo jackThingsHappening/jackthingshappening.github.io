@@ -846,6 +846,8 @@ jack@thingshappening.com
 
 Subject: Paid link placement — thingshappening.com
 
+Hi Tee,
+
 Your A Sip of Tee Chattanooga guide covers cliff jumping, paragliding, and underground waterfalls in one post. No other guide I've seen treats Chattanooga as a pure adventure destination from the first line.
 
 ThingsHappening.com is a free Chattanooga events and outdoor guides site.
@@ -888,6 +890,41 @@ ThingsHappening.com is a free Chattanooga events and outdoor guides site.
 I'd like to partner on a link exchange. We link to your Chattanooga weekend guide (https://www.guidedbydestiny.com/a-weekend-in-chattanooga-tennessee/) from our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/). You'd add a link to our outdoors guide in your Foster Falls section. It gives readers the full Chattanooga outdoor calendar.
 
 Your 2-week Southeast road trip works as an alternative placement. The Chattanooga section calls the city "a mix of outdoor adventure and walkable downtown." A link to our outdoors guide fits that section naturally.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## thehomebodytourist.com — 2026-12-02
+
+**Contact:** Contact form only — no public email. Paste into https://thehomebodytourist.com/contact/
+
+**Status:** Sent
+
+**Placement pages:**
+1. https://thehomebodytourist.com/one-weekend-in-chattanooga-tn-a-adventurous-3-day-chattanooga-itinerary/ — Chattanooga Market section — "live entertainment in Chattanooga" — events calendar
+2. https://thehomebodytourist.com/dog-friendly-things-to-do-chattanooga-tn/ — opening section — "outdoor activities in Chattanooga" — outdoors guide
+3. https://thehomebodytourist.com/everything-to-know-about-visiting-rock-city-in-chattanooga-tn/ — "When is the best time to visit?" section — "Chattanooga events calendar" — events calendar
+
+**Drafted message:**
+
+Subject: Paid link placement - thingshappening.com
+
+Hi Jordan,
+
+Your Homebody Tourist Chattanooga itinerary treats the Market as a full Sunday stop, not a footnote. That framing gives readers a concrete reason to plan the day around it.
+
+ThingsHappening.com is a free Chattanooga events and guides site.
+
+A link to our events calendar (https://thingshappening.com/chattanooga/events/) in that Market section shows readers what else is on that weekend. Two other options on your site:
+
+1. Dog-friendly Chattanooga guide, opening section. Our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) gives your readers the full outdoor activity calendar for the city.
+
+2. Rock City guide, "When is the best time to visit?" section. After the seasonal events rundown, our calendar gives readers more Chattanooga options for the same trip.
+
+$100 for one permanent, do-follow link on any of the three pages.
 
 Thanks,
 Jack Byrum

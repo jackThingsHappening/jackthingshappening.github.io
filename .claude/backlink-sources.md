@@ -41,7 +41,7 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-12-02 | asipoftee.com | Email: tee@asipoftee.com (obfuscated on site) | Yes | https://asipoftee.com/work-with-me/ |
 | 2026-12-02 | annafeasts.com | Email: annafeasts@gmail.com | No fit | https://www.annafeasts.com/contact |
 | 2026-12-02 | guidedbydestiny.com | Exchange candidate — Email: destiny@guidedbydestiny.com | Yes | https://www.guidedbydestiny.com/contact/ |
-| 2026-12-02 | thehomebodytourist.com | Pending — Paid candidate | No | https://thehomebodytourist.com/work-with-me/ |
+| 2026-12-02 | thehomebodytourist.com | Contact form only (no public email) | Yes | https://thehomebodytourist.com/contact/ |
 | 2026-12-02 | daytripqueen.com | Pending — Exchange candidate | No | https://daytripqueen.com/about/ |
 | 2026-12-02 | thenatureseeker.com | Pending — Exchange candidate | No | https://thenatureseeker.com/contact/ |
 | 2026-12-02 | lovepeaceandtinyfeet.com | Pending — Paid candidate | No | https://lovepeaceandtinyfeet.com/ |
