@@ -23,6 +23,6 @@
     "layout": "../../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 90,
-  "last_checked": "2026-11-25",
+  "last_checked": "2026-12-03",
   "notes": "chattanooga.gov blocks all bots at the CDN layer (Varnish 403 to every user agent, including robots.txt) \u2014 cannot auto-scrape. This annual event is written manually from verified public sources. The specific 2026 edition lineup is announced each December; refresh manually when posted."
 }

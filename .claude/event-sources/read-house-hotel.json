@@ -3,7 +3,11 @@
   "type": "calendar",
   "url": "https://www.thereadhousehotel.com/events/",
   "secondary_url": "https://www.thereadhousehotel.com/holidays/",
-  "secondary_url_months": [11, 12, 1],
+  "secondary_url_months": [
+    11,
+    12,
+    1
+  ],
   "outputDir": "src/pages/chattanooga/events/read-house-hotel",
   "slugPrefix": "",
   "defaultFrontmatter": {
@@ -12,11 +16,17 @@
     "iconPath": "/images/icons-new/calendar.png",
     "eventLink": "https://www.thereadhousehotel.com/events/",
     "tags": [
-      { "type": "place", "tag": "read-house-hotel" },
-      { "type": "genre", "tag": "live-events" }
+      {
+        "type": "place",
+        "tag": "read-house-hotel"
+      },
+      {
+        "type": "genre",
+        "tag": "live-events"
+      }
     ],
     "layout": "../../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 14,
-  "last_checked": "2026-11-26"
+  "last_checked": "2026-12-03"
 }

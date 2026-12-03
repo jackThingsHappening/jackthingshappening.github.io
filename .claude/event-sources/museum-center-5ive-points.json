@@ -10,12 +10,21 @@
     "iconPath": "/images/icons-new/museum.png",
     "eventLink": "https://museumcenter.org/events/",
     "tags": [
-      { "type": "place", "tag": "museum-center-5ive-points" },
-      { "type": "genre", "tag": "arts" },
-      { "type": "city", "tag": "cleveland-tn" }
+      {
+        "type": "place",
+        "tag": "museum-center-5ive-points"
+      },
+      {
+        "type": "genre",
+        "tag": "arts"
+      },
+      {
+        "type": "city",
+        "tag": "cleveland-tn"
+      }
     ],
     "layout": "../../../../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 14,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-12-03"
 }

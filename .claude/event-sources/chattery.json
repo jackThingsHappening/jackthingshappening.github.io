@@ -10,11 +10,17 @@
     "iconPath": "/images/icons-new/calendar.png",
     "eventLink": "https://thechattery.org/classes",
     "tags": [
-      { "type": "place", "tag": "chattery" },
-      { "type": "genre", "tag": "live-events" }
+      {
+        "type": "place",
+        "tag": "chattery"
+      },
+      {
+        "type": "genre",
+        "tag": "live-events"
+      }
     ],
     "layout": "../../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 7,
-  "last_checked": "2026-11-26"
+  "last_checked": "2026-12-03"
 }

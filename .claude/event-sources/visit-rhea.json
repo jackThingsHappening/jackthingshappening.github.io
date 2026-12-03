@@ -10,12 +10,21 @@
     "iconPath": "/images/icons-new/community.png",
     "eventLink": "https://visitrhea.com/events/",
     "tags": [
-      { "type": "place", "tag": "visit-rhea" },
-      { "type": "genre", "tag": "community" },
-      { "type": "city", "tag": "dayton-tn" }
+      {
+        "type": "place",
+        "tag": "visit-rhea"
+      },
+      {
+        "type": "genre",
+        "tag": "community"
+      },
+      {
+        "type": "city",
+        "tag": "dayton-tn"
+      }
     ],
     "layout": "../../../../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 14,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-12-03"
 }
