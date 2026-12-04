@@ -1,0 +1,494 @@
+{
+  "tivoli-theatre": {
+    "name": "Tivoli Theatre",
+    "url": "https://tivolichattanooga.com/tivoli",
+    "description": "Historic 1921 performing arts theater at 709 Broad St, Chattanooga managed by the Tivoli Theatre Foundation.",
+    "schemaType": "PerformingArtsTheater"
+  },
+  "memorial-auditorium": {
+    "name": "Soldiers & Sailors Memorial Auditorium",
+    "url": "https://tivolichattanooga.com/memorial_auditorium",
+    "description": "Historic 1924 auditorium at 399 McCallie Ave, Chattanooga, also managed by the Tivoli Theatre Foundation.",
+    "schemaType": "PerformingArtsTheater"
+  },
+  "acquarium": {
+    "name": "Tennessee Aquarium",
+    "url": "https://www.tnaqua.org/events",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "walker-theatre": {
+    "name": "The Walker Theatre",
+    "url": "https://www.ticketmaster.com/the-walker-theatre-tickets-chattanooga/venue/222568",
+    "description": "Restored 1921 venue on Broad Street hosting concerts, comedy, and the Bobby Stone Film Series.",
+    "schemaType": "PerformingArtsTheater"
+  },
+  "barrelhouse-ballroom": {
+    "name": "Barrelhouse Ballroom",
+    "url": "https://www.barrelhouseballroom.com/shows",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-market": {
+    "name": "Chattanooga Market",
+    "url": "https://chattanoogamarket.com/calendar/",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "convention-center": {
+    "name": "Chattanooga Convention Center",
+    "url": "https://www.chattanoogaconventioncenter.org/chattanooga-events",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "hutton-and-smith": {
+    "name": "Hutton & Smith Brewing Co.",
+    "url": "https://huttonandsmithbrewing.com/about-us/services/",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "oddstory": {
+    "name": "Oddstory Brewing Co.",
+    "url": "https://www.oddstorybrewing.co/central-events",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "songbirds": {
+    "name": "Songbirds",
+    "url": "https://venue.songbirds.org/concert-schedule/",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "tap-house": {
+    "name": "The Tap House",
+    "url": "https://taphousechatt.com/chattanooga-chattanooga-the-tap-house-events",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "woodshop": {
+    "name": "The Woodshop Listening Room",
+    "url": "https://thewoodshoplisteningroom.com/shows",
+    "description": "",
+    "schemaType": "LocalBusiness"
+  },
+  "the-signal": {
+    "name": "The Signal",
+    "url": "https://www.thesignaltn.com/tickets/",
+    "description": "Downtown concert hall hosting national and regional touring music acts on a rolling calendar.",
+    "schemaType": "MusicVenue"
+  },
+  "chattanooga-brewing": {
+    "name": "Chattanooga Brewing Co.",
+    "url": "https://www.chattabrew.com/calendar",
+    "description": "Brewery with recurring weekly trivia, open mic nights, and live music events.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "creative-discovery-museum": {
+    "name": "Creative Discovery Museum",
+    "url": "https://www.cdmfun.org/calendar",
+    "description": "Children's museum running regular family programs, camps, and after-hours special events.",
+    "schemaType": "Museum"
+  },
+  "wanderlinger": {
+    "name": "WanderLinger Brewing Company",
+    "url": "https://www.wanderlinger.com/events-1",
+    "description": "Southside brewery with recurring live music, trivia, and special community events.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "hunter-museum": {
+    "name": "Hunter Museum of American Art",
+    "url": "https://www.huntermuseum.org/",
+    "description": "Riverfront art museum with recurring programs like monthly Sunday Studios family days plus rotating exhibitions and events.",
+    "schemaType": "Museum"
+  },
+  "barking-legs": {
+    "name": "Barking Legs Theater",
+    "url": "https://www.barkinglegs.org/ourevents",
+    "description": "Intimate 76-seat performing arts theater with weekly Wednesday Night Jazz, an open mic cabaret, and a rolling schedule of concerts, dance, and plays.",
+    "schemaType": "PerformingArtsTheater"
+  },
+  "comedy-catch": {
+    "name": "The Comedy Catch",
+    "url": "https://www.thecomedycatch.com/calendar",
+    "description": "Longstanding downtown stand-up comedy club running weekly shows with touring and regional comics Wednesday through Sunday.",
+    "schemaType": "ComedyClub"
+  },
+  "tailgate-brewery": {
+    "name": "TailGate Brewery Chattanooga",
+    "url": "https://www.tailgatebeer.com/chattanooga",
+    "description": "Taproom with recurring weekly trivia on Thursdays and movie nights on Fridays plus other community events.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "five-wits-brewing": {
+    "name": "Five Wits Brewing Company",
+    "url": "https://fivewitsbrewing.com/",
+    "description": "Southside brewery with weekly Thursday trivia, Sunday patio music from local musicians, and a summer bluegrass jam series.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "crabtree-farms": {
+    "name": "Crabtree Farms",
+    "url": "https://crabtreefarms.org/ourevents/list/",
+    "description": "Urban farm in Highland Park with rotating workshops, book clubs, and community events.",
+    "schemaType": "LocalBusiness"
+  },
+  "sequatchie-cove-farm": {
+    "name": "Sequatchie Cove Farm",
+    "url": "https://www.sequatchiecovefarm.com/events-events-events",
+    "description": "Working farm ~40 min from Chattanooga with hands-on workshops in traditional crafts, foraging, baking, and fermentation.",
+    "schemaType": "LocalBusiness"
+  },
+  "reflection-riding": {
+    "name": "Reflection Riding",
+    "url": "https://reflectionriding.org/events",
+    "description": "Nonprofit nature center and native plant sanctuary with recurring programming including Campfire Concerts, guided wildflower and nature hikes, and seasonal family events.",
+    "schemaType": "Park"
+  },
+  "chattanooga-theatre-centre": {
+    "name": "Chattanooga Theatre Centre",
+    "url": "https://www.theatrecentre.com/103rd-season",
+    "description": "Community theater at 400 River Street running a rolling season of Broadway musicals, plays, and youth productions with regular performance runs.",
+    "schemaType": "PerformingArtsTheater"
+  },
+  "bessie-smith-cultural-center": {
+    "name": "Bessie Smith Cultural Center",
+    "url": "https://www.bessiesmithcc.org/upcoming-events",
+    "description": "African American museum and cultural center at 200 E MLK Blvd with recurring lectures, community nights, and annual festivals like the Big 9 Music Fest.",
+    "schemaType": "Museum"
+  },
+  "chattanooga-lookouts": {
+    "name": "Chattanooga Lookouts",
+    "url": "https://www.milb.com/chattanooga/schedule",
+    "description": "Double-A minor league baseball team playing a full home schedule of games with theme nights and promotions at the new Erlanger Park in the South Broad District.",
+    "schemaType": "SportsActivityLocation"
+  },
+  "riverfront-nights": {
+    "name": "TVFCU Riverfront Nights",
+    "url": "https://www.riverfrontnights.com/schedule",
+    "description": "Free weekly Saturday summer concert series at Ross's Landing with live music, food vendors, and family activities from late May through early September.",
+    "schemaType": "Park"
+  },
+  "mainstreet-cleveland": {
+    "name": "MainStreet Cleveland",
+    "url": "https://msctn.org/?page_id=1938",
+    "description": "Downtown Cleveland org running cruise-ins, outdoor festivals, farmers market, and seasonal events year-round.",
+    "schemaType": "LocalBusiness"
+  },
+  "mash-and-hops": {
+    "name": "Mash and Hops Craft Beers",
+    "url": "https://www.mashandhops.com/when-is-the-next-party",
+    "description": "Craft beer bar in downtown Cleveland with weekly Singles Night (Tuesday), monthly Beer Share (third Sunday), and occasional special events.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "take-root-studio": {
+    "name": "Take Root Studio",
+    "url": "https://takeroot.studio/rooted-night-market",
+    "description": "Wellness studio hosting the Rooted Night Market on First Saturdays 6\u20139pm.",
+    "schemaType": "LocalBusiness"
+  },
+  "farmers-on-first": {
+    "name": "Farmers on First",
+    "url": "https://farmersonfirst.org/",
+    "description": "Year-round Sunday farmers market at First Street Square in downtown Cleveland.",
+    "schemaType": "LocalBusiness"
+  },
+  "the-diving-mouse": {
+    "name": "The Diving Mouse",
+    "url": "https://thedivingmouse.com/",
+    "description": "Cleveland nightlife venue with weekly Singo (Tue), Karaoke (Wed), Open Mic (Thu), and Live Music (Fri\u2013Sat).",
+    "schemaType": "MusicVenue"
+  },
+  "national-cornbread-festival": {
+    "name": "National Cornbread Festival",
+    "url": "https://www.nationalcornbread.com/",
+    "description": "Annual two-day festival last weekend of April in downtown South Pittsburg.",
+    "schemaType": "LocalBusiness"
+  },
+  "lula-lake": {
+    "name": "Lula Lake Land Trust",
+    "url": "https://www.lulalake.org/visit.html",
+    "description": "8,000+ acre preserve on Lookout Mountain, GA.",
+    "schemaType": "Park"
+  },
+  "walker-rocks": {
+    "name": "Walker Rocks",
+    "url": "https://www.walkerrocks.com/community-events",
+    "description": "Walker County, GA community events org.",
+    "schemaType": "LocalBusiness"
+  },
+  "lookout-winery": {
+    "name": "Lookout Winery",
+    "url": "https://www.lookoutwinery.com/guild-marion-county-lookout-winery-events",
+    "description": "Winery along Hwy 41 in Guild, TN with occasional special events.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "ketners-mill": {
+    "name": "Ketner's Mill",
+    "url": "https://www.ketnersmill.org/",
+    "description": "Annual Country Arts Fair held third weekend of October in Whitwell, TN.",
+    "schemaType": "LocalBusiness"
+  },
+  "jasper-main-street": {
+    "name": "Jasper Main Street",
+    "url": "https://jaspermainstreet.com/downtown-community-event/",
+    "description": "Downtown Jasper community events org.",
+    "schemaType": "LocalBusiness"
+  },
+  "rabbit-valley-farmers-market": {
+    "name": "Rabbit Valley Farmers Market",
+    "url": "https://www.rabbitvalleyfarmersmarket.com/events",
+    "description": "Weekly Saturday market in downtown Ringgold, May\u2013Oct, 9am\u20131pm.",
+    "schemaType": "LocalBusiness"
+  },
+  "nothin-like-ringgold": {
+    "name": "Nothin' Like Ringgold",
+    "url": "https://www.nothinlikeringgold.com/events/",
+    "description": "Ringgold city event hub.",
+    "schemaType": "LocalBusiness"
+  },
+  "southern-adventist-university": {
+    "name": "Southern Adventist University",
+    "url": "https://www.southern.edu/academics/music/events.html",
+    "description": "Free public music events from SAU School of Music.",
+    "schemaType": "MusicVenue"
+  },
+  "the-commons": {
+    "name": "The Commons Collegedale",
+    "url": "https://thecommonstn.com/calendar/",
+    "description": "Community event venue at 4950 Swinyar Dr, Collegedale.",
+    "schemaType": "LocalBusiness"
+  },
+  "pucketts-restaurant": {
+    "name": "Puckett's Restaurant",
+    "url": "https://www.puckettsrestaurant.com/chattanooga/music",
+    "description": "Downtown restaurant with a recurring live music calendar featuring local singer-songwriters, bluegrass, and country acts several nights a week.",
+    "schemaType": "MusicVenue"
+  },
+  "hifi-clydes": {
+    "name": "Hi-Fi Clyde's",
+    "url": "https://www.hificlydeschattanooga.com/live-music",
+    "description": "Main Street honkytonk bar with a dedicated live music schedule page and local bands most weekend nights.",
+    "schemaType": "MusicVenue"
+  },
+  "gate-11-distillery": {
+    "name": "Gate 11 Distillery",
+    "url": "https://www.gate11distillery.com/events",
+    "description": "Distillery at 1400 Market St (Chattanooga Choo Choo) with recurring weekly Monday Blues Jam, Tuesday Jest in Time comedy improv, Thursday cocktail class, Saturday Distillery Divas drag bingo, and a monthly last-Sunday E.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "nightfall": {
+    "name": "Nightfall",
+    "url": "https://www.nightfallchattanooga.com/",
+    "description": "Free weekly Friday summer concert series at Miller Plaza (850 Market St) downtown, May through July, with opener at 7pm and headliner after.",
+    "schemaType": "MusicVenue"
+  },
+  "tremont-tavern": {
+    "name": "Tremont Tavern",
+    "url": "http://www.tremonttavern.com/open-mike-night-tuesday",
+    "description": "North Shore pub on Hixson Pike with a weekly Tuesday open mic hosted by Mike McDade and live music on weekends.",
+    "schemaType": "MusicVenue"
+  },
+  "the-greenhouse": {
+    "name": "The Greenhouse Barrel + Taproom",
+    "url": "https://www.oddstorybrewing.co/the-greenhouse-events",
+    "description": "Oddstory-operated taproom at 336 E MLK Blvd (distinct from the Central location) with recurring weekly board game nights, live trivia, and craft socials on a dedicated events page.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "improv-chattanooga": {
+    "name": "Improv Chattanooga",
+    "url": "https://improvchattanooga.com/shows",
+    "description": "Nonprofit improv comedy theater with recurring Friday and Saturday night shows at 8pm and 10pm (PG-13) plus a free monthly comedy show at the Downtown Library.",
+    "schemaType": "ComedyClub"
+  },
+  "lookout-comedy-festival": {
+    "name": "Lookout Comedy Festival",
+    "url": "https://www.lookoutcomedyfestival.com/tickets",
+    "description": "Annual 4-night stand-up comedy festival across downtown Chattanooga venues.",
+    "schemaType": "ComedyClub"
+  },
+  "outdoor-chattanooga": {
+    "name": "Outdoor Chattanooga",
+    "url": "https://outdoorchattanooga.com/calendar/",
+    "description": "City outdoor recreation center in Coolidge Park running a rolling calendar of guided hikes, paddling, cycling, climbing, and family programs; registration opens two weeks ahead.",
+    "schemaType": "Park"
+  },
+  "feed-tavern-table": {
+    "name": "Feed Tavern & Table Co.",
+    "url": "https://www.feedtableandtavern.com/specials/",
+    "description": "Southside restaurant at 201 W Main St with recurring weekly events: Tuesday live trivia at 7:30pm, Thursday patio live music at 6:30pm, and weekly bingo.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "lakeside-live": {
+    "name": "Lakeside Live! Concert Series",
+    "url": "https://parks.hamiltontn.gov/423/Lakeside-Live-Concert-Series",
+    "description": "Free summer concert series at Chester Frost Park in Hixson run by Hamilton County Parks & Recreation.",
+    "schemaType": "Park"
+  },
+  "ooltewah-farmers-market": {
+    "name": "Ooltewah Farmers Market",
+    "url": "https://www.ooltewahnursery.com/farmers-market",
+    "description": "Producers-only farmers market at 5829 Main St, Ooltewah, open year-round on Thursdays (3-6pm Apr-Oct, 3-5pm Nov-May) with 35+ farms and food artisans.",
+    "schemaType": "LocalBusiness"
+  },
+  "chilimauga": {
+    "name": "Chilimauga",
+    "url": "https://chilimauga.com/",
+    "description": "Annual chili cook-off and street fair in Downtown Chickamauga, GA.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-oktoberfest": {
+    "name": "Chattanooga Oktoberfest",
+    "url": "https://www.chattanoogaoktoberfest.com/",
+    "description": "Annual German-style beer and food festival (25th annual) with live music, vendors, and seasonal programming each fall.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "see-rock-city": {
+    "name": "See Rock City",
+    "url": "https://www.seerockcity.com/events/",
+    "description": "Mountaintop attraction on Lookout Mountain, GA with recurring seasonal programming \u2014 Enchanted Garden of Lights (winter), Shamrock City (March), Rocktoberfest (fall), and Rock City Raptors shows.",
+    "schemaType": "Park"
+  },
+  "ruby-falls": {
+    "name": "Ruby Falls",
+    "url": "https://www.rubyfalls.com/events/",
+    "description": "Underground waterfall attraction on Lookout Mountain, GA with recurring seasonal events including the Haunted Cavern (October) and Christmas Underground (December).",
+    "schemaType": "Park"
+  },
+  "hair-of-the-dog-pub": {
+    "name": "Hair of the Dog Pub",
+    "url": "https://www.hairofthedogpub.com/",
+    "description": "Downtown Chattanooga English-style pub at 334 Market St with weekly Wednesday trivia and occasional live music.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "shop-the-market-at": {
+    "name": "Shop the Market At",
+    "url": "https://shopthemarketat.com/events/",
+    "description": "Chattanooga organizer (Shop the Market At, LLC) running artisan markets, farmers markets, and festivals across Southeast TN.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-track-club": {
+    "name": "Chattanooga Track Club",
+    "url": "https://chattanoogatrackclub.org/calendar",
+    "description": "RRCA-affiliated running club at 1014 Dallas Road running a year-round race calendar.",
+    "schemaType": "SportsActivityLocation"
+  },
+  "chattanooga-christmas-village-holiday-market": {
+    "name": "Chattanooga Christmas Village Holiday Market",
+    "url": "https://touchtheskyevents.com/events/chattanooga-christmas-village-holiday-market/",
+    "description": "Annual three-day holiday market (Touch The Sky Events) at Camp Jordan Arena, East Ridge.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-cars-and-coffee": {
+    "name": "Chattanooga Cars and Coffee",
+    "url": "https://chattanoogacarsandcoffee.com/",
+    "description": "Free monthly car show held the 3rd Sunday March through November.",
+    "schemaType": "LocalBusiness"
+  },
+  "harrison-center": {
+    "name": "Harrison Center",
+    "url": "https://parks.hamiltontn.gov/calendar.aspx?CID=29",
+    "description": "Hamilton County community center at 4005 Cromwell Rd with recurring fitness classes, sewing, painting, line dancing, senior dances, and community events.",
+    "schemaType": "LocalBusiness"
+  },
+  "universal-joint": {
+    "name": "Universal Joint Chattanooga",
+    "url": "https://www.ujointchattanooga.com/",
+    "description": "Neighborhood restaurant and bar at 532 Lookout St with recurring weekly Wednesday trivia (hosted by Chatt Trivia), Thursday Mario Kart on the big screen, and occasional live music.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "venue-28": {
+    "name": "Venue 28",
+    "url": "https://www.eventbrite.com/o/67479220043",
+    "description": "Live music venue at 9516 Hwy 28, Whitwell with regional country/rap-country touring acts (e.",
+    "schemaType": "MusicVenue"
+  },
+  "chattanooga-zoo": {
+    "name": "Chattanooga Zoo",
+    "url": "https://www.chattzoo.org/events",
+    "description": "Warner Park zoo with recurring seasonal public events including Boo in the Zoo (October weekends), Frights & Pints (21+ Halloween), Adventure Days (quarterly), and Conservation Awareness Days.",
+    "schemaType": "Park"
+  },
+  "st-elmo-stroll": {
+    "name": "St. Elmo Stroll & Luminaria Festival",
+    "url": "https://www.stelmostroll.com/",
+    "description": "Annual neighborhood holiday festival in historic St.",
+    "schemaType": "LocalBusiness"
+  },
+  "utc-mocs": {
+    "name": "UTC Mocs Athletics",
+    "url": "https://gomocs.com/calendar.aspx",
+    "description": "UT Chattanooga athletics covering FCS football (Finley Stadium, Aug-Nov) and men's and women's Division 1 basketball (McKenzie Arena, Nov-Feb).",
+    "schemaType": "SportsActivityLocation"
+  },
+  "chattanooga-pride": {
+    "name": "Chattanooga Pride",
+    "url": "https://www.chattanoogapride.com",
+    "description": "Annual Pride parade and festival at Ross's Landing on the downtown riverfront.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-comic-con": {
+    "name": "Chattanooga Comic Con",
+    "url": "https://www.chattanoogacomiccon.com",
+    "description": "Annual two-day comics, anime, gaming, and sci-fi convention at the Chattanooga Convention Center.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-renaissance-faire": {
+    "name": "Chattanooga Renaissance Faire",
+    "url": "https://chattrenfaire.com",
+    "description": "Annual two-day Renaissance faire at Coolidge Park and Renaissance Park.",
+    "schemaType": "LocalBusiness"
+  },
+  "touch-the-sky-events": {
+    "name": "Touch the Sky Events",
+    "url": "https://touchtheskyevents.com",
+    "description": "Cleveland, TN event promoter running seasonal craft and vendor markets including Mistletoe Market (Nov-Dec) at Bradley Square Mall.",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-new-years-eve-celebration": {
+    "name": "Chattanooga New Year's Eve Celebration",
+    "url": "https://chattanooga.gov/things-to-do/calendar/chattanoogas-free-new-years-eve-celebration-coolidge-park",
+    "description": "Free annual New Year's Eve celebration at Coolidge Park on Dec 31, with a Kids Zone and Family Fun Zones, live music on the Main Stage 6pm-midnight, food vendors, and midnight fireworks over the Tennessee River; hosted by the City of Chattanooga.",
+    "schemaType": "LocalBusiness"
+  },
+  "lookout-wild-film-festival": {
+    "name": "Lookout Wild Film Festival",
+    "url": "https://lwff.org/",
+    "description": "Annual four-day outdoor and adventure film festival at the UTC Fine Arts Center, Jan 14-17, 2027 (14th edition).",
+    "schemaType": "LocalBusiness"
+  },
+  "chattanooga-boat-show": {
+    "name": "Chattanooga Boat Show",
+    "url": "https://chattanoogaboatshow.com/",
+    "description": "Annual boat show at the Chattanooga Convention Center, Feb 4-7, 2027, with hundreds of boats from local dealers and area boating vendors.",
+    "schemaType": "LocalBusiness"
+  },
+  "world-of-wheels-chattanooga": {
+    "name": "World of Wheels Chattanooga",
+    "url": "https://worldofwheels.net/chattanooga/",
+    "description": "Annual indoor custom car show at the Chattanooga Convention Center.",
+    "schemaType": "LocalBusiness"
+  },
+  "stories-and-songs": {
+    "name": "Stories & Songs",
+    "url": "https://allevents.in/org/stories-and-songs/23545738",
+    "description": "Independent book and vinyl record store with cafe at 104 Lee Ave, Chickamauga, GA 30707.",
+    "schemaType": "MusicVenue"
+  },
+  "creature-comforts": {
+    "name": "Creature Comforts Beer Garden",
+    "url": "https://creaturecomforts.co/events/",
+    "description": "Athens GA brewery with a Chattanooga Beer Garden at Foundry Plaza near Erlanger Park.",
+    "schemaType": "BreweryOrWinery"
+  },
+  "river-city-company": {
+    "name": "River City Company",
+    "url": "https://www.rivercitycompany.com/events",
+    "description": "Local nonprofit that manages downtown Chattanooga programming including Reindeer on the Riverfront (annual holiday event, Coolidge Park, late November) and Noon Tunes.",
+    "schemaType": "LocalBusiness"
+  },
+  "read-house-hotel": {
+    "name": "The Read House Hotel",
+    "url": "https://www.thereadhousehotel.com/events/",
+    "description": "Historic 1872 Curio Collection hotel at 107 W MLK Blvd, downtown Chattanooga.",
+    "schemaType": "EventVenue"
+  }
+}

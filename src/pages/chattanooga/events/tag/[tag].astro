@@ -7,6 +7,9 @@ import Footer from '../../../../components/Footer/Footer.astro';
 import EmailSignup from '../../../../components/EmailSignup.astro';
 import ExploreHeader from '../../../../components/ExploreHeader.astro';
 import { expandEvents, sortEvents } from '../../../../utils/expandEvents';
+import venuesData from '../../../../data/venues.json';
+
+const venues = venuesData as Record<string, { name: string; url: string; description: string; schemaType: string }>;
 
 export async function getStaticPaths() {
   const allEvents = [
@@ -61,16 +64,58 @@ const cityNames: Record<string, string> = {
   'jasper-tn': 'Jasper, TN',
   'collegedale-tn': 'Collegedale, TN',
 };
-const displayTag = cityNames[tag] ?? (tag.charAt(0).toUpperCase() + tag.slice(1));
-const title = cityNames[tag] ? `Events in ${displayTag}` : `${displayTag} Events Near Chattanooga`;
-const seoDescription = cityNames[tag]
-  ? `Upcoming events in ${displayTag} near Chattanooga, TN.`
-  : `${displayTag} events happening near Chattanooga, TN.`;
 
 const tagType = allEvents
   .flatMap(e => e.frontmatter.tags ?? [])
   .find(t => t.tag === tag)?.type ?? 'genre';
 const noindex = tagType === 'genre';
+const isPlace = tagType === 'place';
+
+const venueInfo = isPlace ? (venues[tag] ?? null) : null;
+const firstEvent = allEvents[0]?.frontmatter;
+const venueAddress = isPlace ? (firstEvent?.address ?? '') : '';
+const venueName = venueInfo?.name ?? (tag.split('-').map((w: string) => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
+
+function parseAddress(addr: string) {
+  if (!addr) return null;
+  const parts = addr.split(',').map(s => s.trim());
+  if (parts.length < 3) return null;
+  const stateZip = parts[2]?.trim().split(' ') ?? [];
+  return {
+    '@type': 'PostalAddress',
+    streetAddress: parts[0],
+    addressLocality: parts[1],
+    addressRegion: stateZip[0] ?? 'TN',
+    postalCode: stateZip[1] ?? '',
+    addressCountry: 'US',
+  };
+}
+const parsedAddress = isPlace ? parseAddress(venueAddress) : null;
+
+const threeMonthsAgo = new Date(today);
+threeMonthsAgo.setMonth(threeMonthsAgo.getMonth() - 3);
+
+const pastEvents = isPlace ? sortEvents(
+  expandEvents(allEvents).filter((e) => {
+    const d = new Date(e.pubDate + 'T00:00:00');
+    return d < today && d >= threeMonthsAgo;
+  })
+).reverse() : [];
+
+const displayTag = cityNames[tag] ?? venueName;
+const title = cityNames[tag]
+  ? `Events in ${displayTag}`
+  : isPlace
+    ? `${venueName} - Upcoming Events in Chattanooga, TN`
+    : `${displayTag} Events Near Chattanooga`;
+const upcomingCount = allPostsIncludingMultipleDates.length;
+const seoDescription = cityNames[tag]
+  ? `Upcoming events in ${displayTag} near Chattanooga, TN.`
+  : isPlace
+    ? upcomingCount > 0
+      ? `${upcomingCount} upcoming event${upcomingCount === 1 ? '' : 's'} at ${venueName} in Chattanooga, TN.`
+      : `Upcoming events at ${venueName} in Chattanooga, TN.`
+    : `${displayTag} events happening near Chattanooga, TN.`;
 ---
 
 <html lang="en" class="dot-grid-bg">
@@ -90,6 +135,15 @@ const noindex = tagType === 'genre';
             {"@type":"ListItem","position": 4,"name": title,"item": `https://thingshappening.com/chattanooga/events/tag/${tag}` }
           ]
         },
+        ...(isPlace ? [{
+          "@type": venueInfo?.schemaType ?? "LocalBusiness",
+          "@id": `https://thingshappening.com/chattanooga/events/tag/${tag}/#venue`,
+          "name": venueName,
+          ...(venueInfo?.description ? { "description": venueInfo.description } : {}),
+          ...(venueInfo?.url ? { "url": venueInfo.url } : {}),
+          ...(parsedAddress ? { "address": parsedAddress } : {}),
+          "sameAs": `https://thingshappening.com/chattanooga/events/tag/${tag}/`,
+        }] : []),
         ...(allPostsIncludingMultipleDates.length > 0 ? [{
          "@type":"ItemList",
          "name": title,
@@ -108,17 +162,55 @@ const noindex = tagType === 'genre';
   <Nav />
   <main>
     <article class="w-full px-4 md:px-8 lg:px-16 mt-8 pb-4">
-      <ExploreHeader>
-        <span class="text-customGreen1">#{tag}</span> events in Chattanooga
-      </ExploreHeader>
+      {isPlace ? (
+        <div class="mb-8">
+          <h1 class="font-display text-3xl md:text-4xl font-bold text-black leading-tight mb-3">{venueName}</h1>
+          {venueInfo?.description && (
+            <p class="text-black text-lg mb-3">{venueInfo.description}</p>
+          )}
+          <div class="flex flex-wrap gap-4 text-sm">
+            {venueAddress && (
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venueAddress)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-customGreen1 underline"
+              >{venueAddress}</a>
+            )}
+            {venueInfo?.url && (
+              <a
+                href={venueInfo.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-customGreen1 underline"
+              >Visit their website</a>
+            )}
+          </div>
+          <p class="text-black font-semibold mt-6 text-xl">Upcoming events</p>
+        </div>
+      ) : (
+        <ExploreHeader>
+          <span class="text-customGreen1">#{tag}</span> events in Chattanooga
+        </ExploreHeader>
+      )}
       <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 py-8" data-test="articles-section">
         {allPostsIncludingMultipleDates.map(p => (
           <div class="col-span-1"><Card post={p} highlighted={tag} /></div>
         ))}
         {allPostsIncludingMultipleDates.length === 0 && (
-          <p class="col-span-3 text-xl text-black">No {displayTag.toLowerCase()} events found.</p>
+          <p class="col-span-3 text-xl text-black">No upcoming events found.</p>
         )}
       </section>
+      {pastEvents.length > 0 && (
+        <div class="mt-12 pt-8 border-t border-gray-200">
+          <p class="text-black font-semibold text-xl mb-6">Recent past events</p>
+          <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8">
+            {pastEvents.map(p => (
+              <div class="col-span-1"><Card post={p} highlighted={tag} /></div>
+            ))}
+          </section>
+        </div>
+      )}
       <div class="mt-12 pt-8 border-t border-gray-200">
         <p class="text-logoDarkGreen-600 text-2xl mb-3">Get our local guides and events updates.</p>
         <EmailSignup />
