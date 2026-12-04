@@ -61,6 +61,7 @@ Guides:
 - Museums & Exhibits: `thingshappening.com/chattanooga/guides/exhibits/`
 - Guided Tours: `thingshappening.com/chattanooga/guides/tours/`
 - Weekend Hosting (Choo Choo Edition): `thingshappening.com/chattanooga/guides/weekend-hosting-chattanooga-choo-choo-edition/`
+- St. Elmo & Lookout Mountain: `thingshappening.com/chattanooga/guides/lookout-st-elmo/`
 
 ## Token Efficiency
 

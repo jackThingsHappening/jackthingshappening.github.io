@@ -42,10 +42,10 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-12-02 | annafeasts.com | Email: annafeasts@gmail.com | No fit | https://www.annafeasts.com/contact |
 | 2026-12-02 | guidedbydestiny.com | Exchange candidate — Email: destiny@guidedbydestiny.com | Yes | https://www.guidedbydestiny.com/contact/ |
 | 2026-12-02 | thehomebodytourist.com | Contact form only (no public email) | Yes | https://thehomebodytourist.com/contact/ |
-| 2026-12-02 | daytripqueen.com | Pending — Exchange candidate | No | https://daytripqueen.com/about/ |
-| 2026-12-02 | thenatureseeker.com | Pending — Exchange candidate | No | https://thenatureseeker.com/contact/ |
+| 2026-12-02 | daytripqueen.com | Email: rebecca@daytripqueen.com | Yes | https://daytripqueen.com/contact/ |
+| 2026-12-02 | thenatureseeker.com | Email: admin@thenatureseeker.com | Yes | https://thenatureseeker.com/contact/ |
 | 2026-12-02 | lovepeaceandtinyfeet.com | Pending — Paid candidate | No | https://lovepeaceandtinyfeet.com/ |
-| 2026-12-02 | thenightlifehiker.com | Pending — Exchange candidate | No | https://thenightlifehiker.com/contact/ |
+| 2026-12-02 | thenightlifehiker.com | Contact form only (no public email) | Yes | https://thenightlifehiker.com/contact/ |
 | 2026-12-02 | totennessee.com | Pending — Paid candidate | No | https://totennessee.com/ |
 | 2026-12-02 | thetruthtraveller.com | Pending — Paid candidate | No | https://www.thetruthtraveller.com/work-with-me |
 | 2026-12-02 | unearththevoyage.com | Pending — Exchange candidate | No | https://unearththevoyage.com/ |

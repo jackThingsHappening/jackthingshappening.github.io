@@ -931,3 +931,92 @@ Jack Byrum
 jack@thingshappening.com
 
 ---
+
+## daytripqueen.com — 2026-12-03
+
+**Contact:** rebecca@daytripqueen.com
+
+**Status:** wont send
+
+**Placement pages:**
+1. https://daytripqueen.com/cloudland-canyon-state-park/ — Other Trails section — "Chattanooga outdoor activities"
+2. https://daytripqueen.com/point-park-chattanooga/ — Final Thoughts section — "other Chattanooga destinations"
+3. https://daytripqueen.com/amazing-day-trips-from-atlanta/ — intro section — "Chattanooga"
+
+**Drafted message:**
+
+Subject: Link exchange — ThingsHappening.com
+
+Hi Rebecca,
+
+Your Day Trip Queen Cloudland Canyon guide covers the Connector Trail. That 14-mile route is one most guides skip entirely. You also link to trail resources for Chattanooga hikers in that same section.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to partner on a link exchange. We add a link to your Cloudland Canyon guide from our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/). In return, you add a link to our outdoors guide in your Other Trails section. It gives your readers a planning resource for Chattanooga's full outdoor calendar.
+
+Your Point Park guide works as an alternative placement. The "Final Thoughts" section ends with recommendations for more Chattanooga-area spots. Our outdoors guide fits that same list.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## thenatureseeker.com — 2026-12-03
+
+**Contact:** admin@thenatureseeker.com
+
+**Status:** sent
+
+**Placement pages:**
+1. https://thenatureseeker.com/cloudland-canyon-state-park/ — sample itinerary / Where to Stay section — "outdoor activities in Chattanooga"
+2. https://thenatureseeker.com/tennessee-road-trip-ideas/ — Chattanooga section — "outdoors guide"
+3. https://thenatureseeker.com/fall-creek-falls-state-park/ — location context / More Southeast Trip Ideas — "Chattanooga outdoor activities"
+
+**Drafted message:**
+
+Subject: Paid link placement — thingshappening.com
+
+Hi Vitaliy,
+
+Most Cloudland Canyon guides skip the lodging question. Your Nature Seeker guide names Chattanooga as the practical base and explains the drive time. That detail is rare and useful for readers planning the trip.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to pay $100 for a link to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) in your sample itinerary or Where to Stay section. Your Tennessee road trip ideas page works too — it already has a dedicated Chattanooga section.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
+
+## thenightlifehiker.com — 2026-12-03
+
+**Contact:** Contact form only — paste into https://thenightlifehiker.com/contact/
+
+**Status:** sent
+
+**Placement pages:**
+1. https://thenightlifehiker.com/10-best-hikes-near-atlanta-mountains-trails/ — Cloudland Canyon section — "Chattanooga outdoor activities"
+2. https://thenightlifehiker.com/raven-cliff-falls-hike-route-difficulty-tips/ — "Explore More in Atlanta & Beyond" closing section — "North Georgia outdoor activities"
+3. https://thenightlifehiker.com/amicalola-falls-hike-guide-tips/ — "Explore More in Atlanta & Beyond" closing section — "Chattanooga outdoor activities"
+
+**Drafted message:**
+
+Subject: Paid link placement - thingshappening.com
+
+Hi Kevin,
+
+Your Nightlife Hiker Atlanta hikes guide includes Cloudland Canyon at the far end of the list. Most guides don't mention that the park sits about 20 minutes north of Chattanooga, Tennessee — yours sets it up as a regional trip, not just a Georgia hike.
+
+ThingsHappening.com is a free Chattanooga events and outdoor guides site.
+
+I'd like to pay $100 for a link to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/) in your Cloudland Canyon section. Readers planning that drive are already halfway to Chattanooga.
+
+Thanks,
+Jack Byrum
+jack@thingshappening.com
+
+---
