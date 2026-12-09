@@ -3,8 +3,10 @@ name: Deploy Astro to GitHub Pages
 on:
   push:
     branches:
-      - main  # Adjust if your default branch is different
-  workflow_dispatch:  # Allows manual deployment
+      - main
+  schedule:
+    - cron: '0 7 * * *'  # 2am ET daily
+  workflow_dispatch:
 
 permissions:
   contents: write
