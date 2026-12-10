@@ -96,6 +96,8 @@ Use WebFetch on the vendor's `url`. Read the content to understand:
 
 **Tags** — always two: first a `place` tag using the vendor's slug, then one `genre` tag describing the type of content (music, live-events, food-drink, museum, theater, sports, comedy, outdoors, farm, market)
 
+**Event schema** — `@type: Event` schema fires automatically via `BlogPostLayout.astro` for any file that includes a `venue` field. Always populate `venue` in `defaultFrontmatter` (calendar configs) and in recurring MDX files. Omitting it suppresses schema for every event from that vendor.
+
 **Spotlight** — if the vendor-sources.json entry has `"spotlight": true`, add `"spotlight": true` to `defaultFrontmatter` in the calendar config. Omit the field for recurring configs (spotlight applies per-event, not per-series).
 
 Write the config to `.claude/event-sources/{slug}.json`.

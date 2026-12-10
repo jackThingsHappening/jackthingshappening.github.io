@@ -85,6 +85,8 @@ Use WebFetch on `url`. Extract all upcoming events with their title, date, time,
   - If it **does not exist**: create it using the template below
 
 ### B3. New file template
+
+**Single-date event** — use `pubDate`:
 ```mdx
 ---
 title: "{event title}"
@@ -101,6 +103,28 @@ tags: {from defaultFrontmatter}
 layout: {from defaultFrontmatter}
 ---
 ```
+
+**Multi-date one-off event** — when an event runs on multiple non-consecutive dates (e.g. a market across two separate weekends), use `eventDates` instead of `pubDate`:
+```mdx
+---
+title: "{event title}"
+published: true
+eventDates:
+  - "{YYYY-MM-DD}"
+  - "{YYYY-MM-DD}"
+time: "{time or omit if unknown}"
+entranceCost: "{cost or 'Free' if none listed}"
+seoDescription: "{1-2 sentence description of the event}"
+venue: {from defaultFrontmatter}
+address: {from defaultFrontmatter}
+iconPath: {from defaultFrontmatter}
+eventLink: {from defaultFrontmatter}
+tags: {from defaultFrontmatter}
+layout: {from defaultFrontmatter}
+---
+```
+
+Use `eventDates` any time the event has two or more discrete dates that are not a weekly recurring pattern. Sort dates oldest-first.
 
 If `defaultFrontmatter` contains `spotlight: true`, include it as a frontmatter field:
 
@@ -154,6 +178,16 @@ Not every date in `eventDates` needs a corresponding `eventDatesDetails` entry. 
   - **Add new entries** for each newly added date — generate `topDetails` and `bottomDetails` that are specific and useful, not generic. `topDetails` should give a concrete reason to attend this date (the act, the theme, what's special). `bottomDetails` should give a real visitor tip for this venue: parking, what time to arrive, what to order, where to stand. Match the tone and style of existing entries.
 
 ---
+
+## Event Schema
+
+Event schema (`@type: Event`) fires automatically via `BlogPostLayout.astro` for any file that has `venue` set.
+
+- Single-date events: `pubDate` is used as `startDate`
+- Multi-date events: the first entry in `eventDates` is used as `startDate`
+- Always include `venue` in every event file — omitting it suppresses the schema entirely
+
+No manual schema markup is needed. Keep `venue` populated and the layout will handle it.
 
 ## Writing Rules
 

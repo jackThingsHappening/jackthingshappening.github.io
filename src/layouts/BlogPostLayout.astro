@@ -114,9 +114,9 @@ const breadcrumbItems = pathParts.length >= 2
         "@type": "Event",
         "name": title,
         "description": seoDescription || description || "",
-        ...(pubDate ? {
-          "startDate": buildStartDate(pubDate, time),
-          "endDate": buildEndDate(pubDate, time),
+        ...((pubDate || (eventDates && eventDates.length > 0)) ? {
+          "startDate": buildStartDate(pubDate || eventDates[0], time),
+          "endDate": buildEndDate(pubDate || eventDates[0], time),
         } : {}),
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
