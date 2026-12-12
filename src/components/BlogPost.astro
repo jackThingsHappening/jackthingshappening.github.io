@@ -43,6 +43,7 @@ export interface Props {
   petFriendly?: boolean;
   bestFor?: string[];
   sources?: string[];
+  relatedGuide?: string;
   pageItems?: Array<{
     title: string;
     description: string;
@@ -61,7 +62,7 @@ export interface Props {
 
 let { address, author, readTime, matchedDetails, eventDatesDetails, eventDates, eventLink, entranceCost, lastUpdated, originalDate, title, time, pubDate, tags, ticketsLink, venue, venueDetails, hero, youtube,
   // Additional optional metadata
-  seoDescription, featured, geoCoverage, neighborhoods, seasonality, accessibilityNotes, parking, kidFriendly, petFriendly, bestFor, sources, pageItems, seriesLabel, pathname, hideSignup } = Astro.props;
+  seoDescription, featured, geoCoverage, neighborhoods, seasonality, accessibilityNotes, parking, kidFriendly, petFriendly, bestFor, sources, relatedGuide, pageItems, seriesLabel, pathname, hideSignup } = Astro.props;
 
 const displaySeriesLabel = seriesLabel ?? (pathname?.includes('/editorials/') ? 'A Things Happening Chattanooga Editorial' : pathname?.includes('/events/') ? 'Things Happening In Chattanooga' : 'The Chattanooga Guides Series');
 const displayDates = eventDates?.length
@@ -105,9 +106,11 @@ const GUIDE_MAP: Record<string, { slug: string; label: string }> = {
   'food':             { slug: 'restaurants-with-a-view',  label: 'Restaurants in Chattanooga' },
 };
 
-const relatedGuide = tags
+const relatedGuideFromFrontmatter = relatedGuide ? GUIDE_MAP[relatedGuide] ?? null : null;
+const relatedGuideFromTags = tags
   ? tags.map(t => GUIDE_MAP[t.tag]).find(Boolean) ?? null
   : null;
+const resolvedRelatedGuide = relatedGuideFromFrontmatter ?? relatedGuideFromTags;
 
 const venueSlug = tags?.find((t: any) => t.type === 'place')?.tag ?? null;
 const venuePage = venueSlug && venueBySlug[venueSlug] ? `/chattanooga/venues/${venueSlug}` : null;
@@ -531,11 +534,11 @@ const similarEvents = currentGenreTags.length > 0
     </div>
   )}
 
-  {relatedGuide && pathname?.includes('/events/') && (
+  {resolvedRelatedGuide && pathname?.includes('/events/') && (
     <div class="mt-10 pt-6 border-t border-gray-200">
       <p class="text-logoDarkGreen text-base uppercase tracking-widest mb-2">Explore more</p>
-      <a href={`/chattanooga/guides/${relatedGuide.slug}`} class="text-customGreen1 font-semibold text-xl underline decoration-logoDarkGreen underline-offset-8 hover:opacity-70 transition-opacity">
-        {relatedGuide.label} →
+      <a href={`/chattanooga/guides/${resolvedRelatedGuide.slug}`} class="text-customGreen1 font-semibold text-xl underline decoration-logoDarkGreen underline-offset-8 hover:opacity-70 transition-opacity">
+        {resolvedRelatedGuide.label} →
       </a>
     </div>
   )}

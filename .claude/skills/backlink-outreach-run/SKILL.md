@@ -81,9 +81,11 @@ Pick the top 3 placements. For each, note:
 
 ### Step 3b  -  Identify the best ThingsHappening link target
 
-Based on the target site's content, pick the most relevant ThingsHappening.com guide to link to. Guides are almost always better than the homepage.
+**Whenever possible, suggest a link to the events calendar.** It's the most valuable resource: live, real-time, reader-focused. Prefer it for travel guides, roundup articles, itineraries, and "things to do" content.
 
-Available guides:
+If the target page covers travel, activities, festivals, events, or day trips, default to: **Events calendar: https://thingshappening.com/chattanooga/events/** with anchor text like "Chattanooga events," "things happening that weekend," "live events," or "what to do." This works for 70% of placement opportunities.
+
+For specific-topic pages where a guide is a better fit:
 
 **Outdoor / nature**
 - Outdoors: https://thingshappening.com/chattanooga/guides/outdoors/  -  hiking, nature, outdoor activities
@@ -105,11 +107,12 @@ Available guides:
 **General Chattanooga**
 - Only in Chattanooga: https://thingshappening.com/chattanooga/guides/only-in-chattanooga/  -  unique local shops and experiences; use for general Chattanooga travel or "things to do" content
 - North Shore: https://thingshappening.com/chattanooga/guides/north-shore/  -  North Shore neighborhood guide; use when the target page mentions the North Shore or Frazier Avenue area
-- Events calendar: https://thingshappening.com/chattanooga/events/  -  use when the target page covers events, festivals, or activities
 
-If the target page mentions Cloudland Canyon specifically, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the specific alternative. Use this language: "I'd prefer a link to our outdoors guide (https://thingshappening.com/chattanooga/guides/outdoors/)  -  it covers all Chattanooga outdoor activities. Our Cloudland Canyon guide (https://thingshappening.com/chattanooga/guides/cloudland-canyon/) is a natural fit too if you'd rather keep it specific."
+When a specific guide is relevant, offer it as the preference but mention the events calendar as an alternative: "I'd prefer a link to our [specific guide], but our events calendar works too if you'd rather show readers what's happening during their visit."
 
-If no single guide is an obvious match, default to Outdoors for nature/travel content, or Only in Chattanooga for genuinely general "things to do" content. Use the homepage only if no guide fits at all.
+If the target page mentions Cloudland Canyon specifically, offer both: outdoors guide as the preferred link, Cloudland Canyon guide as the specific alternative.
+
+If no single guide is an obvious match, default to Events calendar for any travel/activity content, Outdoors for nature-only content, or Only in Chattanooga for genuinely general "things to do" with no time element. Use the homepage only if no guide fits at all.
 
 **Exchange guide rotation (applies when approach is exchange):**
 The guide used as the "our side" of an exchange must match the content focus of the target site. Do not default to Only in Chattanooga. That guide has limited outbound link real estate and has been overused. Match by content focus:
@@ -124,26 +127,11 @@ The guide used as the "our side" of an exchange must match the content focus of 
 | Live music, concerts | Live Music guide |
 | General "things to do" (no better fit) | Only in Chattanooga |
 
-### Step 3c  -  Check Domain Rating
+### Step 3c  -  Set Price for Paid Placements
 
-Look up the target domain's DR before deciding on a price.
+For all paid link placements, use a flat fee of **$150** per link.
 
-**If Ahrefs MCP tools are available in this session:**
-Call the domain metrics tool for the target domain and read the DR value.
-
-**If Ahrefs MCP is not available:**
-Try DataForSEO domain metrics tools if available. Otherwise, note DR as unknown and default to the lowest tier.
-
-**Pricing tiers (paid placements only):**
-
-| DR | Offer |
-|---|---|
-| 0-20 | Skip paid. Offer exchange instead. If no exchange fit exists, max $25-50. |
-| 21-40 | $75-100 |
-| 41-60 | $150-200 |
-| 60+ | Negotiate. Start at $200, go higher based on traffic and niche relevance. |
-
-Record the DR and the offer price. Use this price in Step 4. Do not default to $200.
+Do not check domain rating or negotiate pricing based on site metrics. The flat $150 covers one permanent, do-follow link placement.
 
 ### Step 3d  -  Choose the approach: exchange or paid
 
@@ -187,18 +175,23 @@ Subject line: `Link exchange  -  ThingsHappening.com`
 
 **If paid (decided in Step 3c):**
 
-Structure:
-1. Open with their specific page and why it fits
-2. One sentence introducing ThingsHappening
-3. The specific link proposed (from Step 3b), with the placement location named
-4. Additional placement options if relevant
-5. Redirect ask if the target is an organization
+**Keep it SHORT.** Two or three tight paragraphs, max. Do not list out three detailed placements with long explanations.
 
-Offer: use the price from Step 3c based on DR. State the price directly in the email body.
+Structure:
+1. Open with a specific, genuine compliment about their content (proves you read it). Name their site/brand clearly.
+2. State what's missing for their readers (the value case).
+3. Introduce ThingsHappening in one sentence.
+4. Name 1-3 placement options BRIEFLY (URL, section, anchor text — no long explanations).
+5. Price only (one line, no separate "payment via" line).
+6. Redirect ask if the target is an organization.
+
+The opening sentence is critical. It should be clear, compelling, and NOT confusing word salad. Readers should instantly understand why you're reaching out.
+
+Offer: use the flat $150 fee from Step 3c. State the price in one sentence: "$150 for one permanent, do-follow link." Do not add a separate line about payment method (Venmo, PayPal). Payment terms should be discussed once you have agreement, not in the cold pitch.
 
 Subject line: `Paid link placement  -  thingshappening.com`
 
-**Sign as:** Jack Byrum, jack@thingshappening.com
+**Sign as:** Jack
 
 If the site only has a contact form, note that at the top so the user knows to paste it into the form.
 

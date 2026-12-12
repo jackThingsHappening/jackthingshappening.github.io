@@ -44,14 +44,24 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-12-02 | thehomebodytourist.com | Contact form only (no public email) | Yes | https://thehomebodytourist.com/contact/ |
 | 2026-12-02 | daytripqueen.com | Email: rebecca@daytripqueen.com | Yes | https://daytripqueen.com/contact/ |
 | 2026-12-02 | thenatureseeker.com | Email: admin@thenatureseeker.com | Yes | https://thenatureseeker.com/contact/ |
-| 2026-12-02 | lovepeaceandtinyfeet.com | Pending — Paid candidate | No | https://lovepeaceandtinyfeet.com/ |
+| 2026-12-12 | lovepeaceandtinyfeet.com | Email: lovepeacemommy@gmail.com | Yes | https://www.lovepeaceandtinyfeet.com/contact/ |
 | 2026-12-02 | thenightlifehiker.com | Contact form only (no public email) | Yes | https://thenightlifehiker.com/contact/ |
-| 2026-12-02 | totennessee.com | Pending — Paid candidate | No | https://totennessee.com/ |
-| 2026-12-02 | thetruthtraveller.com | Pending — Paid candidate | No | https://www.thetruthtraveller.com/work-with-me |
-| 2026-12-02 | unearththevoyage.com | Pending — Exchange candidate | No | https://unearththevoyage.com/ |
-| 2026-12-02 | forthrightfoodfoto.substack.com | Pending — Exchange candidate | No | https://forthrightfoodfoto.substack.com/ |
-| 2026-12-02 | livingandlocal.net | Pending — Exchange candidate | No | https://www.livingandlocal.net/ |
-| 2026-12-02 | thelocalpalate.com | Pending — Paid candidate | No | https://thelocalpalate.com/advertise/ |
-| 2026-12-02 | retiresouthern.com | Pending — Paid candidate | No | https://www.retiresouthern.com/ |
-| 2026-12-02 | drivesanddetours.com | Pending — Exchange candidate | No | https://www.drivesanddetours.com/ |
-| 2026-12-02 | roadtriproaming.com | Pending — Exchange candidate | No | https://roadtriproaming.com/ |
+| 2026-12-12 | totennessee.com | Email: advertising@totennessee.com | Yes | https://totennessee.com/work-with-us/ |
+| 2026-12-12 | thetruthtraveller.com | Email: kayla@thetruthtraveller.com | Yes | https://www.thetruthtraveller.com/work-with-me |
+| 2026-12-02 | forthrightfoodfoto.substack.com | Substack only — no trackable email or contact form | No fit | https://forthrightfoodfoto.substack.com/ |
+| 2026-12-02 | livingandlocal.net | Focus: Fredericksburg TX & Auburn AL only — no regional overlap | No fit | https://www.livingandlocal.net/ |
+| 2026-12-02 | thelocalpalate.com | Email: brian@thelocalpalate.com | Yes | https://thelocalpalate.com/advertise/ |
+| 2026-12-02 | retiresouthern.com | Email: contact@retiresouthern.com | Yes | https://www.retiresouthern.com/contact |
+| 2026-12-12 | drivesanddetours.com | Email: sales@drivesanddetours.com | Yes | https://www.drivesanddetours.com/contact-us |
+| 2026-12-12 | roadtriproaming.com | Email: hello@hikingpursuit.com | Yes (Paid) | https://roadtriproaming.com/contact/ |
+| 2026-12-12 | unearththevoyage.com | Email: hi@unearththevoyage.com | Yes | https://unearththevoyage.com/contact-us/ |
+| 2026-12-12 | freshmommyblog.com | Email: tabitha.team@emcpower.co | Yes | https://freshmommyblog.com/contact/ |
+| 2026-12-12 | chattanoogamoms.com | Email: info@chattanoogamoms.com | Yes | https://chattanoogamoms.com/advertise/ |
+| 2026-12-12 | tripswithtykes.com | Email: tripswithtykes@gmail.com | Yes | https://tripswithtykes.com/media-kit/ |
+| 2026-12-12 | sixsuitcasetravel.com | Contact form only (no public email) | Yes | https://sixsuitcasetravel.com/contact-us |
+| 2026-12-12 | morethanmainstreet.com | Pending — Exchange candidate | No | https://www.morethanmainstreet.com/contact/ |
+| 2026-12-12 | lovingthisadventure.com | Pending — Exchange candidate | No | https://www.lovingthisadventure.com/contact/ |
+| 2026-12-12 | savvymamalifestyle.com | Pending — Paid candidate | No | https://www.savvymamalifestyle.com/contact/ |
+| 2026-12-12 | adventuresofmom.com | Pending — Exchange candidate | No | https://adventuresofmom.com/contact/ |
+| 2026-12-12 | ytravelblog.com | Pending — Exchange candidate | No | https://www.ytravelblog.com/contact-about/ |
+| 2026-12-12 | twoworldstreasures.com | Pending — Exchange candidate | No | https://twoworldstreasures.com/contact/ |

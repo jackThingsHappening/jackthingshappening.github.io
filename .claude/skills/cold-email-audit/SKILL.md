@@ -29,7 +29,7 @@ Are phrases like "I think," "I believe," "might be useful," or "could be a good 
 **5. Redirect ask**
 Does the email include a line for when the recipient isn't the right person — e.g. "If you're not the right person, would you mind passing this along?"
 
-This only applies to organizations (city sites, companies, teams). Skip this check for solo creators — personal travel bloggers, independent writers, one-person sites. A redirect ask reads as filler when there is clearly only one person managing the site.
+**Only use redirect asks when contact is unknown or generic** (e.g., info@domain.com, contact form, general inbox). Skip entirely when you have identified a specific person in a relevant role (e.g., Sales, Editor, Marketing). A redirect ask reads as filler when the recipient's role and email are explicit. Never include it for solo creators — personal travel bloggers, independent writers, one-person sites.
 
 **6. Logical flow**
 Does each paragraph follow from the last? A reader should never have to guess why two consecutive paragraphs are related. The most common failure: naming a placement location before explaining what ThingsHappening is, so the product description lands without context.
@@ -38,7 +38,10 @@ Does each paragraph follow from the last? A reader should never have to guess wh
 Are sentences under 20 words? Active voice only? No filler phrases ("in order to," "please be aware," "it is important to note")? No em dashes?
 
 **8. Warmth**
-Does the email include one specific, genuine compliment about the recipient's content? Generic praise ("great site," "love your work") fails. A detail that proves you read it passes — e.g. "Your Cloudland Canyon trail difficulty ratings are the clearest I've seen." For exchange proposals, does it use "partnership" or "collaboration" framing rather than transactional language?
+Does the email include one specific, genuine compliment about the recipient's content that proves you actually read it? Generic praise ("great site," "love your work") fails. Look for details like "You structure guides by experience level, not alphabetically" or "Your Cloudland Canyon ratings are the clearest I've seen." For exchange proposals, does it use "partnership" or "collaboration" framing? This is non-negotiable — every email must have warm, specific praise in the opening.
+
+**9. Price verification (paid placements only)**
+For paid link placements, does the email state exactly "$150 for one permanent, do-follow link"? All ThingsHappening paid placements must use $150, never more or less.
 
 ## Step 3 — Overall verdict
 
@@ -46,9 +49,9 @@ One sentence. What is the biggest thing holding this email back?
 
 ## Step 4 — Rewrite
 
-Produce a clean rewrite that passes all principles. Keep it short — no more than four short paragraphs. Sign as Jack Byrum, ThingsHappening.com.
+Produce a clean rewrite that passes all principles. **Keep it short — 2-3 tight paragraphs max for paid placements.** Do not list out three detailed placements with long explanations. Mention them briefly (URL, section, anchor) or bundle them into one sentence. Sign as Jack.
 
-Always open with a greeting: "Hi [Name]," on its own line. Use the recipient's first name. If the name is unknown, use "Hi," — never skip the greeting entirely.
+Always open with a greeting on its own line. Use the recipient's first name when you have identified a specific person (e.g., "Hi Brian,"). If the name is unknown, use "Hi," — never skip the greeting entirely.
 
 Include one specific compliment drawn from the recipient's actual content — one sentence, active voice, specific enough to prove you read it. For exchange proposals, frame the ask as a partnership rather than a transaction.
 
@@ -89,12 +92,27 @@ Use the final rewritten email from Step 4 — not the original draft. Use today'
 
 ---
 
-## Reference example — chattanooga.gov outreach
+## Reference examples
 
-This email passes all five principles. Use it as the benchmark when auditing.
+**Paid placement with identified contact:**
 
 ```
-Hi Eric,
+Hi Brian,
+
+Your Local Palate builds city guides by pairing food with regional culture. I saw that clearly in your "Birmingham, AL Neighborhood Restaurants" article. Your "4 Southern Cities Worth Visiting During Fall" covers Greenville, Birmingham, Asheville, and Savannah the same way. Chattanooga belongs in that rotation. The city offers award-winning restaurants, breweries, and riverside dining to match every city on your list.
+
+ThingsHappening.com is a free Chattanooga events and guides site. I'd like to pay $150 for a link in one of your travel articles. Your fall roundup could expand to five cities, or link to our events guide in your winter getaways article.
+
+$150 for one permanent, do-follow link. Payment via PayPal or Venmo once it's live.
+
+Thanks,
+Jack
+```
+
+**Unknown recipient (requires redirect ask):**
+
+```
+Hi,
 
 I run ThingsHappening.com, a free Chattanooga events site and newsletter.
 
@@ -105,6 +123,5 @@ Resident feedback has been positive, and I think it's useful for people still le
 If you're not the right person for this, would you mind passing it along to whoever manages the site?
 
 Thanks,
-Jack Byrum
-ThingsHappening.com
+Jack
 ```

@@ -7,7 +7,7 @@ import Footer from '../components/Footer/Footer.astro';
 const {content} = Astro.props;
 let {address, author, eventLink, readTime, originalDate, matchedDetails, eventDatesDetails, eventDates, entranceCost, lastUpdated, ticketsLink, tags, title, time, description, pubDate, venue, venueDetails, hero, youtube,
   // Additional optional metadata
-  seoDescription, seoTitle, featured, geoCoverage, neighborhoods, seasonality, accessibilityNotes, parking, kidFriendly, petFriendly, bestFor, sources, pageItems, hideSignup, ogImage} = content;
+  seoDescription, seoTitle, featured, geoCoverage, neighborhoods, seasonality, accessibilityNotes, parking, kidFriendly, petFriendly, bestFor, sources, relatedGuide, pageItems, hideSignup, ogImage} = content;
 
 title = title ? title : "";
 
@@ -212,7 +212,7 @@ const breadcrumbItems = pathParts.length >= 2
     <Nav />
     <main class="overflow-hidden">
       <BlogPost tags={tags} author={author} readTime={readTime} matchedDetails={matchedDetails} originalDate={originalDate} lastUpdated={lastUpdated} eventDatesDetails={eventDatesDetails} eventDates={eventDates} address={address} eventLink={eventLink} entranceCost={entranceCost} ticketsLink={ticketsLink} title={title} venue={venue} venueDetails={venueDetails} time={time} hero={hero} pubDate={pubDate} youtube={youtube}
-        seoDescription={seoDescription} featured={featured} geoCoverage={geoCoverage} neighborhoods={neighborhoods} seasonality={seasonality} accessibilityNotes={accessibilityNotes} parking={parking} kidFriendly={kidFriendly} petFriendly={petFriendly} bestFor={bestFor} sources={sources} pageItems={pageItems}
+        seoDescription={seoDescription} featured={featured} geoCoverage={geoCoverage} neighborhoods={neighborhoods} seasonality={seasonality} accessibilityNotes={accessibilityNotes} parking={parking} kidFriendly={kidFriendly} petFriendly={petFriendly} bestFor={bestFor} sources={sources} relatedGuide={relatedGuide} pageItems={pageItems}
         seriesLabel={content.seriesLabel} pathname={Astro.url.pathname} hideSignup={hideSignup}
       >
         <slot pageItems={pageItems} />

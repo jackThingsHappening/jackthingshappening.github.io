@@ -1,5 +1,5 @@
 ---
-name: skills
+name: skill-directory
 description: Display all project skills organized by category — a quick reference for what's available and when to use each one
 ---
 
