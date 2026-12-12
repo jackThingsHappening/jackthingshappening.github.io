@@ -208,6 +208,19 @@ Any prose written into MDX files must follow these rules:
 - If the website is unreachable or returns no useful data, stop and report the error
 - If $ARGUMENTS does not match any file in `.claude/event-sources/`, list the available slugs and stop
 
+### Layout path rule
+
+The correct `layout` value depends on how deep the output file sits under `src/pages/`:
+
+| File location | Correct layout value |
+|---|---|
+| `src/pages/chattanooga/events/file.mdx` | `"../../../layouts/BlogPostLayout.astro"` |
+| `src/pages/chattanooga/events/venue/file.mdx` | `"../../../../layouts/BlogPostLayout.astro"` |
+| `src/pages/chattanooga/events/city/X/file.mdx` | `"../../../../../layouts/BlogPostLayout.astro"` |
+| `src/pages/chattanooga/events/city/X/venue/file.mdx` | `"../../../../../../layouts/BlogPostLayout.astro"` |
+
+The `defaultFrontmatter.layout` in the config is already set to the correct depth — use it as-is. Never hardcode a fixed number of `../`. If you are unsure, count directory segments between the file and `src/` and use that many `../` before `layouts/BlogPostLayout.astro`.
+
 ## Report (both workflows)
 After completing, print a summary:
 - Business name and type
