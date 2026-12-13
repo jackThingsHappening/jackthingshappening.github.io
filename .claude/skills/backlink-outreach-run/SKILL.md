@@ -171,7 +171,7 @@ Structure:
 3. Propose the exchange: a link to [their page or guide] from our [ThingsHappening guide URL]  -  in return, a link to [our guide] from [their placement page]
 4. Keep it to two or three short paragraphs  -  no price, no payment info
 
-Subject line: `Link exchange  -  ThingsHappening.com`
+Subject line: `Link exchange for ThingsHappening.com`
 
 **If paid (decided in Step 3c):**
 
@@ -189,7 +189,7 @@ The opening sentence is critical. It should be clear, compelling, and NOT confus
 
 Offer: use the flat $150 fee from Step 3c. State the price in one sentence: "$150 for one permanent, do-follow link." Do not add a separate line about payment method (Venmo, PayPal). Payment terms should be discussed once you have agreement, not in the cold pitch.
 
-Subject line: `Paid link placement  -  thingshappening.com`
+Subject line: `Paid Link Placement for thingshappening.com`
 
 **Sign as:** Jack
 

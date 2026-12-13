@@ -53,15 +53,15 @@ Tracks every site researched for paid backlink opportunities. One row per domain
 | 2026-12-02 | thelocalpalate.com | Email: brian@thelocalpalate.com | Yes | https://thelocalpalate.com/advertise/ |
 | 2026-12-02 | retiresouthern.com | Email: contact@retiresouthern.com | Yes | https://www.retiresouthern.com/contact |
 | 2026-12-12 | drivesanddetours.com | Email: sales@drivesanddetours.com | Yes | https://www.drivesanddetours.com/contact-us |
-| 2026-12-12 | roadtriproaming.com | Email: hello@hikingpursuit.com | Yes (Paid) | https://roadtriproaming.com/contact/ |
+| 2026-12-12 | roadtriproaming.com | Exchange candidate — Email: hello@hikingpursuit.com | Yes | https://roadtriproaming.com/contact/ |
 | 2026-12-12 | unearththevoyage.com | Email: hi@unearththevoyage.com | Yes | https://unearththevoyage.com/contact-us/ |
 | 2026-12-12 | freshmommyblog.com | Email: tabitha.team@emcpower.co | Yes | https://freshmommyblog.com/contact/ |
 | 2026-12-12 | chattanoogamoms.com | Email: info@chattanoogamoms.com | Yes | https://chattanoogamoms.com/advertise/ |
 | 2026-12-12 | tripswithtykes.com | Email: tripswithtykes@gmail.com | Yes | https://tripswithtykes.com/media-kit/ |
 | 2026-12-12 | sixsuitcasetravel.com | Contact form only (no public email) | Yes | https://sixsuitcasetravel.com/contact-us |
-| 2026-12-12 | morethanmainstreet.com | Pending — Exchange candidate | No | https://www.morethanmainstreet.com/contact/ |
-| 2026-12-12 | lovingthisadventure.com | Pending — Exchange candidate | No | https://www.lovingthisadventure.com/contact/ |
-| 2026-12-12 | savvymamalifestyle.com | Pending — Paid candidate | No | https://www.savvymamalifestyle.com/contact/ |
-| 2026-12-12 | adventuresofmom.com | Pending — Exchange candidate | No | https://adventuresofmom.com/contact/ |
-| 2026-12-12 | ytravelblog.com | Pending — Exchange candidate | No | https://www.ytravelblog.com/contact-about/ |
-| 2026-12-12 | twoworldstreasures.com | Pending — Exchange candidate | No | https://twoworldstreasures.com/contact/ |
+| 2026-12-13 | morethanmainstreet.com | Email: julie@morethanmainstreet.com | Yes | https://www.morethanmainstreet.com/contact-us/ |
+| 2026-12-12 | lovingthisadventure.com | Contact form only (no public email) | Yes (Paid) | https://www.lovingthisadventure.com/contact-me/ |
+| 2026-12-12 | savvymamalifestyle.com | Email: SavvyMamaLifestyle@gmail.com | Yes | https://www.savvymamalifestyle.com/contact/ |
+| 2026-12-12 | adventuresofmom.com | Email: swhite@adventuresofmom.com | Yes | https://adventuresofmom.com/contact/ |
+| 2026-12-13 | ytravelblog.com | Contact form at https://www.ytravelblog.com/about-us/contact/ | No fit | https://www.ytravelblog.com/about-us/contact/ |
+| 2026-12-12 | twoworldstreasures.com | Contact form only (no public email) — explicitly declines paid/dofollow links | No fit | https://twoworldstreasures.com/contact/ |

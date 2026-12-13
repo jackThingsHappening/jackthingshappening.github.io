@@ -51,7 +51,9 @@ One sentence. What is the biggest thing holding this email back?
 
 Produce a clean rewrite that passes all principles. **Keep it short — 2-3 tight paragraphs max for paid placements.** Do not list out three detailed placements with long explanations. Mention them briefly (URL, section, anchor) or bundle them into one sentence. Sign as Jack.
 
-Always open with a greeting on its own line. Use the recipient's first name when you have identified a specific person (e.g., "Hi Brian,"). If the name is unknown, use "Hi," — never skip the greeting entirely.
+**IMPORTANT: Always search for the recipient's name before defaulting to generic "Hi,"**. Check the About page, homepage schema, author bio, footer, social profiles, or whois data. For solo creators, their name is almost always findable. If contact is a contact form or info@domain.com but you've identified the site's founder/creator, use their name. Only use "Hi," if the name is genuinely not findable anywhere.
+
+Always open with a greeting on its own line. Use the recipient's first name when you have identified a specific person (e.g., "Hi Julie," or "Hi Brian,"). If the name is unknown, use "Hi," — never skip the greeting entirely.
 
 Include one specific compliment drawn from the recipient's actual content — one sentence, active voice, specific enough to prove you read it. For exchange proposals, frame the ask as a partnership rather than a transaction.
 

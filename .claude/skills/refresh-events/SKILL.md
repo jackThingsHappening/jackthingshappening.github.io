@@ -31,9 +31,9 @@ After all vendors are processed, tally the results:
 - For each vendor refreshed, count new MDX files created (calendar type) or date changes made (recurring type)
 - Build a summary string like: `songbirds +3, woodshop +1, chattanooga-market updated`
 
-Check for staged changes with `git status --porcelain`. If nothing changed, skip the commit and report that.
+Check for staged changes with `git status --porcelain`.
 
-If there are changes, commit with a descriptive message:
+**If there are changes**, commit and push — the push to main triggers the deploy workflow automatically:
 
 ```bash
 git add .
@@ -42,6 +42,14 @@ git push origin main
 ```
 
 Replace the date and summary with the actual date and actual results from this run.
+
+**If nothing changed**, no push happens, so the deploy workflow will not fire on its own. Trigger it manually so the site's `today` filter still rolls forward:
+
+```bash
+gh workflow run deploy.yml
+```
+
+This guarantees a daily rebuild even when no vendors needed refreshing.
 
 ## Report
 
