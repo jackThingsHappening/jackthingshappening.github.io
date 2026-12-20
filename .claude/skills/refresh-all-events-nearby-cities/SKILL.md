@@ -9,13 +9,17 @@ Nearby-city vendors cover towns outside Chattanooga proper: Chickamauga GA, Jasp
 
 ## How to identify nearby-city vendors
 
-The key signal is the `outputDir` field in the vendor config. Nearby-city vendors write events into a path that contains `/city/` — for example:
+Nearby-city vendors write events into a path that contains `/city/`. Two config types exist:
 
+**Calendar-type vendors** use `outputDir`:
 - `src/pages/chattanooga/events/city/chickamauga-ga/chilimauga`
 - `src/pages/chattanooga/events/city/jasper-tn/jasper-main-street`
-- `src/pages/chattanooga/events/city/cleveland-tn/mainstreet-cleveland`
 
-Main Chattanooga vendors do not have `/city/` in their `outputDir`. Use this to tell them apart.
+**Recurring-type vendors** use `events` array with individual `outputPath` entries:
+- `src/pages/chattanooga/events/city/cleveland-tn/farmers-on-first/sunday-market.mdx`
+- `src/pages/chattanooga/events/city/dayton-tn/monkey-town-brewing/trivia-tuesday.mdx`
+
+Main Chattanooga vendors do not have `/city/` in their path. Use this to tell them apart.
 
 ## Step 1 — Get today's date
 
@@ -26,17 +30,23 @@ Run `date +%Y-%m-%d` via Bash to get today's date.
 Read every file in `.claude/event-sources/`. For each `.json` file:
 
 - Skip if `"active": false`
-- Skip if `outputDir` does not contain `/city/`
+- Identify as nearby-city vendor if EITHER:
+  - Has `outputDir` containing `/city/` (calendar-type), OR
+  - Has `events` array with any `outputPath` entry containing `/city/` (recurring-type)
 - All remaining vendors are due — ignore `frequency_days` and `last_checked`
 
 The slug is the filename without `.json` (e.g. `chilimauga.json` → `chilimauga`).
 
-From the vendor list, extract the unique city slugs by parsing `outputDir`. Map each slug to a display name:
+Extract the unique city slugs from vendor paths and map to display names:
 
 - `chickamauga-ga` → "Chickamauga GA"
 - `jasper-tn` → "Jasper TN"
 - `cleveland-tn` → "Cleveland TN"
 - `guild-tn` → "Guild TN"
+- `dayton-tn` → "Dayton TN"
+- `south-pittsburg-tn` → "South Pittsburg TN"
+- `lookout-mountain-ga` → "Lookout Mountain GA"
+- `whitwell-tn` → "Whitwell TN"
 
 For unknown slugs, derive the display name from the slug (replace hyphens with spaces, uppercase state abbreviation).
 
@@ -178,9 +188,13 @@ Write like you are recommending the event to a friend. Specific beats generic.
 
 ## Step 4 — Refresh every vendor
 
-For each active nearby-city vendor found in Step 2, invoke the `/new-events` skill using the slug as the argument.
+Handle calendar-type and recurring-type vendors separately:
 
-After each successful run, update only the `last_checked` field in that vendor's `.json` file to today's date. Do not change any other fields.
+**Calendar-type vendors:** For each calendar vendor found in Step 2, invoke the `/new-events` skill using the slug as the argument. Record the number of files created or updated.
+
+**Recurring-type vendors:** These vendors have manually curated event lists and do not use the `/new-events` crawling workflow. For each recurring vendor, skip the crawl and simply update the `last_checked` field in that vendor's `.json` file to today's date. Record as "no new files" (the events are stable in the config).
+
+After each vendor (calendar or recurring), update only the `last_checked` field to today's date. Do not change any other fields.
 
 ## Step 5 — Commit and push
 
@@ -205,5 +219,7 @@ Replace the date and summary with the actual date and actual results from this r
 
 Print a summary:
 - Which cities were searched and how many new events were found
-- Which vendors were refreshed and new events added per vendor
+- Which calendar vendors were refreshed and new events added per vendor
+- Which recurring vendors were checked for updates (note: no crawling, events are manually curated)
 - Any errors or cities where no events were found
+- Example output: `city-search +3, chilimauga +2, jasper-main-street +1, farmers-on-first (recurring, 0 changes), monkey-town-brewing (recurring, 0 changes)`
