@@ -142,13 +142,9 @@ Wednesday
 Thursday
 [Event name] — Time @ Venue (Neighborhood). [Take.]
 
----
-
-From the guides
 [Guide item — 1 sentence. The specific angle for this week.]
 
-Site tip
-[1 sentence pointing to a filter, tag, or map view.]
+[Site tip — 1 sentence pointing to a filter, tag, or map view.]
 
 See you out there,
 Jack
@@ -171,13 +167,9 @@ Saturday
 Sunday
 [Event name] — Time @ Venue (Neighborhood). [Take.]
 
----
-
-From the guides
 [Guide item — 1 sentence. The specific angle for this week.]
 
-Site tip
-[1 sentence pointing to a filter, tag, or map view.]
+[Site tip — 1 sentence pointing to a filter, tag, or map view.]
 
 See you out there,
 Jack
@@ -235,13 +227,9 @@ html = """<!DOCTYPE html>
 
 <p style="margin: 0 0 16px;"><a href="https://thingshappening.com/chattanooga/events/[vendor-slug]/[event-slug]" style="color: #222; font-weight: bold;">[Event name]</a> <em style="color: #555;">Time @ <a href="https://thingshappening.com/chattanooga/events/tag/[venue-slug]" style="color: #555;">Venue</a> (Neighborhood)</em>. [1-sentence take.]</p>
 
-<hr style="border: none; border-top: 1px solid #ddd; margin: 24px 0;">
+<p style="margin: 0 0 16px;">[Guide item — guide name linked, any tag references linked]</p>
 
-<p style="margin: 0 0 8px; font-weight: bold;">From the guides</p>
-<p style="margin: 0 0 20px;">[Guide item — guide name linked, any tag references linked]</p>
-
-<p style="margin: 0 0 8px; font-weight: bold;">Site tip</p>
-<p style="margin: 0 0 20px;">[1 sentence pointing to a filter, tag, or map view — anchor linked.]</p>
+<p style="margin: 0 0 20px;">[Site tip — 1 sentence pointing to a filter, tag, or map view, anchor linked.]</p>
 
 <p style="margin: 0 0 20px;"><a href="https://thingshappening.com/chattanooga/events/" style="color: #555; font-size: 14px;">See everything happening in Chattanooga</a></p>
 
@@ -278,7 +266,7 @@ payload = {
         "reply_to": "jack@thingshappening.com",
         "content": html
     }],
-    "groups": ["120101429573584256"]
+    "groups": ["206769629288204050"]
 }
 
 result = subprocess.run([
