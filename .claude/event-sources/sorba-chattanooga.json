@@ -1,0 +1,20 @@
+{
+  "name": "SORBA Chattanooga",
+  "type": "calendar",
+  "url": "https://www.sorbachattanooga.org/events",
+  "outputDir": "src/pages/chattanooga/events/sorba-chattanooga",
+  "slugPrefix": "",
+  "defaultFrontmatter": {
+    "venue": "SORBA Chattanooga",
+    "address": "Chattanooga, TN",
+    "iconPath": "/images/icons-new/pine-tree.png",
+    "eventLink": "https://www.sorbachattanooga.org/events",
+    "tags": [
+      { "type": "place", "tag": "sorba-chattanooga" },
+      { "type": "genre", "tag": "outdoors" }
+    ],
+    "layout": "../../../../layouts/BlogPostLayout.astro"
+  },
+  "frequency_days": 14,
+  "last_checked": "2026-12-28"
+}

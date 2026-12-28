@@ -1231,8 +1231,8 @@
     "slug": "sorba-chattanooga",
     "url": "https://www.sorbachattanooga.org/events",
     "category": "outdoors",
-    "status": "pending",
-    "notes": "Southern Off-Road Bicycle Association Chattanooga chapter. Hosts the annual Chattanooga Outdoor Festival (April, 75+ vendors, live music, gear demos at Choo Choo Gardens) and other community outdoor events."
+    "status": "active",
+    "notes": "Southern Off-Road Bicycle Association Chattanooga chapter. Hosts races, trail work parties, group rides, and social events across Chattanooga trail locations. Events page is scrapable. No upcoming 2027 events at onboarding (Dec 28, 2026) — refresh pipeline will pull when posted."
   },
   {
     "name": "Marion County TN",
