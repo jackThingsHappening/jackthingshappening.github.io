@@ -1174,8 +1174,8 @@
     "slug": "boneyard-bar",
     "url": "https://www.boneyardbar.com/calender",
     "category": "music",
-    "status": "pending",
-    "notes": "Live music bar at 26 Station Street, Chattanooga with a rolling calendar of shows \u2014 local bands, DJ nights, goth night, live band karaoke, and seasonal festivals (Nightshade, Rock the Yard). Own Squarespace calendar at boneyardbar.com/calender appears scrapable. Verify at onboarding."
+    "status": "active",
+    "notes": "Live music bar at 26 Station Street, Chattanooga with a rolling calendar of shows \u2014 local bands, DJ nights, goth night, live band karaoke, and seasonal festivals (Nightshade, Rock the Yard). Calendar at boneyardbar.com/calender is scrapable. No upcoming events at onboarding (Dec 28, 2026) \u2014 refresh pipeline will pull when new shows post."
   },
   {
     "name": "Backstage Bar",

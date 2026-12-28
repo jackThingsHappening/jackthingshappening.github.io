@@ -1,0 +1,20 @@
+{
+  "name": "The Boneyard",
+  "type": "calendar",
+  "url": "https://www.boneyardbar.com/calender",
+  "outputDir": "src/pages/chattanooga/events/boneyard-bar",
+  "slugPrefix": "",
+  "defaultFrontmatter": {
+    "venue": "The Boneyard",
+    "address": "26 Station St, Chattanooga, TN 37408",
+    "iconPath": "/images/icons-new/music.png",
+    "eventLink": "https://www.boneyardbar.com/calender",
+    "tags": [
+      { "type": "place", "tag": "boneyard-bar" },
+      { "type": "genre", "tag": "music" }
+    ],
+    "layout": "../../../../layouts/BlogPostLayout.astro"
+  },
+  "frequency_days": 7,
+  "last_checked": "2026-12-28"
+}
