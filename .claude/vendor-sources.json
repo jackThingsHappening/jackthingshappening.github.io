@@ -1088,7 +1088,7 @@
     "slug": "con-nooga",
     "url": "https://connooga.com/",
     "category": "festival",
-    "status": "pending",
+    "status": "active",
     "spotlight": true,
     "notes": "Annual pop culture convention covering anime, sci-fi, comics, gaming, and cosplay. Feb 12-14, 2027 at The Chattanoogan Hotel in downtown Chattanooga."
   },
@@ -1216,5 +1216,31 @@
     "category": "live-events",
     "status": "active",
     "notes": "Historic 1872 Curio Collection hotel at 107 W MLK Blvd, downtown Chattanooga. Runs one-off special events: wine dinners, Derby Day, Halloween parties, NYE celebrations, and seasonal packages. Holiday events (Jubilee, Breakfast with Santa, etc.) live at /holidays/ — event-sources config uses secondary_url for that page, active Nov-Jan."
+  },
+  {
+    "name": "Marion County Fair",
+    "slug": "marion-county-fair",
+    "url": "https://marioncountyfair.org/",
+    "category": "festival",
+    "city": "jasper-tn",
+    "status": "pending",
+    "notes": "Annual agricultural fair at the fairgrounds in Jasper, TN. Features carnival rides, livestock competitions, live music, and food. Next: July 2-11, 2027."
+  },
+  {
+    "name": "SORBA Chattanooga",
+    "slug": "sorba-chattanooga",
+    "url": "https://www.sorbachattanooga.org/events",
+    "category": "outdoors",
+    "status": "pending",
+    "notes": "Southern Off-Road Bicycle Association Chattanooga chapter. Hosts the annual Chattanooga Outdoor Festival (April, 75+ vendors, live music, gear demos at Choo Choo Gardens) and other community outdoor events."
+  },
+  {
+    "name": "Marion County TN",
+    "slug": "marion-county-tn",
+    "url": "https://marioncountytn.net/festivals-fairs",
+    "category": "community",
+    "city": "jasper-tn",
+    "status": "pending",
+    "notes": "Official Marion County government and tourism events hub covering Jasper, Guild, Whitwell, South Pittsburg, and surrounding areas. Hosts seasonal Market on the Square, Halloween Market, and other community events."
   }
 ]

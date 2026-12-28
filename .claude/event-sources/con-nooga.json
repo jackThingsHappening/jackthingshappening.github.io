@@ -1,0 +1,21 @@
+{
+  "name": "Con Nooga",
+  "type": "calendar",
+  "url": "https://connooga.com/",
+  "outputDir": "src/pages/chattanooga/events/con-nooga",
+  "slugPrefix": "",
+  "defaultFrontmatter": {
+    "venue": "The Chattanoogan Hotel",
+    "address": "1201 Broad St, Chattanooga, TN 37402",
+    "iconPath": "/images/icons-new/calendar.png",
+    "eventLink": "https://connooga.com/",
+    "tags": [
+      { "type": "place", "tag": "con-nooga" },
+      { "type": "genre", "tag": "live-events" }
+    ],
+    "layout": "../../../../layouts/BlogPostLayout.astro",
+    "spotlight": true
+  },
+  "frequency_days": 7,
+  "last_checked": "2026-12-28"
+}
