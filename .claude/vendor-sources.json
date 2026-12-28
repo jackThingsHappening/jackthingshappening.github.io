@@ -1220,11 +1220,11 @@
   {
     "name": "Marion County Fair",
     "slug": "marion-county-fair",
-    "url": "https://marioncountyfair.org/",
+    "url": "http://marioncountyfair.com/",
     "category": "festival",
     "city": "jasper-tn",
-    "status": "pending",
-    "notes": "Annual agricultural fair at the fairgrounds in Jasper, TN. Features carnival rides, livestock competitions, live music, and food. Next: July 2-11, 2027."
+    "status": "blocked",
+    "notes": "Annual agricultural fair at the fairgrounds behind Dairy Queen in Jasper, TN. Correct site is marioncountyfair.com (not .org — that is Marion County, Indiana). marioncountyfair.com has an SSL cert error and cannot be auto-scraped. County tourism page (marioncountytn.net/festivals-fairs) confirms fair is active but lists no dates. Re-check when SSL is renewed. Checked 2026-12-28."
   },
   {
     "name": "SORBA Chattanooga",

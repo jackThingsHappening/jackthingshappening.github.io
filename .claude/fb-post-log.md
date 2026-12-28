@@ -48,3 +48,5 @@
 | 2027-01-26 10:40am CT | new-vendor | Con Nooga | con-nooga |
 | 2027-01-04 10:50am CT | new-vendor | Little Debbie Hamilton County Fair | hamilton-county-fair |
 | 2027-01-03 11:50am CT | new-vendor | The Reading Room | reading-room-bar |
+| 2027-01-11 12:35pm CT | new-vendor | Backstage Bar | backstage-bar |
+| 2027-01-17 10:20am CT | new-vendor | The Chattery | chattery |
