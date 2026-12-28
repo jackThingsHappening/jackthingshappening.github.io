@@ -1240,7 +1240,7 @@
     "url": "https://marioncountytn.net/festivals-fairs",
     "category": "community",
     "city": "jasper-tn",
-    "status": "pending",
-    "notes": "Official Marion County government and tourism events hub covering Jasper, Guild, Whitwell, South Pittsburg, and surrounding areas. Hosts seasonal Market on the Square, Halloween Market, and other community events."
+    "status": "blocked",
+    "notes": "marioncountytn.net/festivals-fairs is a static directory page listing annual events (Ketner's Mill, National Cornbread Festival, Marion County Fair, The Caverns) with no dated calendar. All listed events are already tracked individually. No scrapable own-site events calendar found. Checked 2026-12-28."
   }
 ]
