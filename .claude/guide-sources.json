@@ -124,5 +124,14 @@
     "frequency_days": 30,
     "last_checked": "2026-11-26",
     "last_deepened": null
+  },
+  {
+    "slug": "north-shore",
+    "path": "src/pages/chattanooga/guides/north-shore.mdx",
+    "title": "North Shore Chattanooga Guide: Restaurants, Parks & Frazier Ave",
+    "topic": "restaurants, coffee, parks, bars, and shopping on Chattanooga's North Shore neighborhood along Frazier Ave, Coolidge Park, and the Walnut Street Bridge",
+    "frequency_days": 60,
+    "last_checked": null,
+    "last_deepened": "2026-12-28"
   }
 ]
