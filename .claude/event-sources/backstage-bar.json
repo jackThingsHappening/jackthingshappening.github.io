@@ -1,0 +1,25 @@
+{
+  "name": "Backstage Bar",
+  "type": "recurring",
+  "url": "https://backstagechattanooga.com/",
+  "events": [
+    {
+      "outputPath": "src/pages/chattanooga/events/backstage-bar/wednesday-with-danimal-and-friends.mdx",
+      "matchHint": "Wednesday night shows with Danimal & Friends"
+    },
+    {
+      "outputPath": "src/pages/chattanooga/events/backstage-bar/thursday-with-joey-winslett.mdx",
+      "matchHint": "Thursday night shows with Joey Winslett Band"
+    },
+    {
+      "outputPath": "src/pages/chattanooga/events/backstage-bar/friday-with-jesse-james-jungkurth.mdx",
+      "matchHint": "Friday night shows with Jesse James Jungkurth"
+    },
+    {
+      "outputPath": "src/pages/chattanooga/events/backstage-bar/saturday-with-brant-hall.mdx",
+      "matchHint": "Saturday night shows with Brant Hall"
+    }
+  ],
+  "frequency_days": 7,
+  "last_checked": "2026-12-28"
+}
