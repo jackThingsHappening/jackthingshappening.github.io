@@ -177,6 +177,7 @@ const breadcrumbItems = pathParts.length >= 2
         ...(toISODate(originalDate) ? { "datePublished": toISODate(originalDate) } : {}),
         ...(toISODate(lastUpdated) ? { "dateModified": toISODate(lastUpdated) } : {}),
         "url": `https://thingshappening.com${Astro.url.pathname}`,
+        "image": eventImage,
       })} />
     )}
     {isAboutPage && (

@@ -1,12 +1,13 @@
-import rss from "@astrojs/rss";
+import rss, { pagesGlobToRssItems } from "@astrojs/rss";
 
-// const postImportResult = import.meta.globEager("./*.mdx");
-// const posts = Object.values(postImportResult);
-
-export const get = () =>
-  rss({
-    title: "Astro Theme Creek",
-    description: "A Theme for Astro",
-    site: import.meta.env.SITE,
-    items: import.meta.glob("./**/*.mdx"),
+export async function GET(context) {
+  return rss({
+    title: "Things Happening — Chattanooga",
+    description: "Local events and guides for Chattanooga, TN.",
+    site: context.site,
+    items: await pagesGlobToRssItems(
+      import.meta.glob("./chattanooga/guides/*.mdx")
+    ),
+    customData: `<language>en-us</language>`,
   });
+}
