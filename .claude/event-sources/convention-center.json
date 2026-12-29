@@ -1,7 +1,7 @@
 {
   "name": "Chattanooga Convention Center",
   "type": "calendar",
-  "url": "https://www.chattanoogaconventioncenter.org/chattanooga-events",
+  "url": "https://www.chattanoogaconventioncenter.org/whats-on",
   "outputDir": "src/pages/chattanooga/events",
   "slugPrefix": "convention-center",
   "defaultFrontmatter": {
@@ -22,5 +22,5 @@
     "layout": "../../../layouts/BlogPostLayout.astro"
   },
   "frequency_days": 14,
-  "last_checked": "2026-12-20"
+  "last_checked": "2026-12-28"
 }
