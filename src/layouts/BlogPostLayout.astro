@@ -12,7 +12,7 @@ let {address, author, eventLink, readTime, originalDate, matchedDetails, eventDa
 title = title ? title : "";
 
 function parseTimeComponent(timeStr: string): string | null {
-  const match = timeStr.trim().match(/^(\d+)(?::(\d+))?\s*(am|pm)$/i);
+  const match = timeStr.trim().match(/(\d+)(?::(\d+))?\s*(am|pm)\b/i);
   if (!match) return null;
   let hours = parseInt(match[1]);
   const minutes = match[2] ? parseInt(match[2]) : 0;
@@ -24,14 +24,14 @@ function parseTimeComponent(timeStr: string): string | null {
 
 function buildStartDate(date: string, timeField: string | undefined): string {
   if (!timeField || timeField.toLowerCase() === 'varies') return date;
-  const parts = timeField.split(/\s*(?:to|-)\s*/i);
+  const parts = timeField.split(/\s*(?:to|[–—-])\s*/i);
   const t = parseTimeComponent(parts[0]);
   return t ? `${date}T${t}` : date;
 }
 
 function buildEndDate(date: string, timeField: string | undefined): string {
   if (!timeField || timeField.toLowerCase() === 'varies') return date;
-  const parts = timeField.split(/\s*(?:to|-)\s*/i);
+  const parts = timeField.split(/\s*(?:to|[–—-])\s*/i);
   if (parts.length >= 2) {
     const t = parseTimeComponent(parts[parts.length - 1]);
     if (t) return `${date}T${t}`;
@@ -141,7 +141,7 @@ const breadcrumbItems = pathParts.length >= 2
             "url": eventLink,
             ...(entranceCost && entranceCost.toLowerCase() === "free"
               ? { "price": "0", "priceCurrency": "USD" }
-              : {}
+              : { "availability": "https://schema.org/InStock" }
             )
           }
         } : {})

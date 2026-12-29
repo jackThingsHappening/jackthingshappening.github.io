@@ -100,7 +100,7 @@ function trimToGrid(items: any[], cols = 3) {
   return items.length < cols ? items : items.slice(0, Math.floor(items.length / cols) * cols);
 }
 
-const eventsPage = sortedEvents.slice(0, 3);
+const eventsPage = sortedEvents.slice(0, 9);
 
 
 const nearbyEvents = expanded.filter((e) => {
@@ -192,9 +192,9 @@ const page = {
         <div class="mt-6">
           <RecurringToggle containerId="chattanooga-events-grid" />
         </div>
-        <section id="chattanooga-events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 pt-4 pb-8">
-          {eventsPage.map((e) => (
-            <div class="col-span-1" data-recurring={e.recurring ? 'true' : 'false'}>
+        <section id="chattanooga-events-grid" data-max-visible="3" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 pt-4 pb-8">
+          {eventsPage.map((e, i) => (
+            <div class="col-span-1" data-recurring={e.recurring ? 'true' : 'false'} style={i >= 3 ? 'display:none' : ''}>
               <Card post={e} />
             </div>
           ))}
@@ -217,9 +217,9 @@ const page = {
         <div class="mt-6">
           <RecurringToggle containerId="nearby-cities-grid" />
         </div>
-        <section id="nearby-cities-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 mt-10">
-          {nearbyEvents.slice(0, 3).map(p => (
-            <div class="col-span-1" data-recurring={p.recurring ? 'true' : 'false'}><Card post={p} /></div>
+        <section id="nearby-cities-grid" data-max-visible="3" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 mt-10">
+          {nearbyEvents.slice(0, 9).map((p, i) => (
+            <div class="col-span-1" data-recurring={p.recurring ? 'true' : 'false'} style={i >= 3 ? 'display:none' : ''}><Card post={p} /></div>
           ))}
         </section>
         <div class="mt-8">

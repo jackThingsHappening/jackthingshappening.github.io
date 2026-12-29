@@ -64,7 +64,7 @@ let { address, author, readTime, matchedDetails, eventDatesDetails, eventDates, 
   // Additional optional metadata
   seoDescription, featured, geoCoverage, neighborhoods, seasonality, accessibilityNotes, parking, kidFriendly, petFriendly, bestFor, sources, relatedGuide, pageItems, seriesLabel, pathname, hideSignup } = Astro.props;
 
-const displaySeriesLabel = seriesLabel ?? (pathname?.includes('/editorials/') ? 'A Things Happening Chattanooga Editorial' : pathname?.includes('/events/') ? 'Things Happening In Chattanooga' : 'The Chattanooga Guides Series');
+const displaySeriesLabel = seriesLabel ?? (pathname?.includes('/editorials/') ? 'A Things Happening Chattanooga Editorial' : pathname?.includes('/events/') ? null : 'The Chattanooga Guides Series');
 const displayDates = eventDates?.length
   ? eventDates
   : (eventDatesDetails?.map((d: any) => d.date) ?? []);
@@ -88,6 +88,17 @@ address = eventDateDetails && eventDateDetails.address ?  eventDateDetails.addre
 ticketsLink = eventDateDetails && eventDateDetails.ticketsLink ?  eventDateDetails.ticketsLink : ticketsLink
 eventLink = eventDateDetails && eventDateDetails.eventLink ?  eventDateDetails.eventLink : eventLink
 const hasMetadata = !!(pubDate || time || venue || address || entranceCost || author || readTime || lastUpdated || originalDate || geoCoverage || (neighborhoods && neighborhoods.length) || seasonality || parking || accessibilityNotes || kidFriendly !== undefined || petFriendly !== undefined || (bestFor && bestFor.length) || eventLink || ticketsLink || (tags && tags.length > 0) || (sources && sources.length) || displayDates.length > 0);
+
+const sectionLabels: Record<string, string> = { guides: 'Guides', events: 'Events', editorials: 'Editorials' };
+const pathParts = pathname ? pathname.replace(/\/$/, '').split('/').filter(Boolean) : [];
+const breadcrumbItems = pathParts.length >= 2
+  ? [
+      { name: 'Home', href: '/' },
+      { name: 'Chattanooga', href: `/${pathParts[0]}` },
+      { name: sectionLabels[pathParts[1]] || pathParts[1], href: `/${pathParts[0]}/${pathParts[1]}` },
+      { name: title, href: null },
+    ]
+  : [];
 
 const GUIDE_MAP: Record<string, { slug: string; label: string }> = {
   'music':            { slug: 'live-music',               label: 'Live Music in Chattanooga' },
@@ -166,6 +177,24 @@ const similarEvents = currentGenreTags.length > 0
 
 ---
 <div class={`header-styles pt-14 pb-14 lg:flex-wrap md:flex-wrap sm:flex-nowrap text-xl ${!hasMetadata && !displaySeriesLabel ? 'mb-0' : 'mb-10'}`}>
+  {breadcrumbItems.length > 0 && (
+    <nav aria-label="Breadcrumb" class="max-w-5xl mx-auto px-3 pb-10 text-sm">
+      <ol class="flex flex-wrap items-center gap-x-1 list-none p-0 m-0">
+        {breadcrumbItems.map(({ name, href }) => (
+          <li class="flex items-center gap-x-1">
+            {href ? (
+              <Fragment>
+                <a href={href} class="text-white hover:text-customGreen1 transition-colors">{name}</a>
+                <span class="text-white select-none" aria-hidden="true">›</span>
+              </Fragment>
+            ) : (
+              <span class="text-white font-medium">{name}</span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )}
   <header class="max-w-5xl content max-w-5xl mx-auto px-3 text-3xl tracking-wide">
     {displaySeriesLabel ? (
       <h2 class="text-xl font-semibold tracking-widest">

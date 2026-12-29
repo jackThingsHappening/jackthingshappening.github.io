@@ -68,16 +68,32 @@ const { containerId } = Astro.props;
   function applyFilter(label: HTMLElement, hidden: boolean) {
     const container = document.getElementById(label.dataset.container!);
     if (!container) return;
-    if (hidden) {
-      container.querySelectorAll<HTMLElement>('[data-recurring="true"]').forEach((el) => {
-        el.style.display = 'none';
-        el.dataset.recurringHidden = 'true';
-      });
+
+    const maxVisible = container.dataset.maxVisible ? parseInt(container.dataset.maxVisible) : null;
+
+    if (maxVisible !== null) {
+      const allCards = Array.from(container.querySelectorAll<HTMLElement>('[data-recurring]'));
+      allCards.forEach((el) => { el.style.display = 'none'; });
+      let count = 0;
+      for (const card of allCards) {
+        if (hidden && card.dataset.recurring === 'true') continue;
+        if (count < maxVisible) {
+          card.style.display = '';
+          count++;
+        }
+      }
     } else {
-      container.querySelectorAll<HTMLElement>('[data-recurring-hidden="true"]').forEach((el) => {
-        el.style.display = '';
-        delete el.dataset.recurringHidden;
-      });
+      if (hidden) {
+        container.querySelectorAll<HTMLElement>('[data-recurring="true"]').forEach((el) => {
+          el.style.display = 'none';
+          el.dataset.recurringHidden = 'true';
+        });
+      } else {
+        container.querySelectorAll<HTMLElement>('[data-recurring-hidden="true"]').forEach((el) => {
+          el.style.display = '';
+          delete el.dataset.recurringHidden;
+        });
+      }
     }
   }
 

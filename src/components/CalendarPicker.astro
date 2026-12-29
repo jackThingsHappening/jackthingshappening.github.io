@@ -13,11 +13,9 @@ const isActive = active === 'date';
   <button
     type="button"
     id="cal-btn"
-    class={`flex items-center pb-1 border-b-2 transition-colors ${isActive ? 'border-logoDarkGreen' : 'border-transparent hover:border-logoDarkGreen'}`}
+    class={`pb-1 border-b-2 transition-colors ${isActive ? 'text-customGreen1 font-medium border-logoDarkGreen' : 'text-black hover:text-customGreen1 border-transparent hover:border-logoDarkGreen'}`}
     aria-label="Pick a date to filter events"
-  >
-    <img src="/images/icons-new/calendar.png" alt="" class="w-6 h-6 md:w-9 md:h-9" aria-hidden="true" />
-  </button>
+  >Date</button>
   {isActive && (
     <a
       href="/chattanooga#events"
