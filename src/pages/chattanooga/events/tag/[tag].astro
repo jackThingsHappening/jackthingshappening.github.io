@@ -68,8 +68,43 @@ const cityNames: Record<string, string> = {
 const tagType = allEvents
   .flatMap(e => e.frontmatter.tags ?? [])
   .find(t => t.tag === tag)?.type ?? 'genre';
-const noindex = tagType === 'genre';
+const noindex = false;
 const isPlace = tagType === 'place';
+const isGenre = tagType === 'genre';
+
+const GENRE_LABELS: Record<string, string> = {
+  'music':            'Music Events',
+  'live-music':       'Live Music Events',
+  'live-events':      'Live Events',
+  'live-performance': 'Live Performances',
+  'community':        'Community Events',
+  'sports':           'Sports Events',
+  'farm':             'Farm Events',
+  'market':           'Markets',
+  'food-drink':       'Food & Drink Events',
+  'outdoors':         'Outdoor Events',
+  'festivals':        'Festivals',
+  'brewery':          'Brewery Events',
+  'food':             'Food Events',
+  'museum':           'Museum Events',
+};
+
+const GENRE_DESCRIPTIONS: Record<string, string> = {
+  'music':            'Live music events in Chattanooga, TN. Find upcoming concerts and shows across local venues.',
+  'live-music':       'Live music events in Chattanooga, TN. Find upcoming concerts and shows across local venues.',
+  'live-events':      'Live events in Chattanooga, TN. Concerts, shows, and performances happening at local venues.',
+  'live-performance': 'Live performances in Chattanooga, TN. Theater, comedy, dance, and performing arts.',
+  'community':        'Community events in Chattanooga, TN. Festivals, gatherings, and neighborhood happenings.',
+  'sports':           'Sports events in Chattanooga, TN. Games, races, and athletic competitions.',
+  'farm':             'Farm and outdoor events near Chattanooga, TN. Markets, festivals, and nature activities.',
+  'market':           'Markets and pop-up events in Chattanooga, TN. Farmers markets, artisan fairs, and local vendors.',
+  'food-drink':       'Food and drink events in Chattanooga, TN. Tastings, dinners, and culinary experiences.',
+  'outdoors':         'Outdoor events in Chattanooga, TN. Hikes, nature programs, and outdoor adventures.',
+  'festivals':        'Festivals in Chattanooga, TN. Seasonal celebrations and large cultural events.',
+  'brewery':          'Brewery events in Chattanooga, TN. Taproom nights, releases, and craft beer events.',
+  'food':             'Food events in Chattanooga, TN. Tastings, pop-ups, and culinary experiences.',
+  'museum':           'Museum events and exhibits in Chattanooga, TN. Gallery openings, special programs, and cultural experiences.',
+};
 
 const venueInfo = isPlace ? (venues[tag] ?? null) : null;
 const firstEvent = allEvents[0]?.frontmatter;
@@ -103,19 +138,26 @@ const pastEvents = isPlace ? sortEvents(
 ).reverse() : [];
 
 const displayTag = cityNames[tag] ?? venueName;
+const genreLabel = GENRE_LABELS[tag] ?? tag.split('-').map((w: string) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ') + ' Events';
+const upcomingCount = allPostsIncludingMultipleDates.length;
 const title = cityNames[tag]
   ? `Events in ${displayTag}`
   : isPlace
     ? `${venueName} - Upcoming Events in Chattanooga, TN`
-    : `${displayTag} Events Near Chattanooga`;
-const upcomingCount = allPostsIncludingMultipleDates.length;
+    : isGenre
+      ? `${genreLabel} in Chattanooga, TN`
+      : `${displayTag} Events Near Chattanooga`;
 const seoDescription = cityNames[tag]
   ? `Upcoming events in ${displayTag} near Chattanooga, TN.`
   : isPlace
     ? upcomingCount > 0
       ? `${upcomingCount} upcoming event${upcomingCount === 1 ? '' : 's'} at ${venueName} in Chattanooga, TN.`
       : `Upcoming events at ${venueName} in Chattanooga, TN.`
-    : `${displayTag} events happening near Chattanooga, TN.`;
+    : isGenre
+      ? upcomingCount > 0
+        ? `${upcomingCount} upcoming ${genreLabel.toLowerCase()} in Chattanooga, TN. ${GENRE_DESCRIPTIONS[tag] ?? ''}`
+        : (GENRE_DESCRIPTIONS[tag] ?? `${genreLabel} happening in Chattanooga, TN.`)
+      : `${displayTag} events happening near Chattanooga, TN.`;
 ---
 
 <html lang="en" class="dot-grid-bg">
@@ -187,6 +229,12 @@ const seoDescription = cityNames[tag]
             )}
           </div>
           <p class="text-black font-semibold mt-6 text-xl">Upcoming events</p>
+        </div>
+      ) : isGenre ? (
+        <div class="mb-8">
+          <h1 class="font-display text-3xl md:text-4xl font-bold text-black leading-tight mb-3">{genreLabel} in Chattanooga, TN</h1>
+          <p class="text-black text-lg mb-3">{GENRE_DESCRIPTIONS[tag] ?? `Upcoming ${genreLabel.toLowerCase()} in Chattanooga.`}</p>
+          {upcomingCount > 0 && <p class="text-black font-semibold text-xl">{upcomingCount} upcoming event{upcomingCount === 1 ? '' : 's'}</p>}
         </div>
       ) : (
         <ExploreHeader>

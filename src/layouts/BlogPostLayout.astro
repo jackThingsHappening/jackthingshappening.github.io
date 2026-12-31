@@ -86,6 +86,17 @@ const eventPageTitle = (() => {
 
 const isGuide = !venue && !pubDate && !!readTime;
 const isAboutPage = Astro.url.pathname.replace(/\/$/, '') === '/about';
+
+const isPastEvent = (() => {
+  if (!venue) return false;
+  const buildDate = new Date();
+  buildDate.setHours(0, 0, 0, 0);
+  if (eventDates && eventDates.length > 0) {
+    return !eventDates.some(d => new Date(d + 'T00:00:00') >= buildDate);
+  }
+  if (pubDate) return new Date(pubDate + 'T00:00:00') < buildDate;
+  return false;
+})();
 const pathParts = Astro.url.pathname.replace(/\/$/, '').split('/').filter(Boolean);
 const sectionLabels: Record<string, string> = { guides: 'Guides', events: 'Events', editorials: 'Editorials' };
 const breadcrumbItems = pathParts.length >= 2
@@ -100,6 +111,7 @@ const breadcrumbItems = pathParts.length >= 2
 <html lang={ content.lang || 'en' }>
   <head>
     <BaseHead title={seoTitle || eventPageTitle || title} description={seoDescription || description} ogImage={ogImage ? `https://thingshappening.com${ogImage}` : undefined} />
+    {isPastEvent && <meta name="robots" content="noindex, follow" />}
     <script is:inline>
       if (window.location.search.includes('tags=') || window.location.search.includes('date=')) {
         var meta = document.createElement('meta');

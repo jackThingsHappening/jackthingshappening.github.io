@@ -1,0 +1,106 @@
+---
+import BaseHead from '../../../../components/Head/BaseHead.astro';
+import Nav from '../../../../components/Nav.astro';
+import EventsNav from '../../../../components/EventsNav.astro';
+import Card from '../../../../components/Card.astro';
+import Footer from '../../../../components/Footer/Footer.astro';
+import EmailSignup from '../../../../components/EmailSignup.astro';
+import { expandEvents, sortEvents } from '../../../../utils/expandEvents';
+
+const title = 'Chattanooga Events Today';
+
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+const todayStr = today.toISOString().slice(0, 10);
+const todayFormatted = today.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+
+let allPosts = (Object.values(import.meta.glob('../**/*.mdx', { eager: true }))).filter(
+  (post) => post.frontmatter.published !== false && !post.frontmatter.tags?.some((t: any) => t.type === 'city')
+);
+
+let allPostsIncludingMultipleDates = expandEvents(allPosts);
+
+allPostsIncludingMultipleDates = allPostsIncludingMultipleDates.filter(({ pubDate }) => pubDate === todayStr);
+allPostsIncludingMultipleDates = sortEvents(allPostsIncludingMultipleDates);
+
+const eventCount = allPostsIncludingMultipleDates.length;
+const seoDescription = eventCount > 0
+  ? `${eventCount} event${eventCount === 1 ? '' : 's'} in Chattanooga today, ${todayFormatted}. Live music, outdoor activities, food, and more.`
+  : `Events in Chattanooga today, ${todayFormatted}. See what's happening tonight near you.`;
+
+const baseUrl = 'https://thingshappening.com';
+
+function parseTimeStr(timeStr: string | undefined): string | null {
+  if (!timeStr || timeStr.toLowerCase() === 'varies') return null;
+  const match = timeStr.trim().split(/\s*(?:to|-)\s*/i)[0].match(/^(\d+)(?::(\d+))?\s*(am|pm)$/i);
+  if (!match) return null;
+  let h = parseInt(match[1]);
+  const m = match[2] ? parseInt(match[2]) : 0;
+  if (match[3].toLowerCase() === 'pm' && h !== 12) h += 12;
+  if (match[3].toLowerCase() === 'am' && h === 12) h = 0;
+  return `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:00`;
+}
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": `Events in Chattanooga Today — ${todayFormatted}`,
+  "url": `${baseUrl}/chattanooga/events/today/`,
+  "numberOfItems": eventCount,
+  "itemListElement": allPostsIncludingMultipleDates.map((e: any, i: number) => {
+    const t = parseTimeStr(e.time);
+    const item: any = {
+      "@type": "Event",
+      "name": e.title,
+      "startDate": t ? `${e.pubDate}T${t}` : e.pubDate,
+      "url": `${baseUrl}${e.url}`,
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    };
+    if (e.venue) item.location = { "@type": "Place", "name": e.venue, ...(e.address ? { "address": e.address } : {}) };
+    if (e.seoDescription) item.description = e.seoDescription;
+    return { "@type": "ListItem", "position": i + 1, "item": item };
+  }),
+};
+---
+
+<html lang="en" class="dot-grid-bg">
+<head>
+  <BaseHead title={title} description={seoDescription} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thingshappening.com"},
+      {"@type": "ListItem", "position": 2, "name": "Chattanooga", "item": "https://thingshappening.com/chattanooga"},
+      {"@type": "ListItem", "position": 3, "name": "Events Today", "item": "https://thingshappening.com/chattanooga/events/today"}
+    ]
+  })} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
+</head>
+<body class="text-black font-body leading-normal personality-casual">
+  <Nav />
+  <main>
+    <article class="w-full px-4 md:px-8 lg:px-16 mt-8 pb-4">
+      <div class="mb-6">
+        <h1 class="font-display text-3xl md:text-4xl font-bold text-black leading-tight mb-2">Chattanooga Events Today</h1>
+        <p class="text-black text-lg">{todayFormatted}</p>
+      </div>
+      <EventsNav active="today" />
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 py-8" data-test="articles-section">
+        {allPostsIncludingMultipleDates.map(p => (
+          <div class="col-span-1"><Card post={p} /></div>
+        ))}
+        {allPostsIncludingMultipleDates.length === 0 && (
+          <p class="col-span-3 text-xl text-black">No events listed for today — check <a href="/chattanooga/events/this-week" class="text-customGreen1 underline">this week's events</a> for what's coming up.</p>
+        )}
+      </section>
+      <div class="mt-12 pt-8 border-t border-gray-200">
+        <p class="text-black text-xl mb-3">Get more local guides and events in your inbox.</p>
+        <EmailSignup />
+      </div>
+    </article>
+  </main>
+  <Footer />
+</body>
+</html>
