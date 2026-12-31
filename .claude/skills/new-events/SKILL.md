@@ -139,7 +139,7 @@ Omit the field entirely when not present — do not write `spotlight: false`.
 
 ### B3a. Body copy requirement
 
-Body copy must be at least 60 words (4–5 sentences). It must cover:
+Body copy must be at least 100 words. It must cover:
 - Who the act is and what their sound or style is like — be specific, not generic ("driving post-punk with shouted harmonies" beats "energetic rock music")
 - Why this specific show is worth attending: is it a rare tour stop, a local act with a loyal following, a record release, an unusually small venue for this artist?
 - Any key logistics worth calling out (sold out, age restriction, early doors, etc.)
@@ -147,7 +147,9 @@ Body copy must be at least 60 words (4–5 sentences). It must cover:
 
 Write like you're recommending the show to a friend, not writing a press release. Specific beats general. Honest beats promotional.
 
-If the source page does not provide enough detail, use WebSearch to research the artist or event before writing. Do not publish thin copy — always meet the 60-word floor.
+If the source page does not provide enough detail, use WebSearch to research the artist or event before writing. Do not publish thin copy — always meet the 100-word floor.
+
+After all files are written, run `python3 expand_events.py` from the project root. This brings every new event file up to 200+ words by appending venue context, genre tips, and practical details from frontmatter. It is fast and non-destructive — it only adds to files that are under 200 words.
 
 ---
 

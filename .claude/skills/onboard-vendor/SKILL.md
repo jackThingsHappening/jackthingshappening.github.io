@@ -121,6 +121,10 @@ After humanizing, check each new event file for thin body copy. Any file with fe
 2. Rewrite the body to at least 60 words (4–5 sentences) covering the act's style and any key logistics
 3. Write the updated file back
 
+## Step 6c — Expand to 200 words
+
+Run `python3 expand_events.py` from the project root. This brings every new event file up to 200+ words by appending venue context, genre tips, and practical details from frontmatter. It only touches files under 200 words and is non-destructive. Run it after Step 6b so the quality check happens first.
+
 ## Step 7 — Update vendor-sources.json
 
 Read `.claude/vendor-sources.json`. Find the vendor entry by slug. Change `status` from `"pending"` to `"active"`. Write the file back.
