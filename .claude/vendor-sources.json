@@ -1267,9 +1267,10 @@
     "slug": "erlanger-chattanooga-marathon",
     "url": "https://www.chattanoogamarathon.com",
     "category": "festival",
-    "status": "pending",
+    "status": "active",
     "spotlight": true,
-    "notes": "Annual marathon weekend in March with full marathon, half marathon, and relay options. Course runs along the Tennessee River and through downtown Chattanooga. Mar 5-7, 2027 confirmed per search log."
+    "notes": "Annual marathon weekend in March with full marathon, half marathon, and relay options. Course runs along the Tennessee River and through downtown Chattanooga. Mar 5-7, 2027 confirmed per search log.",
+    "event_date": "2027-03-07"
   },
   {
     "name": "4 Bridges Arts Festival",
