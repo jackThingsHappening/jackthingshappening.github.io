@@ -585,6 +585,18 @@ def get_genre_tag(fm):
         return m.group(1)
     return None
 
+_TIME_RE = re.compile(r'^\d{1,2}(:\d{2})?\s*(am|pm)', re.I)
+_TIME_SKIP = {'tbd', 'all day', 'see website', 'see event page', 'see ticket link', 'varies'}
+
+def _looks_like_time(time_str):
+    """Return True only when time_str is a real clock time, not a placeholder."""
+    t = time_str.strip().lower()
+    if t in _TIME_SKIP:
+        return False
+    # Strip parenthetical qualifiers before matching, e.g. "7:30am (marathon start)"
+    t = re.sub(r'\(.*?\)', '', t).strip()
+    return bool(_TIME_RE.match(t))
+
 def build_practical_closer(fm):
     """Build a substantial practical closing paragraph from frontmatter data."""
     cost = get_fm_value(fm, 'entranceCost') or ''
@@ -592,7 +604,6 @@ def build_practical_closer(fm):
     venue = get_fm_value(fm, 'venue') or ''
     address = get_fm_value(fm, 'address') or ''
     event_link = get_fm_value(fm, 'eventLink') or ''
-    pub = get_fm_value(fm, 'pubDate') or ''
 
     sentences = []
     if cost and cost.lower() not in ('see website', 'see ticket link', 'see event page', ''):
@@ -600,13 +611,12 @@ def build_practical_closer(fm):
             sentences.append('This event is free to attend.')
         else:
             sentences.append(f'Admission is {cost}.')
-    if time_str:
+    if time_str and _looks_like_time(time_str):
         sentences.append(f'The event starts at {time_str}.')
     if address:
         sentences.append(f'The venue is at {address}.')
     elif venue:
         sentences.append(f'The event takes place at {venue} in Chattanooga.')
-    # Always add a "plan your visit" block
     sentences.append('Plan to arrive a few minutes early to find parking and get settled before the event begins.')
     if venue:
         sentences.append(f'Check the {venue} website or social pages for parking tips, the door policy, and any updates before you go.')
@@ -646,10 +656,11 @@ def expand_body(fm, body, venues_data):
             if first not in existing.lower() and not any(first in a.lower() for a in additions):
                 additions.append(venue_desc)
 
-    # 4. Practical closer (always add)
-    closer = build_practical_closer(fm)
-    if closer and closer.lower()[:30] not in existing.lower():
-        additions.append(closer)
+    # 4. Practical closer — skip for festival pages (wrong tone/language for annual events)
+    if genre_tag != 'festivals':
+        closer = build_practical_closer(fm)
+        if closer and closer.lower()[:30] not in existing.lower():
+            additions.append(closer)
 
     if not additions:
         return existing
