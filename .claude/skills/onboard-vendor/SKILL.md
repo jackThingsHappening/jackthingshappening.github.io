@@ -23,7 +23,70 @@ Read `.claude/vendor-sources.json`.
 
 First, look for any entry with `"status": "pending"` and `"priority": "high"`. If more than one exists, pick the one with the earliest `event_date`. If none exist, fall back to the first entry with `"status": "pending"` in array order.
 
-If no pending vendors exist at all, delete `.claude/onboard-vendor-count.txt` and print "No pending vendors." and stop.
+If no pending vendors exist, check for any entry with `"category": "festival"` and `"status": "blocked"` — these are festivals that were blocked during scraping but can still be written manually. Pick the first one in array order.
+
+If nothing is found at all, delete `.claude/onboard-vendor-count.txt` and print "No pending vendors." and stop.
+
+## Festival fast-path
+
+If the vendor has `"category": "festival"`, skip Steps 2–6 entirely and follow this path instead.
+
+### Festival A — Fetch the event website
+
+Use WebFetch on the vendor's `url`. Extract:
+- The next confirmed event date (or date range)
+- The venue name and full street address
+- Ticket cost or admission type (Free / Paid / "See website")
+- The start time if listed
+- 3–5 concrete details about the event (lineup, activities, history, size, what makes it worth attending)
+
+If the site blocks fetching, use the `notes` field in vendor-sources.json as your source — it was written from prior research. Do not stop; write the best page you can from available information and note in the commit that the site was unfetchable.
+
+### Festival B — Write the MDX page
+
+Write a new file to `src/pages/chattanooga/events/festivals/{slug}.mdx`.
+
+Use this frontmatter structure exactly:
+
+```mdx
+---
+title: "{Event Name}"
+published: true
+spotlight: true
+eventDates: ["{YYYY-MM-DD}", "{YYYY-MM-DD}"]
+time: "{start time, or 'All day', or 'TBD'}"
+entranceCost: "{Free / Paid / price range / 'See website'}"
+seoDescription: "{1–2 sentences. Include the event name, year, date, location, and the one thing that makes it worth attending. Under 160 characters.}"
+venue: "{Venue Name}"
+address: "{Full street address, City, State ZIP}"
+iconPath: "/images/icons-new/{icon}.png"
+eventLink: "{event website URL}"
+tags: [{type: "genre", tag: "festivals"}, {type: "genre", tag: "{secondary-tag}"}]
+layout: "../../../../layouts/BlogPostLayout.astro"
+---
+```
+
+**If no confirmed date exists yet:** set `published: true` but omit `eventDates` entirely. Add a comment `# eventDates: [] — dates not yet announced` below the frontmatter block so refresh-festivals can find it later.
+
+**Icon selection for festivals:**
+- music.png → music festivals, outdoor concerts
+- community.png → street fairs, neighborhood events, free civic events
+- sport.png → races, triathlons, regattas, athletic competitions
+- cocktail.png → food and drink festivals, wine events, beer fests
+- museum.png → arts festivals, film festivals
+- calendar.png → multi-category or hard-to-classify festivals
+
+**Secondary genre tag** — pick the best fit: `music`, `food`, `outdoors`, `sports`, `arts`, `community`, `film`, `beer`
+
+**Body copy** — 150–200 words. Write in plain declarative sentences, 20 words or fewer. Active voice. No em dashes. No filler openers. Cover: what the event is, when and where, what attendees can expect, any key logistics (tickets, parking, age restrictions). Treat the reader as a local who wants facts, not hype.
+
+### Festival C — Expand to 200 words
+
+Run `python3 expand_events.py` from the project root. This brings the new festival file up to 200+ words if it falls short. It is non-destructive.
+
+Then continue to **Step 7** (Update vendor-sources.json), skipping Steps 2–6.
+
+---
 
 ## Step 2 — Check robots.txt
 
@@ -127,10 +190,17 @@ Run `python3 expand_events.py` from the project root. This brings every new even
 
 ## Step 7 — Update vendor-sources.json
 
-Read `.claude/vendor-sources.json`. Find the vendor entry by slug. Change `status` from `"pending"` to `"active"`. Write the file back.
+Read `.claude/vendor-sources.json`. Find the vendor entry by slug. Change `status` to `"active"` (regardless of whether it was `"pending"` or `"blocked"`). Write the file back.
 
 ## Step 8 — Commit
 
+**For festivals:**
+```bash
+git add .claude/vendor-sources.json src/pages/chattanooga/events/festivals/{slug}.mdx
+git commit -m "feat: add {event name} festival page"
+```
+
+**For regular vendors:**
 ```bash
 git add .claude/event-sources/{slug}.json .claude/vendor-sources.json src/pages/chattanooga/events/{slug}/
 git commit -m "feat: onboard {vendor name} — initial events"
