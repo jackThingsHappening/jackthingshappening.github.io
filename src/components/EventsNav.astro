@@ -1,7 +1,7 @@
 ---
 import CalendarPicker from './CalendarPicker.astro';
 
-export type ActiveTab = 'all' | 'today' | 'this-weekend' | 'this-week' | 'this-month' | 'date' | 'tags' | 'nearby';
+export type ActiveTab = 'all' | 'today' | 'this-weekend' | 'this-week' | 'this-month' | 'date' | 'tags' | 'nearby' | 'festivals';
 
 interface Props {
   active: ActiveTab;
@@ -27,6 +27,7 @@ const featuredLinkClass = (tab: ActiveTab) =>
   <a href="/chattanooga/events/this-weekend" class={featuredLinkClass('this-weekend')}>This Weekend</a>
   <a href="/chattanooga/events/this-week" class={featuredLinkClass('this-week')}>This Week</a>
   <!-- <a href="/chattanooga/events/this-month" class={linkClass('this-month')}>This Month</a> -->
+  <a href="/chattanooga/events/festivals" class={featuredLinkClass('festivals')}>Festivals</a>
   <span class="text-black select-none" aria-hidden="true">|</span>
   <a href="/chattanooga/events/tags" class={linkClass('tags')}>Browse Tags</a>
 </nav>

@@ -1,0 +1,177 @@
+---
+import BaseHead from '../../../../components/Head/BaseHead.astro';
+import Nav from '../../../../components/Nav.astro';
+import Footer from '../../../../components/Footer/Footer.astro';
+import EventsNav from '../../../../components/EventsNav.astro';
+import EmailSignup from '../../../../components/EmailSignup.astro';
+import ExploreHeader from '../../../../components/ExploreHeader.astro';
+
+const title = 'Chattanooga Festivals & Annual Events';
+const seoDescription = 'Every major festival and annual event in Chattanooga, TN — from the Erlanger Marathon to Head of the Hooch. Dates, details, and what to expect.';
+
+const rawFiles = Object.values(import.meta.glob('./*.mdx', { eager: true })) as any[];
+
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+
+function firstFutureDate(dates: string[]): string | null {
+  if (!dates?.length) return null;
+  const future = dates.filter(d => new Date(d + 'T00:00:00') >= today);
+  return future.length ? future[0] : null;
+}
+
+function formatDateRange(dates: string[]): string {
+  if (!dates?.length) return '';
+  const first = new Date(dates[0] + 'T00:00:00');
+  const last = new Date(dates[dates.length - 1] + 'T00:00:00');
+  const sameMonth = first.getMonth() === last.getMonth() && first.getFullYear() === last.getFullYear();
+  const mo = (d: Date) => d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' });
+  if (dates.length === 1) {
+    return `${mo(first)} ${first.getUTCDate()}, ${first.getUTCFullYear()}`;
+  }
+  if (sameMonth) {
+    return `${mo(first)} ${first.getUTCDate()}–${last.getUTCDate()}, ${first.getUTCFullYear()}`;
+  }
+  return `${mo(first)} ${first.getUTCDate()} – ${mo(last)} ${last.getUTCDate()}, ${last.getUTCFullYear()}`;
+}
+
+const upcoming: any[] = [];
+const tbd: any[] = [];
+const hiatus: any[] = [];
+
+for (const file of rawFiles) {
+  const fm = file.frontmatter;
+  if (!fm.published) continue;
+  const entry = { ...fm, url: file.url };
+  if (fm.hiatus) {
+    hiatus.push(entry);
+  } else if (fm.eventDates?.length && firstFutureDate(fm.eventDates)) {
+    entry._sortDate = firstFutureDate(fm.eventDates)!;
+    upcoming.push(entry);
+  } else {
+    tbd.push(entry);
+  }
+}
+
+upcoming.sort((a, b) => a._sortDate.localeCompare(b._sortDate));
+
+const iconLabels: Record<string, string> = {
+  'music.png': 'Music',
+  'sport.png': 'Sports & Racing',
+  'museum.png': 'Arts & Film',
+  'cocktail.png': 'Food & Drink',
+  'community.png': 'Community',
+  'calendar.png': 'Multi-genre',
+  'car.png': 'Cars',
+  'craftsman.png': 'Arts & Crafts',
+};
+---
+
+<html lang="en" class="dot-grid-bg">
+<head>
+  <BaseHead title={title} description={seoDescription} />
+</head>
+<body class="text-black font-body leading-normal personality-casual">
+  <Nav />
+  <main>
+    <article class="w-full px-4 md:px-8 lg:px-16 mt-8 pb-4">
+      <ExploreHeader>Chattanooga Festivals</ExploreHeader>
+      <EventsNav active="festivals" />
+
+      <p class="mt-6 text-xl text-black max-w-2xl">
+        Major annual events in Chattanooga and the surrounding region. Dates update each year as they are announced.
+      </p>
+
+      {upcoming.length > 0 && (
+        <section class="mt-10">
+          <h2 class="text-2xl font-semibold text-black mb-5">Confirmed dates</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {upcoming.map((f) => (
+              <a
+                href={f.url}
+                class="block bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl overflow-hidden shadow-sm hover:shadow-md"
+              >
+                {f.spotlight && (
+                  <div class="bg-customGreen1 text-white text-sm font-semibold px-4 py-1 tracking-wide">Spotlight</div>
+                )}
+                <div class="px-5 pt-5 pb-4">
+                  <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-1">
+                    {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
+                  </p>
+                  <h2 class="text-[1.6rem] leading-tight font-semibold">{f.title}</h2>
+                  <p class="text-lg text-black mt-1 font-medium">{formatDateRange(f.eventDates)}</p>
+                  {f.entranceCost && f.entranceCost !== 'See website' && (
+                    <p class="text-base text-black mt-0.5">{f.entranceCost}</p>
+                  )}
+                  {f.seoDescription && (
+                    <p class="text-base text-black mt-3 line-clamp-2">{f.seoDescription}</p>
+                  )}
+                  <p class="text-base text-customGreen1 mt-3 font-medium">Details →</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {tbd.length > 0 && (
+        <section class="mt-12">
+          <h2 class="text-2xl font-semibold text-black mb-2">Dates not yet announced</h2>
+          <p class="text-base text-black mb-5">These events run each year. Dates for the next edition have not been confirmed yet.</p>
+          <div class="flex flex-col gap-3">
+            {tbd.map((f) => (
+              <a
+                href={f.url}
+                class="flex items-start justify-between bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl px-5 py-4 shadow-sm hover:shadow-md"
+              >
+                <div class="flex-1 min-w-0 pr-4">
+                  <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-0.5">
+                    {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
+                  </p>
+                  <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
+                  {f.seoDescription && (
+                    <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
+                  )}
+                </div>
+                <span class="flex-shrink-0 text-sm text-black border border-black rounded-full px-3 py-1 mt-1 whitespace-nowrap">Dates TBD</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {hiatus.length > 0 && (
+        <section class="mt-12">
+          <h2 class="text-2xl font-semibold text-black mb-2">On hiatus</h2>
+          <p class="text-base text-black mb-5">These events are not currently scheduled. Check each page for return announcements.</p>
+          <div class="flex flex-col gap-3">
+            {hiatus.map((f) => (
+              <a
+                href={f.url}
+                class="flex items-start justify-between bg-white border-[1.5px] border-black opacity-70 hover:opacity-100 hover:border-customGreen1 transition-all duration-75 rounded-xl px-5 py-4 shadow-sm"
+              >
+                <div class="flex-1 min-w-0 pr-4">
+                  <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-0.5">
+                    {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
+                  </p>
+                  <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
+                  {f.seoDescription && (
+                    <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
+                  )}
+                </div>
+                <span class="flex-shrink-0 text-sm text-black border border-black rounded-full px-3 py-1 mt-1 whitespace-nowrap">On hiatus</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <div class="mt-16 pt-8 border-t border-black">
+        <p class="text-black text-xl mb-3">Get more local guides and events in your inbox.</p>
+        <EmailSignup />
+      </div>
+    </article>
+  </main>
+  <Footer />
+</body>
+</html>
