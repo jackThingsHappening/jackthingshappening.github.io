@@ -15,7 +15,33 @@ const sortedGuides = allGuides
   .map((p) => ({ ...p.frontmatter, url: p.url }))
   .sort((a, b) => new Date(b.lastUpdated) - new Date(a.lastUpdated));
 
-const guidesPage = sortedGuides.slice(0, 12);
+const groups = [
+  {
+    label: 'Neighborhoods',
+    slugs: ['north-shore', 'southside', 'lookout-st-elmo', 'ooltewah-collegedale'],
+  },
+  {
+    label: 'Food & Drink',
+    slugs: ['breweries-and-wineries', 'brunch', 'coffeeshops', 'confections', 'restaurants-with-a-view'],
+  },
+  {
+    label: 'Things to Do',
+    slugs: ['outdoors', 'live-music', 'live-sports', 'performance-arts', 'exhibits', 'tours', 'only-in-chattanooga'],
+  },
+  {
+    label: 'Day Trips',
+    slugs: ['cloudland-canyon', 'chickamauga-fort-oglethorpe-ringgold'],
+  },
+];
+
+const guidesBySlug = Object.fromEntries(
+  sortedGuides.map((g) => [g.url.split('/').pop(), g])
+);
+
+const groupedGuides = groups.map((group) => ({
+  label: group.label,
+  guides: group.slugs.map((slug) => guidesBySlug[slug]).filter(Boolean),
+}));
 ---
 
 <html lang="en">
@@ -39,18 +65,19 @@ const guidesPage = sortedGuides.slice(0, 12);
       <ExploreHeader>
         Interactive Guides to <span class="text-customGreen1">Chattanooga</span><span class="text-customGreen1">.</span>
       </ExploreHeader>
-      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 py-8">
-        {guidesPage.map((guide) => (
-          <div class="col-span-1">
-            <Card post={guide} />
+      <p class="text-xl mt-4 mb-2 max-w-2xl">Guides to Chattanooga neighborhoods, food, activities, and day trips. Each guide is interactive. Filter by price, type, or neighborhood.</p>
+      {groupedGuides.map((group) => group.guides.length > 0 && (
+        <section class="mb-12 mt-10">
+          <h2 class="text-3xl font-bold mb-6">{group.label}</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8">
+            {group.guides.map((guide) => (
+              <div class="col-span-1">
+                <Card post={guide} />
+              </div>
+            ))}
           </div>
-        ))}
-      </section>
-      {sortedGuides.length > 12 && (
-        <div class="text-center mt-4">
-          <a href="/chattanooga/guides/page/2" class="underline text-blue-600 font-semibold">View more guides →</a>
-        </div>
-      )}
+        </section>
+      ))}
     </article>
   </main>
   <Footer />

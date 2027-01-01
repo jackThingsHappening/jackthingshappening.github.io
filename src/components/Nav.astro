@@ -6,8 +6,11 @@ const homeUrl = cityMatch && knownCities.includes(cityMatch[1]) ? `/${cityMatch[
 
 const isFestivals = pathname.startsWith('/chattanooga/events/festivals');
 const isNearby = pathname.startsWith('/chattanooga/events/nearby');
-const isEvents = !isFestivals && !isNearby && pathname.startsWith('/chattanooga/events');
+const isBrowse = pathname.startsWith('/chattanooga/events/tag');
+const isEvents = !isFestivals && !isNearby && !isBrowse && pathname.startsWith('/chattanooga/events');
 const isGuides = pathname.startsWith('/chattanooga/guides');
+const isChattanooga = pathname.startsWith('/chattanooga');
+const isHome = pathname === '/';
 
 const navLink = (active: boolean) =>
   active
@@ -54,13 +57,36 @@ const navLink = (active: boolean) =>
   #nav-logo.logo-hovered #nav-logo-happening { color: black !important; }
 </style>
 <nav class="bg-white">
-  <div class="w-full px-4 md:px-8 lg:px-16 py-3 flex items-center justify-between h-16">
-    <a href={homeUrl} class="flex items-center">
+  <div class="w-full px-4 md:px-8 lg:px-16 py-3 flex items-center h-16 gap-8">
+    <a href={homeUrl} class="flex items-center flex-shrink-0">
       <img src="/images/logo.png" class="w-[12rem]" id="th-logo" alt="Things Happening">
-      <!-- <img src="/images/text-washed2.png" class="h-10 mr-1"> -->
-      <!-- <div id="nav-logo" class="leading-loose font-semi text-xl"><span id="nav-logo-things">Things</span> <span id="nav-logo-happening" class="text-customGreen1">Happening</span></div> -->
     </a>
-    <div class="flex">
+    {(isChattanooga || isHome) && (
+      <div class="hidden md:flex items-center gap-6 text-lg">
+        <a href="/chattanooga/events/" class={navLink(isEvents)}>Events</a>
+        <a href="/chattanooga/guides/" class={navLink(isGuides)}>Guides</a>
+        <a href="/chattanooga/events/festivals/" class={navLink(isFestivals)}>Festivals</a>
+        <a href="/chattanooga/events/nearby/" class={navLink(isNearby)}>Nearby</a>
+        <div class="relative group">
+          <button class={`flex items-center gap-1 bg-transparent border-none cursor-pointer text-lg ${navLink(isBrowse)}`}>
+            Browse <span class="text-sm leading-none">▾</span>
+          </button>
+          <div class="absolute hidden group-hover:block top-full left-0 pt-1 z-50">
+            <div class="bg-white border-2 border-black rounded min-w-[160px] py-1">
+              <a href="/chattanooga/events/tag/music" class="block px-4 py-2 text-black hover:text-customGreen1 text-base">Music</a>
+              <a href="/chattanooga/events/tag/live-events" class="block px-4 py-2 text-black hover:text-customGreen1 text-base">Live Events</a>
+              <a href="/chattanooga/events/tag/food-drink" class="block px-4 py-2 text-black hover:text-customGreen1 text-base">Food &amp; Drink</a>
+              <a href="/chattanooga/events/tag/film" class="block px-4 py-2 text-black hover:text-customGreen1 text-base">Film</a>
+              <a href="/chattanooga/events/tag/brewery" class="block px-4 py-2 text-black hover:text-customGreen1 text-base">Brewery</a>
+              <div class="border-t border-black mt-1 pt-1">
+                <a href="/chattanooga/events/tags" class="block px-4 py-2 text-customGreen1 font-medium text-base">More →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    )}
+    <div class="flex ml-auto">
       <a href="/chattanooga/my-favorites" class="mr-4 mt-1 items-center justify-center" aria-label="My saved events">
         <img id="nav-star" src="/images/icons-new/favorite.svg" class="w-6 h-6" alt="" aria-hidden="true" style="opacity: 0.3;" />
       </a>
@@ -69,12 +95,6 @@ const navLink = (active: boolean) =>
     </div>
   </div>
   <div class="w-full border-b-2 border-black squiggle"></div>
-  <div class="w-full px-4 md:px-8 lg:px-16 py-2 flex items-center gap-6 text-lg">
-    <a href="/chattanooga/events/" class={navLink(isEvents)}>Events</a>
-    <a href="/chattanooga/guides/" class={navLink(isGuides)}>Guides</a>
-    <a href="/chattanooga/events/festivals/" class={navLink(isFestivals)}>Festivals</a>
-    <a href="/chattanooga/events/nearby/" class={navLink(isNearby)}>Nearby</a>
-  </div>
 
   <div id="sideNavPopOut" class="sidenav">
     <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
@@ -82,6 +102,7 @@ const navLink = (active: boolean) =>
     <a href="/chattanooga/guides/">Guides</a>
     <a href="/chattanooga/events/festivals/">Festivals</a>
     <a href="/chattanooga/events/nearby/">Nearby</a>
+    <a href="/chattanooga/events/tags">Browse</a>
     <a href="/search" class="flex items-center gap-2">
       <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />

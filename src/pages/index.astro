@@ -7,7 +7,7 @@ import EmailSignup from '../components/EmailSignup.astro';
 import { expandEvents, sortEvents } from '../utils/expandEvents';
 
 const title = 'Things Happening - Local Events & Guides for Your City';
-const seoDescription = 'Find things to do in Chattanooga, TN — events, live music, outdoor adventures, guides, and more. Updated daily.';
+const seoDescription = 'Find things to do in Chattanooga, TN. Events, live music, outdoor adventures, guides, and more. Updated daily.';
 
 const allEvents = (Object.values(import.meta.glob('./chattanooga/events/**/*.mdx', { eager: true }))).filter(
   (post: any) => post.frontmatter.published !== false
@@ -27,6 +27,7 @@ const upcomingEvents = sortEvents(
 const previewEvents = upcomingEvents.slice(0, 3);
 const eventCount = upcomingEvents.length;
 const guideCount = allGuides.length;
+const previewGuides = allGuides.slice(0, 3).map((p: any) => ({ ...p.frontmatter, url: p.url, type: 'guide' }));
 ---
 
 <html lang="en" class="dot-grid-bg">
@@ -79,29 +80,23 @@ const guideCount = allGuides.length;
       <h1 class="font-jakarta font-bold text-5xl md:text-6xl leading-[1.2]">
         An easier way to find things happening in <span class="text-customGreen1">your city</span><span class="text-customGreen1">.</span>
       </h1>
-      <p class="text-black text-3xl mt-6">We're starting in Chattanooga, TN.</p>
+      <p class="text-black text-2xl mt-5 leading-snug">Live music, trails, festivals, food, and more. All in one place. Starting in Chattanooga, TN.</p>
+      <div class="mt-8 max-w-xl">
+        <EmailSignup />
+      </div>
     </header>
 
-    <section class="mt-10 max-w-3xl text-xl text-black leading-relaxed">
-      <p>Chattanooga has a full calendar. There is live music nearly every night. There are trails into the mountains and kayaking on the Tennessee River. There are farmers markets, art shows, craft breweries, and coffee shops. The Southside, North Shore, Downtown, and St. Elmo each have their own rhythm. Finding all of it used to mean checking five different places.</p>
-      <p class="mt-4">Things Happening puts it in one place.</p>
-      <ul class="mt-4 space-y-2 list-disc list-inside">
-        <li><a href="/chattanooga/events/" class="underline hover:text-customGreen1">Events calendar</a> — updated daily, filterable by date and tag</li>
-        <li><a href="/chattanooga/events/festivals/" class="underline hover:text-customGreen1">Festivals</a> — major annual events, races, regattas, and art fairs</li>
-        <li><a href="/chattanooga/guides/" class="underline hover:text-customGreen1">Interactive guides</a> — filterable lists for every activity type, with PDFs</li>
-        <li><a href="/chattanooga/events/nearby/" class="underline hover:text-customGreen1">Nearby towns</a> — events in Cleveland, Ringgold, Ooltewah, and more</li>
-      </ul>
-    </section>
-
-    <section class="mt-12">
+    <section class="mt-16">
       <div class="flex items-baseline justify-between mb-4">
-        <h2 class="font-jakarta font-bold text-4xl md:text-5xl leading-[1.2]">
-          Chattanooga, TN<span class="text-customGreen1">.</span>
-        </h2>
-        <a href="/chattanooga" class="text-customGreen1 font-semibold underline decoration-logoDarkGreen hover:opacity-90 transition-colors text-xl hidden sm:block">Browse all &rarr;</a>
+        <a href="/chattanooga" class="hover:opacity-80 transition-opacity">
+          <h2 class="font-jakarta font-bold text-4xl md:text-5xl leading-[1.2]">
+            Chattanooga, TN<span class="text-customGreen1">.</span>
+          </h2>
+        </a>
+        <a href="/chattanooga" class="text-lg underline hover:text-customGreen1">Explore Chattanooga →</a>
       </div>
       {eventCount > 0 && (
-        <p class="text-black text-xl mb-6">{eventCount} upcoming events.</p>
+        <p class="text-black text-lg mb-5">{eventCount} upcoming events.</p>
       )}
       {previewEvents.length > 0 && (
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8">
@@ -110,54 +105,55 @@ const guideCount = allGuides.length;
           ))}
         </div>
       )}
-      <div class="mt-6 flex flex-wrap gap-4">
-        <a href="/chattanooga/events/" class="inline-flex items-center gap-2 border-2 border-black rounded-lg px-5 py-3 text-lg font-semibold bg-black text-white hover:opacity-80 transition-colors">
-          <span class="text-customGreen1">→</span> All events
-        </a>
-        <a href="/chattanooga/guides/" class="inline-flex items-center gap-2 border-2 border-black rounded-lg px-5 py-3 text-lg font-semibold hover:bg-black hover:text-white transition-colors">
-          <span class="text-customGreen1">→</span> {guideCount} guides
-        </a>
-        <a href="/chattanooga/events/festivals/" class="inline-flex items-center gap-2 border-2 border-black rounded-lg px-5 py-3 text-lg font-semibold hover:bg-black hover:text-white transition-colors">
-          <span class="text-customGreen1">→</span> Festivals
-        </a>
+    </section>
+
+    <section class="mt-16">
+      <div class="flex items-baseline justify-between mb-4">
+        <h2 class="font-jakarta font-bold text-4xl md:text-5xl leading-[1.2]">
+          Guides<span class="text-customGreen1">.</span>
+        </h2>
+        <a href="/chattanooga/guides/" class="text-lg underline hover:text-customGreen1">See all {guideCount} →</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8">
+        {previewGuides.map((guide: any) => (
+          <div class="col-span-1"><Card post={guide} /></div>
+        ))}
       </div>
     </section>
 
-    <section class="mt-12 max-w-xl">
-      <EmailSignup />
-    </section>
-
-    <section class="mt-12">
-      <div class="inline-flex items-center gap-3 border-2 border-black rounded-lg px-6 py-4 text-2xl font-semibold text-black w-fit opacity-40 cursor-not-allowed bg-white select-none">
-        <span>→</span> Knoxville, TN <span class="text-lg font-normal ml-2">coming soon</span>
+    <section class="mt-16">
+      <h2 class="font-jakarta font-bold text-2xl mb-4">Browse by topic<span class="text-customGreen1">.</span></h2>
+      <div class="overflow-x-auto">
+      <div class="flex gap-3 flex-nowrap pb-2">
+        {[
+          { label: 'Live Music',   tag: 'music' },
+          { label: 'Festivals',    tag: 'festivals' },
+          { label: 'Live Events',  tag: 'live-events' },
+          { label: 'Outdoors',     tag: 'outdoors' },
+          { label: 'Sports',       tag: 'sports' },
+          { label: 'Food & Drink', tag: 'food-drink' },
+          { label: 'Markets',      tag: 'market' },
+          { label: 'Museums',      tag: 'museum' },
+          { label: 'Community',    tag: 'community' },
+        ].map(({ label, tag }) => (
+          <a
+            href={`/chattanooga/events/tag/${tag}`}
+            class="bg-black text-white rounded px-4 py-2 whitespace-nowrap hover:bg-customGreen1 transition-colors duration-75 text-base font-medium"
+          >
+            <span style="color: #3CB371; letter-spacing: 1px">#</span>{label}
+          </a>
+        ))}
+      </div>
       </div>
     </section>
 
-    <section class="mt-16 max-w-3xl text-xl text-black">
-      <h2 class="font-jakarta font-bold text-3xl mb-6">Common questions<span class="text-customGreen1">.</span></h2>
-      <div class="space-y-6">
-        <div>
-          <h3 class="text-2xl font-semibold mb-1">What cities does Things Happening cover?</h3>
-          <p>Things Happening currently covers Chattanooga, TN and nearby towns including Cleveland, Ringgold, and Ooltewah.</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-semibold mb-1">How do I find events in Chattanooga?</h3>
-          <p>Go to the <a href="/chattanooga" class="underline hover:text-customGreen1">Chattanooga page</a>. Filter by date, search by keyword, or use <a href="/chattanooga/events/tags" class="underline hover:text-customGreen1">tags</a> to browse by activity.</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-semibold mb-1">Do I need an account?</h3>
-          <p>No. Everything is public. No login, no account, no algorithm.</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-semibold mb-1">How current is the event calendar?</h3>
-          <p>The calendar rebuilds every day. Most events are added within a day or two of being announced.</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-semibold mb-1">Can I suggest an event or venue?</h3>
-          <p>Yes. Email <a href="mailto:jack@thingshappening.com" class="underline hover:text-customGreen1">jack@thingshappening.com</a> with the details.</p>
-        </div>
-      </div>
+    <section class="mt-16 opacity-40">
+      <h2 class="font-jakarta font-bold text-4xl md:text-5xl leading-[1.2]">
+        Knoxville, TN<span class="text-customGreen1">.</span>
+      </h2>
+      <p class="text-lg mt-2">Coming soon.</p>
     </section>
+
 
   </main>
   <Footer />

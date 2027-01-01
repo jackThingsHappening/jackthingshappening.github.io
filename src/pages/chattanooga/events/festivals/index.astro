@@ -2,12 +2,11 @@
 import BaseHead from '../../../../components/Head/BaseHead.astro';
 import Nav from '../../../../components/Nav.astro';
 import Footer from '../../../../components/Footer/Footer.astro';
-import EventsNav from '../../../../components/EventsNav.astro';
 import EmailSignup from '../../../../components/EmailSignup.astro';
 import ExploreHeader from '../../../../components/ExploreHeader.astro';
 
 const title = 'Chattanooga Festivals & Annual Events';
-const seoDescription = 'Every major festival and annual event in Chattanooga, TN — from the Erlanger Marathon in March to Head of the Hooch in November. Dates, venues, and what to expect.';
+const seoDescription = 'Every major festival and annual event in Chattanooga, TN. From the Erlanger Marathon in March to Head of the Hooch in November. Dates, venues, and what to expect.';
 
 const rawFiles = Object.values(import.meta.glob('./*.mdx', { eager: true })) as any[];
 
@@ -108,14 +107,8 @@ const iconLabels: Record<string, string> = {
   <main>
     <article class="w-full px-4 md:px-8 lg:px-16 mt-8 pb-4">
       <ExploreHeader>Chattanooga Festivals</ExploreHeader>
-      <EventsNav active="festivals" />
-
-      <div class="mt-6 max-w-2xl">
-        <p class="text-xl text-black">
-          Chattanooga runs major annual events year-round — road races in the spring, outdoor music in the summer, regattas and art fairs in the fall, and car shows and conventions through the winter.
-          This page tracks every confirmed festival and large annual event in the city and surrounding region.
-          Dates are updated as organizers announce them each year.
-        </p>
+<div class="mt-6 max-w-6xl">
+        <p class="text-xl text-black">Chattanooga runs major annual events year-round: road races in the spring, outdoor music in the summer, regattas and art fairs in the fall, and car shows and conventions through the winter. This page tracks every confirmed festival and large annual event in the city and surrounding region. Dates are updated as organizers announce them each year.</p>
         <div class="flex flex-wrap gap-4 mt-4 text-base font-medium text-black">
           <span><span class="text-customGreen1 font-bold">{upcoming.length}</span> confirmed dates</span>
           <span class="text-black select-none">·</span>
@@ -131,7 +124,7 @@ const iconLabels: Record<string, string> = {
           <p class="text-base text-black mb-6">Sorted by date. All times and costs on the event page.</p>
           {activeSeasonsOrdered.map(season => (
             <div class="mb-10">
-              <h3 class="text-lg font-semibold text-black uppercase tracking-widest mb-4 pb-2 border-b border-black">{season}</h3>
+              <h3 class="text-lg font-semibold text-black uppercase tracking-widest mb-4">{season}</h3>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {bySeason[season].map((f) => (
                   <a
@@ -145,7 +138,7 @@ const iconLabels: Record<string, string> = {
                       <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-1">
                         {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
                       </p>
-                      <h2 class="text-[1.6rem] leading-tight font-semibold">{f.title}</h2>
+                      <h3 class="text-[1.6rem] leading-tight font-semibold">{f.title}</h3>
                       <p class="text-lg text-black mt-1 font-medium">{formatDateRange(f.eventDates)}</p>
                       {f.venue && <p class="text-base text-black">{f.venue}</p>}
                       {f.entranceCost && f.entranceCost !== 'See website' && (
@@ -154,7 +147,6 @@ const iconLabels: Record<string, string> = {
                       {f.seoDescription && (
                         <p class="text-base text-black mt-3 line-clamp-2">{f.seoDescription}</p>
                       )}
-                      <p class="text-base text-customGreen1 mt-3 font-medium">Details →</p>
                     </div>
                   </a>
                 ))}
@@ -165,7 +157,7 @@ const iconLabels: Record<string, string> = {
       )}
 
       {tbd.length > 0 && (
-        <section class="mt-4">
+        <section class="mt-16">
           <h2 class="text-2xl font-semibold text-black mb-2">Dates not yet announced</h2>
           <p class="text-base text-black mb-5">These events run each year. Dates for the next edition have not been confirmed yet.</p>
           <div class="flex flex-col gap-3">
@@ -180,7 +172,7 @@ const iconLabels: Record<string, string> = {
                     <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-0.5">
                       {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
                     </p>
-                    <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
+                    <h3 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h3>
                     {f.venue && <p class="text-sm text-black mt-0.5">{f.venue}</p>}
                     {f.seoDescription && (
                       <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
@@ -224,7 +216,7 @@ const iconLabels: Record<string, string> = {
         </section>
       )}
 
-      <div class="mt-16 pt-8 border-t border-black">
+      <div class="mt-16 pt-8">
         <p class="text-black text-xl mb-3">Get more local guides and events in your inbox.</p>
         <EmailSignup />
       </div>

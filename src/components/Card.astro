@@ -75,7 +75,7 @@ const eventUrl = post.pubDate && post.url && !post.url.includes(post.pubDate)
       <h2 class="text-[1.8rem] leading-tight" style="">
         {post.title}{eventDateDetails?.eventTitle ? `: ${eventDateDetails.eventTitle}` : ''}
       </h2>
-      {(post.pubDate || post.lastUpdated) && (
+      {post.pubDate && (
         <p class="text-lg text-black mt-2 flex items-center gap-2">
           {`${dayOfWeek}`} {dayjs(pubDateLocal).format('MM-DD-YYYY')}
         </p>
