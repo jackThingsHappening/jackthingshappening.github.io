@@ -7,12 +7,15 @@ import EmailSignup from '../../../../components/EmailSignup.astro';
 import ExploreHeader from '../../../../components/ExploreHeader.astro';
 
 const title = 'Chattanooga Festivals & Annual Events';
-const seoDescription = 'Every major festival and annual event in Chattanooga, TN — from the Erlanger Marathon to Head of the Hooch. Dates, details, and what to expect.';
+const seoDescription = 'Every major festival and annual event in Chattanooga, TN — from the Erlanger Marathon in March to Head of the Hooch in November. Dates, venues, and what to expect.';
 
 const rawFiles = Object.values(import.meta.glob('./*.mdx', { eager: true })) as any[];
 
 const today = new Date();
 today.setHours(0, 0, 0, 0);
+
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MONTH_NUMS: Record<string, number> = Object.fromEntries(MONTHS.map((m, i) => [m, i + 1]));
 
 function firstFutureDate(dates: string[]): string | null {
   if (!dates?.length) return null;
@@ -22,17 +25,32 @@ function firstFutureDate(dates: string[]): string | null {
 
 function formatDateRange(dates: string[]): string {
   if (!dates?.length) return '';
-  const first = new Date(dates[0] + 'T00:00:00');
-  const last = new Date(dates[dates.length - 1] + 'T00:00:00');
-  const sameMonth = first.getMonth() === last.getMonth() && first.getFullYear() === last.getFullYear();
+  const futureDates = dates.filter(d => new Date(d + 'T00:00:00') >= today);
+  const display = futureDates.length ? futureDates : dates;
+  const first = new Date(display[0] + 'T00:00:00');
+  const last = new Date(display[display.length - 1] + 'T00:00:00');
   const mo = (d: Date) => d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' });
-  if (dates.length === 1) {
-    return `${mo(first)} ${first.getUTCDate()}, ${first.getUTCFullYear()}`;
-  }
-  if (sameMonth) {
+  if (display.length === 1) return `${mo(first)} ${first.getUTCDate()}, ${first.getUTCFullYear()}`;
+  if (first.getMonth() === last.getMonth() && first.getFullYear() === last.getFullYear()) {
     return `${mo(first)} ${first.getUTCDate()}–${last.getUTCDate()}, ${first.getUTCFullYear()}`;
   }
   return `${mo(first)} ${first.getUTCDate()} – ${mo(last)} ${last.getUTCDate()}, ${last.getUTCFullYear()}`;
+}
+
+function typicalMonth(fm: any): string | null {
+  if (fm.typicalMonth) return fm.typicalMonth;
+  const dateStr = fm.eventDates?.[0] ?? fm.pubDate ?? null;
+  if (!dateStr) return null;
+  return MONTHS[parseInt(dateStr.slice(5, 7)) - 1] ?? null;
+}
+
+function getSeason(dateStr: string): string {
+  const m = parseInt(dateStr.slice(5, 7));
+  if (m <= 2) return 'Winter';
+  if (m <= 5) return 'Spring';
+  if (m <= 8) return 'Summer';
+  if (m <= 11) return 'Fall';
+  return 'Holiday';
 }
 
 const upcoming: any[] = [];
@@ -54,6 +72,20 @@ for (const file of rawFiles) {
 }
 
 upcoming.sort((a, b) => a._sortDate.localeCompare(b._sortDate));
+
+tbd.sort((a, b) => {
+  const ma = MONTH_NUMS[typicalMonth(a) ?? ''] ?? 99;
+  const mb = MONTH_NUMS[typicalMonth(b) ?? ''] ?? 99;
+  return ma - mb;
+});
+
+const SEASON_ORDER = ['Winter', 'Spring', 'Summer', 'Fall', 'Holiday'];
+const bySeason: Record<string, any[]> = {};
+for (const f of upcoming) {
+  const s = getSeason(f._sortDate);
+  (bySeason[s] ??= []).push(f);
+}
+const activeSeasonsOrdered = SEASON_ORDER.filter(s => bySeason[s]?.length);
 
 const iconLabels: Record<string, string> = {
   'music.png': 'Music',
@@ -78,64 +110,89 @@ const iconLabels: Record<string, string> = {
       <ExploreHeader>Chattanooga Festivals</ExploreHeader>
       <EventsNav active="festivals" />
 
-      <p class="mt-6 text-xl text-black max-w-2xl">
-        Major annual events in Chattanooga and the surrounding region. Dates update each year as they are announced.
-      </p>
+      <div class="mt-6 max-w-2xl">
+        <p class="text-xl text-black">
+          Chattanooga runs major annual events year-round — road races in the spring, outdoor music in the summer, regattas and art fairs in the fall, and car shows and conventions through the winter.
+          This page tracks every confirmed festival and large annual event in the city and surrounding region.
+          Dates are updated as organizers announce them each year.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-4 text-base font-medium text-black">
+          <span><span class="text-customGreen1 font-bold">{upcoming.length}</span> confirmed dates</span>
+          <span class="text-black select-none">·</span>
+          <span><span class="font-bold">{tbd.length}</span> dates TBD</span>
+          <span class="text-black select-none">·</span>
+          <span><span class="font-bold">{hiatus.length}</span> on hiatus</span>
+        </div>
+      </div>
 
       {upcoming.length > 0 && (
         <section class="mt-10">
-          <h2 class="text-2xl font-semibold text-black mb-5">Confirmed dates</h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {upcoming.map((f) => (
-              <a
-                href={f.url}
-                class="block bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl overflow-hidden shadow-sm hover:shadow-md"
-              >
-                {f.spotlight && (
-                  <div class="bg-customGreen1 text-white text-sm font-semibold px-4 py-1 tracking-wide">Spotlight</div>
-                )}
-                <div class="px-5 pt-5 pb-4">
-                  <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-1">
-                    {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
-                  </p>
-                  <h2 class="text-[1.6rem] leading-tight font-semibold">{f.title}</h2>
-                  <p class="text-lg text-black mt-1 font-medium">{formatDateRange(f.eventDates)}</p>
-                  {f.entranceCost && f.entranceCost !== 'See website' && (
-                    <p class="text-base text-black mt-0.5">{f.entranceCost}</p>
-                  )}
-                  {f.seoDescription && (
-                    <p class="text-base text-black mt-3 line-clamp-2">{f.seoDescription}</p>
-                  )}
-                  <p class="text-base text-customGreen1 mt-3 font-medium">Details →</p>
-                </div>
-              </a>
-            ))}
-          </div>
+          <h2 class="text-2xl font-semibold text-black mb-1">Confirmed dates</h2>
+          <p class="text-base text-black mb-6">Sorted by date. All times and costs on the event page.</p>
+          {activeSeasonsOrdered.map(season => (
+            <div class="mb-10">
+              <h3 class="text-lg font-semibold text-black uppercase tracking-widest mb-4 pb-2 border-b border-black">{season}</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                {bySeason[season].map((f) => (
+                  <a
+                    href={f.url}
+                    class="block bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl overflow-hidden shadow-sm hover:shadow-md"
+                  >
+                    {f.spotlight && (
+                      <div class="bg-customGreen1 text-white text-sm font-semibold px-4 py-1 tracking-wide">Spotlight</div>
+                    )}
+                    <div class="px-5 pt-5 pb-4">
+                      <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-1">
+                        {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
+                      </p>
+                      <h2 class="text-[1.6rem] leading-tight font-semibold">{f.title}</h2>
+                      <p class="text-lg text-black mt-1 font-medium">{formatDateRange(f.eventDates)}</p>
+                      {f.venue && <p class="text-base text-black">{f.venue}</p>}
+                      {f.entranceCost && f.entranceCost !== 'See website' && (
+                        <p class="text-base text-black mt-0.5">{f.entranceCost}</p>
+                      )}
+                      {f.seoDescription && (
+                        <p class="text-base text-black mt-3 line-clamp-2">{f.seoDescription}</p>
+                      )}
+                      <p class="text-base text-customGreen1 mt-3 font-medium">Details →</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
         </section>
       )}
 
       {tbd.length > 0 && (
-        <section class="mt-12">
+        <section class="mt-4">
           <h2 class="text-2xl font-semibold text-black mb-2">Dates not yet announced</h2>
           <p class="text-base text-black mb-5">These events run each year. Dates for the next edition have not been confirmed yet.</p>
           <div class="flex flex-col gap-3">
-            {tbd.map((f) => (
-              <a
-                href={f.url}
-                class="flex items-start justify-between bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl px-5 py-4 shadow-sm hover:shadow-md"
-              >
-                <div class="flex-1 min-w-0 pr-4">
-                  <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-0.5">
-                    {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
-                  </p>
-                  <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
-                  {f.seoDescription && (
-                    <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
-                  )}
-                </div>
-                <span class="flex-shrink-0 text-sm text-black border border-black rounded-full px-3 py-1 mt-1 whitespace-nowrap">Dates TBD</span>
-              </a>
-            ))}
+            {tbd.map((f) => {
+              const month = typicalMonth(f);
+              return (
+                <a
+                  href={f.url}
+                  class="flex items-start justify-between bg-white border-[1.5px] border-black hover:border-customGreen1 transition-all duration-75 rounded-xl px-5 py-4 shadow-sm hover:shadow-md"
+                >
+                  <div class="flex-1 min-w-0 pr-4">
+                    <p class="text-sm font-semibold text-customGreen1 uppercase tracking-widest mb-0.5">
+                      {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
+                    </p>
+                    <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
+                    {f.venue && <p class="text-sm text-black mt-0.5">{f.venue}</p>}
+                    {f.seoDescription && (
+                      <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
+                    )}
+                  </div>
+                  <div class="flex-shrink-0 flex flex-col items-end gap-1 mt-1">
+                    {month && <span class="text-sm text-black font-medium">Typically {month}</span>}
+                    <span class="text-sm text-black border border-black rounded-full px-3 py-1 whitespace-nowrap">Dates TBD</span>
+                  </div>
+                </a>
+              );
+            })}
           </div>
         </section>
       )}
@@ -155,6 +212,7 @@ const iconLabels: Record<string, string> = {
                     {iconLabels[f.iconPath?.split('/').pop()] ?? 'Event'}
                   </p>
                   <h2 class="text-[1.4rem] leading-snug font-semibold">{f.title}</h2>
+                  {f.venue && <p class="text-sm text-black mt-0.5">{f.venue}</p>}
                   {f.seoDescription && (
                     <p class="text-sm text-black mt-1 line-clamp-1">{f.seoDescription}</p>
                   )}
