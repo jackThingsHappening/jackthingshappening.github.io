@@ -68,13 +68,13 @@ const navLink = (active: boolean) =>
       <button onclick="openNav()" class="mr-4 mt-1 bg-transparent border-none p-0 cursor-pointer" aria-label="Open menu"><img src="/images/icons/hamburger.png" style="width: 1.5em; height: 1.5em" alt="Open menu"></button>
     </div>
   </div>
+  <div class="w-full border-b-2 border-black squiggle"></div>
   <div class="w-full px-4 md:px-8 lg:px-16 py-2 flex items-center gap-6 text-lg border-b border-black/20">
     <a href="/chattanooga/events/" class={navLink(isEvents)}>Events</a>
     <a href="/chattanooga/guides/" class={navLink(isGuides)}>Guides</a>
     <a href="/chattanooga/events/festivals/" class={navLink(isFestivals)}>Festivals</a>
     <a href="/chattanooga/events/nearby/" class={navLink(isNearby)}>Nearby</a>
   </div>
-  <div class="w-full border-b-2 border-black squiggle"></div>
 
   <div id="sideNavPopOut" class="sidenav">
     <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
