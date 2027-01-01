@@ -23,14 +23,13 @@ These are Chattanooga's highest-profile annual events. They must be in the regis
 
 | Event | Typical month | URL |
 |---|---|---|
-| Riverbend Festival | June | riverbend.org |
+| Riverbend Festival | June | riverbendfestival.com |
 | Ironman 70.3 Chattanooga | May | ironman.com/im703-chattanooga |
 | Erlanger Chattanooga Marathon | March | chattanoogamarathon.com |
-| 4 Bridges Arts Festival | April | 4bridgesartsfestival.org |
-| Southern Brewers Festival | September | southernbrewersfestival.com |
+| 4 Bridges Arts Festival | April | avarts.org/about-4baf1 |
 | Head of the Hooch | November | headofthehooch.org |
-| Chattanooga Market (season opener) | April | chattanoogamarket.com |
 | River Rocks | October | riverrockscha.com |
+| Pumpkin Festival at Coolidge Park | October | chattanooga.gov |
 
 If a signature event is already in the known set (any status), skip it — it has been handled. If it is missing, add it to vendor-sources.json as `category: festival, status: pending, spotlight: true` with a notes field describing what it is.
 
