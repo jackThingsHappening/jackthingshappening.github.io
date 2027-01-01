@@ -2,9 +2,31 @@
 import BaseHead from '../components/Head/BaseHead.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer/Footer.astro';
+import Card from '../components/Card.astro';
+import EmailSignup from '../components/EmailSignup.astro';
+import { expandEvents, sortEvents } from '../utils/expandEvents';
 
 const title = 'Things Happening - Local Events & Guides for Your City';
 const seoDescription = 'Find things to do in Chattanooga, TN: events, live music, outdoor adventures, guides, and more. Updated daily.';
+
+const allEvents = (Object.values(import.meta.glob('./chattanooga/events/**/*.mdx', { eager: true }))).filter(
+  (post: any) => post.frontmatter.published !== false
+);
+const allGuides = (Object.values(import.meta.glob('./chattanooga/guides/*.mdx', { eager: true }))).filter(
+  (post: any) => post.frontmatter.published !== false
+);
+
+const expanded = expandEvents(allEvents);
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+
+const upcomingEvents = sortEvents(
+  expanded.filter((e) => new Date(e.pubDate + 'T00:00:00') >= today && !e.tags?.some((t: any) => t.type === 'city'))
+);
+
+const previewEvents = upcomingEvents.slice(0, 3);
+const eventCount = upcomingEvents.length;
+const guideCount = allGuides.length;
 ---
 
 <html lang="en" class="dot-grid-bg">
@@ -51,38 +73,50 @@ const seoDescription = 'Find things to do in Chattanooga, TN: events, live music
 <body class="text-black font-body leading-normal personality-casual">
   <Nav />
   <main class="w-full px-4 md:px-8 lg:px-16 pt-8 pb-14">
+
     <header class="pt-8 max-w-3xl">
       <h1 class="font-jakarta font-bold text-5xl md:text-6xl leading-[1.2]">
         An easier way to find things happening in <span class="text-customGreen1">your city</span><span class="text-customGreen1">.</span>
       </h1>
-      <p class="text-black text-3xl mt-6">Currently covering Chattanooga, TN.</p>
     </header>
 
-    <div class="mt-12 flex flex-col gap-4">
-      <a href="/chattanooga" class="inline-flex items-center gap-3 border-2 border-black rounded-lg px-6 py-4 text-2xl font-semibold bg-black text-white hover:bg-gray-800 transition-colors w-fit">
-        <span class="text-customGreen1">→</span> Chattanooga, TN
-      </a>
-      <!-- <div class="inline-flex items-center gap-3 border-2 border-gray-300 rounded-lg px-6 py-4 text-2xl font-semibold text-black w-fit cursor-not-allowed bg-white">
+    <section class="mt-12">
+      <div class="flex items-baseline justify-between mb-2">
+        <h2 class="font-jakarta font-bold text-4xl md:text-5xl leading-[1.2]">
+          Chattanooga, TN<span class="text-customGreen1">.</span>
+        </h2>
+        <a href="/chattanooga" class="text-customGreen1 font-semibold underline decoration-logoDarkGreen hover:opacity-90 transition-colors text-xl hidden sm:block">Browse all &rarr;</a>
+      </div>
+      {eventCount > 0 && (
+        <p class="text-black text-xl mb-6">{eventCount} upcoming events.</p>
+      )}
+
+      {previewEvents.length > 0 && (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8">
+          {previewEvents.map((e) => (
+            <div class="col-span-1"><Card post={e} /></div>
+          ))}
+        </div>
+      )}
+
+      <div class="mt-6 flex flex-wrap gap-4">
+        <a href="/chattanooga/events" class="inline-flex items-center gap-2 border-2 border-black rounded-lg px-5 py-3 text-lg font-semibold bg-black text-white hover:bg-gray-800 transition-colors">
+          <span class="text-customGreen1">→</span> All events
+        </a>
+        <a href="/chattanooga/guides" class="inline-flex items-center gap-2 border-2 border-black rounded-lg px-5 py-3 text-lg font-semibold hover:bg-gray-100 transition-colors">
+          <span class="text-customGreen1">→</span> {guideCount} guides
+        </a>
+      </div>
+    </section>
+
+    <section class="mt-12 max-w-xl">
+      <EmailSignup />
+    </section>
+
+    <section class="mt-12">
+      <div class="inline-flex items-center gap-3 border-2 border-black rounded-lg px-6 py-4 text-2xl font-semibold text-black w-fit opacity-40 cursor-not-allowed bg-white select-none">
         <span>→</span> Knoxville, TN <span class="text-lg font-normal ml-2">coming soon</span>
-      </div> -->
-    </div>
-
-    <section class="mt-16 max-w-3xl text-xl text-black leading-relaxed">
-      <p>Chattanooga has a full calendar. There is live music nearly every night. There are trails into the mountains and kayaking on the Tennessee River. There are farmers markets, art shows, craft breweries, and coffee shops. The Southside, North Shore, Downtown, and St. Elmo each have their own rhythm. Finding all of it used to mean checking five different places.</p>
-
-      <p class="mt-4">Things Happening puts it in one place.</p>
-
-      <p class="mt-4">We build tools to make discovery simple.</p>
-
-      <ul class="mt-4 space-y-2 list-disc list-inside">
-        <li><a href="/chattanooga/guides/tag/interactive" class="underline hover:text-customGreen1">Interactive guides</a> with filters for every activity type</li>
-        <li>An <a href="/chattanooga/" class="underline hover:text-customGreen1">events calendar</a> with tags and text search</li>
-        <li>A <a href="/chattanooga/events/nearby/" class="underline hover:text-customGreen1">nearby towns calendar</a> for when you want to venture out</li>
-        <li><a href="/chattanooga/guides/" class="underline hover:text-customGreen1">Downloadable PDFs</a> for offline use</li>
-        <li>A <a href="/chattanooga/events/tags/" class="underline hover:text-customGreen1">tags page</a> to browse by activity</li>
-      </ul>
-
-      <p class="mt-6">We cover Downtown Chattanooga, the North Shore, the Southside, Lookout Mountain, and nearby cities.</p>
+      </div>
     </section>
 
     <section class="mt-16 max-w-3xl text-xl text-black">
@@ -94,7 +128,7 @@ const seoDescription = 'Find things to do in Chattanooga, TN: events, live music
         </div>
         <div>
           <h3 class="text-2xl font-semibold mb-1">How do I find events in Chattanooga?</h3>
-          <p>Go to the <a href="/chattanooga" class="underline hover:text-customGreen1">Chattanooga page</a>. You can filter by date window, search by keyword, or use <a href="/chattanooga/events/tags" class="underline hover:text-customGreen1">tags</a> to browse by activity.</p>
+          <p>Go to the <a href="/chattanooga" class="underline hover:text-customGreen1">Chattanooga page</a>. Filter by date, search by keyword, or use <a href="/chattanooga/events/tags" class="underline hover:text-customGreen1">tags</a> to browse by activity.</p>
         </div>
         <div>
           <h3 class="text-2xl font-semibold mb-1">How current is the event calendar?</h3>
