@@ -1275,11 +1275,12 @@
   {
     "name": "4 Bridges Arts Festival",
     "slug": "4-bridges-arts-festival",
-    "url": "https://www.4bridgesartsfestival.org",
+    "url": "https://www.avarts.org/about-4baf1",
     "category": "festival",
-    "status": "pending",
+    "status": "active",
     "spotlight": true,
-    "notes": "Annual juried fine arts and fine crafts festival at the Chattanooga Convention Center, typically April. Ranked among the top art festivals in the Southeast, featuring 150+ artists across painting, sculpture, jewelry, glass, and more."
+    "notes": "Annual juried fine arts and fine crafts festival at the Chattanooga Convention Center, typically April. Ranked among the top art festivals in the Southeast, featuring 150+ artists across painting, sculpture, jewelry, glass, and more.",
+    "event_date": "2027-04-16"
   },
   {
     "name": "Southern Brewers Festival",
