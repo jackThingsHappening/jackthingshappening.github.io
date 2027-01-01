@@ -1150,7 +1150,7 @@
     "category": "food-drink",
     "city": "ooltewah-tn",
     "status": "blocked",
-    "notes": "Restaurant at 9447 Bradmore Lane, Ooltewah. No scrapable events calendar — /dinnerseries and /winedinnertickets return menu pages with no dated events. Wine dinner series and live music events post via Facebook/phone only. Re-check if they add a dedicated events calendar. Checked 2026-12-28."
+    "notes": "Restaurant at 9447 Bradmore Lane, Ooltewah. No scrapable events calendar \u2014 /dinnerseries and /winedinnertickets return menu pages with no dated events. Wine dinner series and live music events post via Facebook/phone only. Re-check if they add a dedicated events calendar. Checked 2026-12-28."
   },
   {
     "name": "Davis Wayne's",
@@ -1199,7 +1199,7 @@
     "url": "https://www.hamiltontn.gov/",
     "category": "community",
     "status": "blocked",
-    "notes": "Hamilton County government community events (Christmas tree lighting, etc.) have no dedicated scrapable calendar — hamiltontn.gov/things-to-do/calendar is 404, parks calendar only covers fitness/race programs. Events announced via press releases each year. Check local news (WDEF, News Channel 9, Chattanoogan) each November for the tree lighting date and details. Update christmas-tree-lighting-2026.mdx manually each year."
+    "notes": "Hamilton County government community events (Christmas tree lighting, etc.) have no dedicated scrapable calendar \u2014 hamiltontn.gov/things-to-do/calendar is 404, parks calendar only covers fitness/race programs. Events announced via press releases each year. Check local news (WDEF, News Channel 9, Chattanoogan) each November for the tree lighting date and details. Update christmas-tree-lighting-2026.mdx manually each year."
   },
   {
     "name": "The Chattery",
@@ -1215,7 +1215,7 @@
     "url": "https://www.thereadhousehotel.com/events/",
     "category": "live-events",
     "status": "active",
-    "notes": "Historic 1872 Curio Collection hotel at 107 W MLK Blvd, downtown Chattanooga. Runs one-off special events: wine dinners, Derby Day, Halloween parties, NYE celebrations, and seasonal packages. Holiday events (Jubilee, Breakfast with Santa, etc.) live at /holidays/ — event-sources config uses secondary_url for that page, active Nov-Jan."
+    "notes": "Historic 1872 Curio Collection hotel at 107 W MLK Blvd, downtown Chattanooga. Runs one-off special events: wine dinners, Derby Day, Halloween parties, NYE celebrations, and seasonal packages. Holiday events (Jubilee, Breakfast with Santa, etc.) live at /holidays/ \u2014 event-sources config uses secondary_url for that page, active Nov-Jan."
   },
   {
     "name": "Marion County Fair",
@@ -1224,7 +1224,7 @@
     "category": "festival",
     "city": "jasper-tn",
     "status": "blocked",
-    "notes": "Annual agricultural fair at the fairgrounds behind Dairy Queen in Jasper, TN. Correct site is marioncountyfair.com (not .org — that is Marion County, Indiana). marioncountyfair.com has an SSL cert error and cannot be auto-scraped. County tourism page (marioncountytn.net/festivals-fairs) confirms fair is active but lists no dates. Re-check when SSL is renewed. Checked 2026-12-28."
+    "notes": "Annual agricultural fair at the fairgrounds behind Dairy Queen in Jasper, TN. Correct site is marioncountyfair.com (not .org \u2014 that is Marion County, Indiana). marioncountyfair.com has an SSL cert error and cannot be auto-scraped. County tourism page (marioncountytn.net/festivals-fairs) confirms fair is active but lists no dates. Re-check when SSL is renewed. Checked 2026-12-28."
   },
   {
     "name": "SORBA Chattanooga",
@@ -1232,7 +1232,7 @@
     "url": "https://www.sorbachattanooga.org/events",
     "category": "outdoors",
     "status": "active",
-    "notes": "Southern Off-Road Bicycle Association Chattanooga chapter. Hosts races, trail work parties, group rides, and social events across Chattanooga trail locations. Events page is scrapable. No upcoming 2027 events at onboarding (Dec 28, 2026) — refresh pipeline will pull when posted."
+    "notes": "Southern Off-Road Bicycle Association Chattanooga chapter. Hosts races, trail work parties, group rides, and social events across Chattanooga trail locations. Events page is scrapable. No upcoming 2027 events at onboarding (Dec 28, 2026) \u2014 refresh pipeline will pull when posted."
   },
   {
     "name": "Marion County TN",
@@ -1242,5 +1242,50 @@
     "city": "jasper-tn",
     "status": "blocked",
     "notes": "marioncountytn.net/festivals-fairs is a static directory page listing annual events (Ketner's Mill, National Cornbread Festival, Marion County Fair, The Caverns) with no dated calendar. All listed events are already tracked individually. No scrapable own-site events calendar found. Checked 2026-12-28."
+  },
+  {
+    "name": "Riverbend Festival",
+    "slug": "riverbend-festival",
+    "url": "https://riverbend.org",
+    "category": "festival",
+    "status": "pending",
+    "spotlight": true,
+    "notes": "Chattanooga's flagship 9-day outdoor music festival at Coolidge Park and Ross's Landing, held annually in June. Multiple stages, national and regional acts, free general admission with paid reserved seating. Organized by Chattanooga Presents. One of the largest free music festivals in the Southeast."
+  },
+  {
+    "name": "Ironman 70.3 Chattanooga",
+    "slug": "ironman-703-chattanooga",
+    "url": "https://www.ironman.com/im703-chattanooga",
+    "category": "festival",
+    "status": "pending",
+    "spotlight": true,
+    "notes": "Annual half-Ironman triathlon in Chattanooga, typically May. Swim in the Tennessee River, bike through the Sequatchie Valley, run through downtown. Draws thousands of athletes and spectators to the riverfront."
+  },
+  {
+    "name": "Erlanger Chattanooga Marathon",
+    "slug": "erlanger-chattanooga-marathon",
+    "url": "https://www.chattanoogamarathon.com",
+    "category": "festival",
+    "status": "pending",
+    "spotlight": true,
+    "notes": "Annual marathon weekend in March with full marathon, half marathon, and relay options. Course runs along the Tennessee River and through downtown Chattanooga. Mar 5-7, 2027 confirmed per search log."
+  },
+  {
+    "name": "4 Bridges Arts Festival",
+    "slug": "4-bridges-arts-festival",
+    "url": "https://www.4bridgesartsfestival.org",
+    "category": "festival",
+    "status": "pending",
+    "spotlight": true,
+    "notes": "Annual juried fine arts and fine crafts festival at the Chattanooga Convention Center, typically April. Ranked among the top art festivals in the Southeast, featuring 150+ artists across painting, sculpture, jewelry, glass, and more."
+  },
+  {
+    "name": "Southern Brewers Festival",
+    "slug": "southern-brewers-festival",
+    "url": "https://southernbrewersfestival.com",
+    "category": "festival",
+    "status": "pending",
+    "spotlight": true,
+    "notes": "Annual craft beer festival at First Tennessee Pavilion, typically September. Features dozens of regional and national breweries, live music, and food. One of Chattanooga's major outdoor festival draws."
   }
 ]
