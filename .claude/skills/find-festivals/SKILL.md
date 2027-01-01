@@ -17,6 +17,23 @@ Do NOT require the word "festival" — many qualifying events are competitions, 
 
 **Exception — major signature annual events:** County fairs, air shows, community street fairs, cook-offs, and other annual events with a multi-year history and strong local followings may be added even if the next occurrence is unknown or more than 90 days out. The 60-90 day window catches most things, but annual events that just finished will never be within that window when a sweep runs. Add these when you find them — don't wait for them to come back into range. Omit `priority` and `event_date` for these entries. A 3rd-annual cook-off with its own website qualifies. When in doubt, add it.
 
+## Step 0 — Check signature events
+
+These are Chattanooga's highest-profile annual events. They must be in the registry regardless of when they occur. Check each one against the known set (vendor-sources.json + festivals/ MDX files). If any are missing, add them immediately — do not wait for a search to surface them and do not apply the 90-day window.
+
+| Event | Typical month | URL |
+|---|---|---|
+| Riverbend Festival | June | riverbend.org |
+| Ironman 70.3 Chattanooga | May | ironman.com/im703-chattanooga |
+| Erlanger Chattanooga Marathon | March | chattanoogamarathon.com |
+| 4 Bridges Arts Festival | April | 4bridgesartsfestival.org |
+| Southern Brewers Festival | September | southernbrewersfestival.com |
+| Head of the Hooch | November | headofthehooch.org |
+| Chattanooga Market (season opener) | April | chattanoogamarket.com |
+| River Rocks | October | riverrockscha.com |
+
+If a signature event is already in the known set (any status), skip it — it has been handled. If it is missing, add it to vendor-sources.json as `category: festival, status: pending, spotlight: true` with a notes field describing what it is.
+
 ## Step 1 — Load known events
 
 Read two sources to build a known set:
