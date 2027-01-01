@@ -1257,9 +1257,10 @@
     "slug": "ironman-703-chattanooga",
     "url": "https://www.ironman.com/im703-chattanooga",
     "category": "festival",
-    "status": "pending",
+    "status": "active",
     "spotlight": true,
-    "notes": "Annual half-Ironman triathlon in Chattanooga, typically May. Swim in the Tennessee River, bike through the Sequatchie Valley, run through downtown. Draws thousands of athletes and spectators to the riverfront."
+    "notes": "Annual half-Ironman triathlon in Chattanooga. May 16, 2027 confirmed. Chattanooga also hosts the 70.3 World Championship Aug 28-29, 2027. General entry sold out for 2027.",
+    "event_date": "2027-05-16"
   },
   {
     "name": "Erlanger Chattanooga Marathon",
