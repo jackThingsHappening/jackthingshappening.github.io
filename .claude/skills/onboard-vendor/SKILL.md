@@ -21,9 +21,12 @@ Increment the count by 1 and write it back to `.claude/onboard-vendor-count.txt`
 
 Read `.claude/vendor-sources.json`.
 
-First, look for any entry with `"status": "pending"` and `"priority": "high"`. If more than one exists, pick the one with the earliest `event_date`. If none exist, fall back to the first entry with `"status": "pending"` in array order.
+Use this priority order:
 
-If no pending vendors exist, check for any entry with `"category": "festival"` and `"status": "blocked"` — these are festivals that were blocked during scraping but can still be written manually. Pick the first one in array order.
+1. Any entry with `"status": "pending"` and `"priority": "high"` — pick the one with the earliest `event_date`
+2. Any entry with `"status": "pending"` and `"category": "festival"` — pick the first in array order
+3. Any entry with `"status": "blocked"` and `"category": "festival"` — pick the first in array order
+4. The first entry with `"status": "pending"` in array order (regular vendors)
 
 If nothing is found at all, delete `.claude/onboard-vendor-count.txt` and print "No pending vendors." and stop.
 
